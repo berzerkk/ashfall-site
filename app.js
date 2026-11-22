@@ -34,7 +34,7 @@
     tip.hidden = false;
     place(x, y);
   }
-  function hide() { tip.hidden = true; }
+  function hide() { if (tip) tip.hidden = true; }
 
   function bind(b, html) {
     b._html = html;

@@ -214,7 +214,7 @@ video { display: block; width: 100%; height: auto; }
   background: linear-gradient(0deg, rgba(6,8,12,0.92), rgba(6,8,12,0));
   opacity: .92;
 }
-.gallery.ui { grid-template-columns: repeat(5, 1fr); }
+.gallery.ui { grid-template-columns: repeat(6, 1fr); }
 .gallery.ui figcaption { font-size: 12px; }
 
 /* ── cartes de contenu ── */

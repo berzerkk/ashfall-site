@@ -14,6 +14,7 @@ let byId = new Map();
 
 let editor = null; // mode édition (wiki local uniquement)
 const order = [
+  ['Guide',['guide']],
   ['Personnage',['classes','ascensions','trees','talents','atlas']],
   ['Compétences',['skills','supports']],
   ['Équipement',['legendary','weapons','armor','shields','affixes','effects','materials','crafting','corruption']],
@@ -128,7 +129,7 @@ function eliteChances(curves, lvl) {
   const ramp = Math.min(1, Math.max(0, (lvl - 1) / 12));
   return { rare: 0.015 + (0.10 - 0.015) * ramp + curveVal(curves, 'rare', lvl), magic: 0.06 + (0.18 - 0.06) * ramp + curveVal(curves, 'magic', lvl) };
 }
-const ACT_COLORS = { ashwood: '#7fd44a', desert: '#e8c46a', volcano: '#ff7a5a', coast: '#5ac8e8' };
+const ACT_COLORS = { act1: '#7fd44a', act2: '#c0485a', act3: '#5ac8e8', act4: '#e8c46a', act5: '#ff7a5a', terres: '#b48cff' };
 
 function chartFrame(label, body, extra = '') {
   return '<figure class="chart"><figcaption>' + escape(label) + extra + '</figcaption>' + body + '</figure>';
@@ -208,8 +209,11 @@ function simulateProgress(M, L) {
       life: avgLife * (tier.hp || 1), dps: avgDps * (tier.dmg || 1), speed: avgSpd, count, packs });
   };
   const all = [];
-  // cartes « bac à sable » (actes V à VII, hors campagne) : exclues de la progression simulée, comme dans le jeu
-  for (const map of (M.maps || []).filter((m) => !m.sandbox)) for (const z of map.levels || []) all.push([z, map.id]);
+  // campagne en cinq actes, dans l'ordre du jeu (campaign_order) ; cartes des Terres errantes (endgame_only) et en chantier (wip) exclues
+  const order = Array.isArray(M.campaign_order) ? M.campaign_order.map(String) : [];
+  const rank = (id) => { const i = order.indexOf(String(id)); return i < 0 ? 1e6 : i; };
+  for (const map of (M.maps || []).filter((m) => !m.sandbox)) for (const z of map.levels || []) if (!z.endgame_only && !z.wip) all.push([z, map.id]);
+  all.sort((a, b) => rank(a[0].id) - rank(b[0].id));
   all.forEach(([z, act]) => playZone(z, z.lvl, act, 0));
   for (const t of (M.tiers || []).filter((t) => t.id > 0)) all.forEach(([z, act], i) => playZone(z, Math.min(100, (t.lvlAdd || 58) + Math.round(0.8 * i)), act, t.id));
   return zones;
@@ -229,7 +233,7 @@ function curvesView() {
   out.push(svgMulti([
     { name: 'Niveau des zones', color: '#ff7a7a', points: sim.map((z) => ({ x: z.id, y: z.zl, tip: 'zone niv. ' + z.zl })) },
     { name: 'Niveau du joueur (fin de zone)', color: '#e8c46a', points: sim.map((z) => ({ x: z.id, y: z.frac, tip: 'joueur ' + z.before + ' → ' + z.after })) },
-  ], { label: 'Progression simulée : joueur vs zones (campagne puis Cauchemar I → IV)', fmt: (v) => fr(v), bandColors, note: 'Fond coloré = acte (vert forêt, jaune désert, rouge volcan, bleu côte). Écart > 0 : le joueur est en avance.' }));
+  ], { label: 'Progression simulée : joueur vs zones (campagne en cinq actes puis paliers Cauchemar)', fmt: (v) => fr(v), bandColors, note: 'Fond coloré = acte (I vert, II rouge, III bleu, IV jaune, V orange). Écart > 0 : le joueur est en avance.' }));
 
   // 2. Niveaux gagnés par zone
   out.push(svgBars(sim.map((z) => ({ x: z.id.replace(' C', '·'), y: Math.max(0.01, z.frac - (sim[sim.indexOf(z) - 1]?.frac ?? 1)), v: '', color: ACT_COLORS[z.act], tip: z.id + ' : +' + fr(z.frac - (sim[sim.indexOf(z) - 1]?.frac ?? 1), 2) + ' niveau(x), ' + kfmt(z.xp) + ' XP' })),
@@ -329,7 +333,62 @@ function renderValue(value, key = '', depth = 0) {
   if (!Object.keys(value).length) return '<span class="value-null">Aucun</span>';
   return depth > 1 ? `<details><summary>${Object.keys(value).length} propriétés</summary>${table(value,depth)}</details>` : table(value,depth);
 }
+// Rubrique Guide (lib/guide.mjs) : pages rédigées, cartes et monstres liés aux fiches.
+function guideText(text) {
+  return escape(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+}
+function guideTarget(value) {
+  const colon = value.indexOf(':');
+  return colon > 0 && !value.startsWith('guide-')
+    ? catalogue.entries.find(e => e.section === value.slice(0, colon) && e.id === value.slice(colon + 1))
+    : catalogue.entries.find(e => e.section === 'guide' && e.id === value);
+}
+function guideLink(spec) {
+  const value = String(spec);
+  if (value.startsWith('#')) {
+    const s = catalogue.sections.find(x => x.id === value.slice(1));
+    return s ? `<a class="guide-chip" href="${escape(value)}">Rubrique ${escape(s.name)}</a>` : '';
+  }
+  const target = guideTarget(value);
+  if (!target) return '';
+  const where = target.section === 'guide' ? '' : (catalogue.sections.find(x => x.id === target.section)?.name || target.section) + ' : ';
+  return `<a class="guide-chip" href="${href(target)}">${escape(where + target.name)}</a>`;
+}
+function guideEntity(section, id, name) {
+  const target = catalogue.entries.find(e => e.section === section && e.id === id);
+  return target ? `<a class="cross-link" href="${href(target)}">${escape(name || target.name)}</a>` : escape(name || id);
+}
+function guideBlock(block) {
+  if (!block) return '';
+  if (block.t === 'h') return `<h3>${guideText(block.text)}</h3>`;
+  if (block.t === 'p') return `<p class="guide-p">${guideText(block.text)}</p>`;
+  if (block.t === 'list') return `<ul class="guide-list">${block.items.map(i => `<li>${guideText(i)}</li>`).join('')}</ul>`;
+  if (block.t === 'links') { const links = block.items.map(guideLink).filter(Boolean); return links.length ? `<div class="guide-links">${links.join('')}</div>` : ''; }
+  if (block.t === 'table') {
+    const link = row => row.length > block.head.length ? row[row.length - 1] : '';
+    return `<table class="data-table guide-table"><thead><tr>${block.head.map(h => `<th>${escape(h)}</th>`).join('')}</tr></thead><tbody>${block.rows.map(row => {
+      const target = link(row);
+      return `<tr>${row.slice(0, block.head.length).map((c, i) => `<td>${i === 1 && guideTarget(target) ? `<a class="cross-link" href="${href(guideTarget(target))}">${escape(c)}</a>` : guideText(c)}</td>`).join('')}</tr>`;
+    }).join('')}</tbody></table>`;
+  }
+  if (block.t === 'maps') {
+    return `<ol class="guide-maps${block.unordered ? ' unordered' : ''}">${block.rows.map(r => `<li class="guide-map">
+      <div class="guide-map-head"><span class="guide-map-name">${escape(r.name)}</span>${block.noLevel ? '' : `<span class="guide-map-lvl">Niv. ${escape(r.lvl)}</span>`}<span class="guide-map-id">${escape(r.id)}${r.original ? ' · ' + escape(r.original) + ' hors campagne' : ''}</span></div>
+      ${r.text ? `<p class="guide-p">${guideText(r.text)}</p>` : ''}
+      <div class="guide-map-facts">${r.boss ? `<span><b>Gardien</b> ${guideEntity('monsters', r.boss.id, r.boss.name)}</span>` : ''}<span><b>Monstres</b> ${r.monsters.map(m => guideEntity('monsters', m.id, m.name)).join(', ') || '—'}</span></div>
+    </li>`).join('')}</ol>`;
+  }
+  return '';
+}
+function guideView(entry) {
+  const d = entry.data || {};
+  return `<div class="entry-heading sec-guide">${icon(entry, true)}<div><h2>${escape(entry.name)}</h2><div class="technical">${escape(entry.parent || '')}</div></div></div>` +
+    (entry.description ? `<p class="description">${guideText(entry.description)}</p>` : '') +
+    `<div class="guide">${(d.blocks || []).map(guideBlock).join('')}</div>` +
+    `<p class="guide-source">Référence dans le jeu : ${escape(d.from || '')}. Listes de cartes, niveaux, gardiens et monstres lues dans les données ; textes rédigés d'après le scénario et les notes de version.</p>`;
+}
 function detail(entry) {
+  if (entry.section === 'guide') return guideView(entry);
   const data = entry.data;
   const tags = data?.tags || [];
   const description = entry.description || (typeof data === 'string' ? data : '');
