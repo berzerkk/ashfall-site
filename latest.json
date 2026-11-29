@@ -1,17 +1,17 @@
 {
-  "version": "0.9.0",
-  "date": "2026-11-22",
+  "version": "0.10.0",
+  "date": "2026-11-29",
   "files": {
     "ashfall.pck": {
-      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.9.0/ashfall.pck",
-      "size": 2313466595,
-      "sha256": "29189694be35e5375a94d49220c65cdea5dddbfd99d24f9947c0af3695638fea"
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.10.0/ashfall.pck",
+      "size": 2559902373,
+      "sha256": "fce2049ea3be79166b2c3ef2d0b90d06cd60577023a4d55834e8cbb2767b60d4"
     },
     "Ashfall.exe": {
-      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.9.0/Ashfall.exe",
-      "size": 2422685190,
-      "sha256": "1460106fadeab8b6a19b8275d4f5f86095d66131da6f6319937408137402545f"
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.10.0/Ashfall.exe",
+      "size": 2669102808,
+      "sha256": "d2287fbd4271130676a51687af4ab2255ae79ac05492931476d084d3fa54ac80"
     }
   },
-  "changelog": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.9.0/CHANGELOG.md"
+  "changelog": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.10.0/CHANGELOG.md"
 }
