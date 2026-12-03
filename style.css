@@ -42,9 +42,12 @@ header.top {
 header.top .wrap { display: flex; align-items: center; gap: 22px; height: 64px; }
 .brand { font-family: var(--display); font-weight: 800; letter-spacing: 0.22em; font-size: 18px; color: var(--gold); }
 .brand:hover { text-decoration: none; color: var(--gold2); }
-header.top nav { margin-left: auto; display: flex; gap: 20px; font-size: 14px; }
+header.top nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
 header.top nav a { color: var(--dim); }
 header.top nav a:hover { color: var(--text); text-decoration: none; }
+header.top nav a.soc { display: inline-flex; align-items: center; }
+header.top nav a.soc svg { width: 16px; height: 16px; fill: currentColor; }
+header.top nav a.soc + a.soc { margin-left: -4px; }
 
 /* ── héros ── */
 .hero {
@@ -249,7 +252,7 @@ footer .brand { font-size: 14px; }
 footer .sep { opacity: 0.4; }
 
 @media (max-width: 1100px) {
-  header.top nav { gap: 14px; font-size: 13px; }
+  header.top nav { gap: 12px; font-size: 13px; }
   .cards { grid-template-columns: repeat(2, 1fr); }
   .classes { grid-template-columns: repeat(2, 1fr); }
   .gallery.ui { grid-template-columns: repeat(3, 1fr); }
