@@ -241,11 +241,12 @@
   <div class="wrap">
     <h2>Trailer</h2>
     <div class="video-frame">
-      <video controls preload="metadata" poster="../media/poster.jpg" playsinline>
-        <source src="../media/trailer.mp4" type="video/mp4">
-        Your browser cannot play this video — <a href="../media/trailer.mp4">here is the file</a>.
-      </video>
+      <button class="yt-facade" type="button" data-yt="RTGkExAgHiw" aria-label="Play the trailer">
+        <img src="https://i.ytimg.com/vi/RTGkExAgHiw/maxresdefault.jpg" alt="Ashfall trailer" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"></span>
+      </button>
     </div>
+    <p class="yt-link"><a href="https://www.youtube.com/watch?v=RTGkExAgHiw" target="_blank" rel="noopener">Watch on YouTube</a></p>
   </div>
 </section>
 
@@ -421,6 +422,7 @@
 <script src="../data/en/home.js"></script>
 <script src="../data/en/news.js"></script>
 <script src="../app.js"></script>
+<script src="../yt.js"></script>
 <script src="../talent-tree.js"></script>
 </body>
 </html>
