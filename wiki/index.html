@@ -3,6 +3,11 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ashfall — wiki</title>
+  <script>(function(){var c=["fr","en"],q=(location.search.match(/[?&]lang=([a-z]+)/)||[])[1],s=null;
+  try{s=localStorage.getItem('ashfall-lang')}catch(e){}
+  var n=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).toLowerCase().split('-')[0]});
+  var l=[q,s].concat(n).filter(function(x){return c.indexOf(x)>=0})[0]||'en';
+  document.documentElement.lang=l;})();</script>
   <link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
 </head>
@@ -12,7 +17,7 @@
     <a class="back" href="../index.html">← Le jeu</a>
     <p class="subtitle">Référence du jeu</p>
     <nav id="navigation" aria-label="Rubriques"></nav>
-    <footer><span class="status-dot"></span><span id="status" role="status">Connexion aux données…</span><small>Lecture seule</small></footer>
+    <footer><span class="status-dot"></span><span id="status" role="status">Connexion aux données…</span><small>Lecture seule</small><span class="wiki-langs"><a href="?lang=fr" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="?lang=en" hreflang="en" lang="en" data-lang="en">English</a></span></footer>
   </aside>
   <main>
     <header><div><p class="eyebrow" id="version">DONNÉES DU JEU</p><h1 id="heading">Compétences</h1></div><span class="count" id="count"></span></header>
@@ -20,5 +25,11 @@
     <div id="error" role="alert" hidden></div>
     <div class="workspace"><section class="results" aria-label="Liste des entrées"><div id="results"></div></section><article id="detail" aria-label="Détails de l’entrée"></article></div>
   </main>
+<script>(function(){var l=document.documentElement.lang,T={"en":[["title","","Ashfall — wiki"],[".back","","← The game"],[".subtitle","","Game reference"],["#navigation","aria-label","Sections"],["#status","","Loading data…"],["footer small","","Read-only"],["#version","","GAME DATA"],["#heading","","Skills"],["#search","placeholder","Search by name, effect, ID…"],["#search","aria-label","Search"],["#facet","aria-label","Filter"],[".results","aria-label","Entries"],["#detail","aria-label","Entry details"]]}[l]||[];
+  T.forEach(function(t){document.querySelectorAll(t[0]).forEach(function(e){if(t[1])e.setAttribute(t[1],t[2]);else e.textContent=t[2];});});
+  document.querySelectorAll('.wiki-langs a').forEach(function(a){
+    if(a.dataset.lang===l){a.className='on';a.setAttribute('aria-current','true');}
+    a.addEventListener('click',function(ev){ev.preventDefault();try{localStorage.setItem('ashfall-lang',a.dataset.lang)}catch(e){}
+      location.href=location.pathname+'?lang='+a.dataset.lang+location.hash;});});})();</script>
 </body>
 </html>
