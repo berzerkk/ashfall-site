@@ -1,17 +1,49 @@
 {
-  "version": "0.11.0",
-  "date": "2026-12-03",
+  "version": "0.12.0",
+  "date": "2026-12-06",
   "files": {
-    "ashfall.pck": {
-      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.11.0/ashfall.pck",
-      "size": 1831266388,
-      "sha256": "d235cc48b669c2557e014d9c71d845f9dda5b714ea0d09c4277acf6eecc2e62d"
-    },
     "Ashfall.exe": {
-      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.11.0/Ashfall.exe",
-      "size": 1940487776,
-      "sha256": "8112905457107da62e6acec16986ed2c7a632dad99fc270417f7ad11c30e653d"
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/Ashfall.exe",
+      "size": 169200624,
+      "sha256": "f69eb5bb7363d468d064df956672aa8100c53b83b090fcc673dddc30d0b166b0"
     }
   },
-  "changelog": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.11.0/CHANGELOG.md"
+  "changelog": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/CHANGELOG.md",
+  "packs": {
+    "decor_a": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/decor_a-6494df4d29ed.pck",
+      "size": 1014719268,
+      "sha256": "6494df4d29edd7cd0e84a6da4bc0a4598790452832eb5aa30c430ab5637d4e44"
+    },
+    "decor_b": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/decor_b-28af6b6c9ec0.pck",
+      "size": 1374438796,
+      "sha256": "28af6b6c9ec05ac7566532fc6b2adc05152249a1cfd113b503036e45faf65a5a"
+    },
+    "decor_c": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/decor_c-e73b6d40d040.pck",
+      "size": 1287188620,
+      "sha256": "e73b6d40d040b1d950b9062a0b328c9fb240cd4520118391bb41c20ab7ce01bc"
+    },
+    "creatures": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/creatures-6ce6f30696a8.pck",
+      "size": 452291168,
+      "sha256": "6ce6f30696a856118bc7a8e91e5eec3c6b4c3b7a76143e1b59c3db57482aadff"
+    },
+    "levels": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/levels-ac0d4d541da5.pck",
+      "size": 627248908,
+      "sha256": "ac0d4d541da54c2da1a5f96557309c399ae8be4ee688a9ce961e3b7018d944f3"
+    },
+    "icons": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/icons-976f638f5cc8.pck",
+      "size": 383570292,
+      "sha256": "976f638f5cc81553e233ce866ec24d554424d114b853ec3e8f65bd7060a0fb81"
+    },
+    "audio": {
+      "url": "https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/packs/audio-3466e627baed.pck",
+      "size": 164877648,
+      "sha256": "3466e627baed65e4e90d52fa5da94cf7cc4719262c85cf978c12bb0666f1f908"
+    }
+  }
 }

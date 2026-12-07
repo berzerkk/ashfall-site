@@ -1,5 +1,14 @@
 [
  {
+  "id": "0-12-0",
+  "url": "https://berzerkk.github.io/ashfall-site/news/0-12-0.html",
+  "title": "Ashfall 0.12.0 — La Grande Refonte",
+  "tag": "0.12.0",
+  "summary": "Grande refonte : décors des cinq actes et monstres refaits, et chacune des 27 armes légendaires a sa propre allure. Un bouton pour signaler un bug de n'importe où, un passe de combat propre à chaque héros et un affichage mieux adapté aux portables.",
+  "date": "2026-12-06",
+  "image": "https://berzerkk.github.io/ashfall-site/media/shots/cover_0_12.jpg"
+ },
+ {
   "id": "0-11-0",
   "url": "https://berzerkk.github.io/ashfall-site/news/0-11-0.html",
   "title": "Ashfall 0.11.0 — Le Briseur",
