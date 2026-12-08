@@ -1,5 +1,5 @@
 // Généré par tools/site_i18n.mjs (tools/site_i18n/langs.json) : ne pas modifier à la main.
-window.ASHFALL_LANGS = {"source":"fr","fallback":"en","langs":[{"code":"fr","name":"Français"},{"code":"en","name":"English"}]};
+window.ASHFALL_LANGS = {"source":"fr","fallback":"en","langs":[{"code":"fr","name":"Français"},{"code":"en","name":"English"},{"code":"es","name":"Español"}]};
 (function () {
   var L = window.ASHFALL_LANGS, h = document.documentElement;
   var root = h.getAttribute('data-root') || '', page = h.getAttribute('data-page') || 'index.html';
