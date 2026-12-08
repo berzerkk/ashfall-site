@@ -1,5 +1,5 @@
 // Généré par tools/site_i18n.mjs (tools/site_i18n/langs.json) : ne pas modifier à la main.
-window.ASHFALL_LANGS = {"source":"fr","fallback":"en","langs":[{"code":"fr","name":"Français"},{"code":"en","name":"English"},{"code":"es","name":"Español"}]};
+window.ASHFALL_LANGS = {"source":"fr","fallback":"en","langs":[{"code":"fr","name":"Français"},{"code":"en","name":"English"},{"code":"es","name":"Español"},{"code":"de","name":"Deutsch"},{"code":"it","name":"Italiano"},{"code":"pt-BR","name":"Português (Brasil)"},{"code":"ru","name":"Русский"},{"code":"ko","name":"한국어"}]};
 (function () {
   var L = window.ASHFALL_LANGS, h = document.documentElement;
   var root = h.getAttribute('data-root') || '', page = h.getAttribute('data-page') || 'index.html';
@@ -11,8 +11,9 @@ window.ASHFALL_LANGS = {"source":"fr","fallback":"en","langs":[{"code":"fr","nam
     want = null;
     var nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
     for (var i = 0; i < nav.length && !want; i++) {
-      var c = String(nav[i] || '').toLowerCase().split('-')[0];
-      if (codes.indexOf(c) >= 0) want = c;
+      var t = String(nav[i] || '').toLowerCase().replace('_', '-'), b = t.split('-')[0];
+      for (var j = 0; j < codes.length && !want; j++) if (codes[j].toLowerCase() === t) want = codes[j];
+      for (j = 0; j < codes.length && !want; j++) if (codes[j].toLowerCase().split('-')[0] === b) want = codes[j];
     }
     want = want || L.fallback;
   }

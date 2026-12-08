@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall</title>
+<meta name="description" content="Ashfall: um hack'n'slash de fantasia gratuito para Windows. Nove classes, feitiços transformados por suportes, duas ligas e uma campanha para jogar novamente no Pesadelo.">
+<meta property="og:title" content="Ashfall">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Versão 0.12.0: a Grande Reformulação, cenários e monstros refeitos, 27 armas lendárias com modelos próprios e ferramenta integrada para relatar bugs.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
+<!--hreflang--><link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html"><!--/hreflang-->
+<script src="../lang.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">ASHFALL</a>
+    <nav>
+      <a href="#actus">Notícias</a>
+      <a href="#classes">Classes</a>
+      <a href="#mecaniques">Mecânicas</a>
+      <a href="#galerie">Capturas de tela</a>
+      <a href="#apercu">Prévia</a>
+      <a href="#roadmap">Plano de desenvolvimento</a>
+      <a href="#changelog">Atualizações</a>
+      <a href="../builder.html">Planejador de builds</a>
+      <a href="../wiki/index.html?lang=pt-BR">Wiki</a>
+      <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+      <a class="soc" href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a class="soc" href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <a class="soc" href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    </nav>
+    <div class="lang-menu" id="lang-menu"></div>
+    <a class="btn small" href="#telecharger">Baixar</a>
+  </div>
+</header>
+
+<div class="hero">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="veil"></div>
+  <div class="inner wrap">
+    <h1>ASHFALL</h1>
+    <div class="version">Versão 0.12.0</div>
+    <div class="actions">
+      <a class="btn" href="https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/Ashfall.exe" data-dl="exe">Baixar para Windows</a>
+      <a class="btn ghost" href="news/0-12-0.html">Novidades da 0.12.0</a>
+    </div>
+  </div>
+  <div class="stats wrap" id="stats">
+    <div><b data-count="classes">10</b><span>classes</span></div>
+    <div><b data-count="skills">89</b><span>habilidades</span></div>
+    <div><b data-count="supports">96</b><span>suportes</span></div>
+    <div><b data-count="zones">27</b><span>mapas de campanha</span></div>
+  </div>
+</div>
+
+<section id="actus" class="alt">
+  <div class="wrap">
+    <div class="news-headline"><h2>Notícias</h2><a class="more-link" href="news/index.html">Todas as notícias →</a></div>
+    <div class="news-grid home" id="news-home"></div>
+  </div>
+</section>
+
+<section id="classes">
+  <div class="wrap">
+    <h2>Classes</h2>
+    <div class="class-icons" id="class-grid"></div>
+  </div>
+</section>
+
+<section id="mecaniques" class="alt">
+  <div class="wrap">
+    <h2>Mecânicas</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="runes" role="tab">Runas e glifos</button>
+      <button class="tab" data-tab="espace" role="tab">Exploração Espacial</button>
+      <button class="tab" data-tab="glitch" role="tab">Fendas glitchadas</button>
+      <button class="tab" data-tab="terres" role="tab">Terras Errantes</button>
+      <button class="tab" data-tab="classifie" role="tab">Confidencial</button>
+    </div>
+
+    <div class="tab-panel on" data-panel="runes">
+      <div class="meca">
+        <div class="meca-text">
+          <p>O Entalhe Rúnico entalha no chão as runas dos seus quatro espaços, uma por lançamento: fogo, frio, raio e erosão.</p>
+          <p>Dois glifos sobrepostos de elementos diferentes <strong>reagem</strong>:</p>
+          <ul class="ticks">
+            <li><span class="c-fire">Fogo</span> + <span class="c-cold">frio</span>: Fratura Térmica</li>
+            <li><span class="c-fire">Fogo</span> + <span class="c-light">raio</span>: Plasma</li>
+            <li><span class="c-cold">Frio</span> + <span class="c-light">raio</span>: Supercondução</li>
+            <li><span class="c-fire">Fogo</span> + <span class="c-ero">erosão</span>: Chama Negra</li>
+            <li><span class="c-cold">Frio</span> + <span class="c-ero">erosão</span>: Necrose Gélida</li>
+            <li><span class="c-light">Raio</span> + <span class="c-ero">erosão</span>: Arco do Vazio</li>
+          </ul>
+          <p>A Palavra de Ruptura detona tudo: cada par reage, sem tempo de recarga.</p>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/graveur_1280.webp" data-full="../media/shots/graveur.jpg" alt="Quatro glifos no chão" loading="lazy">
+          <img src="../media/shots/int_classe_1280.webp" data-full="../media/shots/int_classe.jpg" alt="Tela de Classe: espaços de runas e reações" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="espace" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Um buraco negro pode se abrir em um mapa (na campanha a partir da 4ª zona e nas Terras Errantes). Ele cospe alienígenas até a fenda se esvaziar, depois implode e libera todo o saque.</p>
+          <ul class="ticks">
+            <li>Cada invasão encerrada rende <strong>células de energia</strong>.</li>
+            <li>O <strong>astronauta</strong> se instala no refúgio após a primeira.</li>
+            <li><strong>Expedição</strong>: uma célula por salto, asteroides que fortalecem os alienígenas e melhoram o saque, encontros com escolhas e um planeta para conquistar no fim.</li>
+            <li><strong>Sistema solar</strong>: três órbitas para os planetas conquistados, bônus permanentes e alinhamentos.</li>
+            <li><strong>Estrela Negra</strong>: três fragmentos abrem o mapa do Devorador de Estrelas e seus lendários exclusivos.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/int_espace_expedition_1280.webp" data-full="../media/shots/int_espace_expedition.jpg" alt="Mapa da expedição" loading="lazy">
+          <img src="../media/shots/int_espace_solaire_1280.webp" data-full="../media/shots/int_espace_solaire.jpg" alt="Sistema solar" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="glitch" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Uma fenda glitchada pode aparecer em um mapa (na campanha a partir da 3ª zona e nas Terras Errantes). Entre nela: o mapa perde a renderização e se enche de bugs para corrigir.</p>
+          <ul class="ticks">
+            <li><strong>Glitchada</strong>: a fenda básica.</li>
+            <li><strong>Crítica</strong>: bugs muito mais fortes e um item glitchado garantido.</li>
+            <li><strong>Volátil</strong>: 70 segundos.</li>
+            <li><strong>Recursiva</strong>: quatro profundidades, depois o Núcleo Corrompido.</li>
+          </ul>
+          <p><strong>Itens glitchados</strong> têm um afixo exclusivo (Duplicação, Ponteiro Nulo, Loop Infinito…). Os lendários do Núcleo ficam mais fortes a cada item glitchado equipado.</p>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/glitch_monde_1280.webp" data-full="../media/shots/glitch_monde.jpg" alt="Dentro de uma fenda glitchada" loading="lazy">
+          <img src="../media/shots/glitch_faille_1280.webp" data-full="../media/shots/glitch_faille.jpg" alt="Uma fenda recursiva na praia" loading="lazy">
+          <img src="../media/shots/int_labo_1280.webp" data-full="../media/shots/int_labo.jpg" alt="O Laboratório Glitch" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="terres" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Concluir a campanha abre as Terras Errantes, os pedaços do mundo espalhados pela explosão do Trono: cinco mapas sorteados, cinco Pesadelos do nível 60 ao nível 100.</p>
+          <ul class="ticks">
+            <li>Afixos sorteados ao abrir cada mapa.</li>
+            <li>Seis vidas por mapa. Um mapa abandonado continua aberto, e o portal RETORNO do refúgio leva você de volta.</li>
+            <li>A <strong>Árvore das Terras</strong> se preenche com as terras conquistadas: densidade, saque e ligas.</li>
+            <li>Pontos de renascimento em um terço, em dois terços e antes do guardião.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/int_carte_1280.webp" data-full="../media/shots/int_carte.jpg" alt="A mesa de mapas" loading="lazy">
+          <img src="../media/shots/fleche_1280.webp" data-full="../media/shots/fleche.jpg" alt="O Relicário Suspenso" loading="lazy">
+        </figure>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="classifie" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>O Bureau contém anomalias, coisas que não seguem as regras do mundo. Em alguns mapas (na campanha a partir da 3ª zona e nas Terras Errantes), um presságio estranho espera no caminho: ao se aproximar, a anomalia puxa você para seu próprio espaço.</p>
+          <ul class="ticks">
+            <li><strong>Dez anomalias</strong>, cada uma com sua arena e sua regra: a Testemunha, o Elevador Zero, o Atendente, o Adormecido, Aquele que Conta…</li>
+            <li>Cada vitória remove uma faixa de censura do seu <strong>dossiê</strong>.</li>
+            <li>Um dossiê completo permite <strong>criar o artefato da anomalia</strong>, um lendário exclusivo.</li>
+            <li>No refúgio, a ilha do <strong>Bureau</strong>: o Agente Smith, os arquivos, as celas de contenção e o Credenciamento.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/anomalie_temoin_1280.webp" data-full="../media/shots/anomalie_temoin.jpg" alt="O museu da Testemunha" loading="lazy">
+          <img src="../media/shots/bureau_1280.webp" data-full="../media/shots/bureau.jpg" alt="O saguão do Bureau" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <h2>Capturas de tela</h2>
+    <div class="gallery" id="gallery">
+      <figure class="big"><img loading="lazy" src="../media/shots/anomalie_temoin_1280.webp" data-full="../media/shots/anomalie_temoin.jpg" alt="O museu da Testemunha à noite"><figcaption>Confidencial — a Testemunha</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/galion_1280.webp" data-full="../media/shots/galion.jpg" alt="Abordagem do Galeão Negro"><figcaption>O Galeão Negro</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/anomalie_ascenseur_1280.webp" data-full="../media/shots/anomalie_ascenseur.jpg" alt="A cabine do Elevador Zero"><figcaption>Confidencial — o Elevador Zero</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/refuge_voyante_1280.webp" data-full="../media/shots/refuge_voyante.jpg" alt="A tenda da Vidente"><figcaption>Hautecrête — a tenda da Vidente</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/falaises_1280.webp" data-full="../media/shots/falaises.jpg" alt="A tempestade sobre os Penhascos do Castelo"><figcaption>Os Penhascos do Castelo — tempestade sobre o mar</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/volcan_trone_1280.webp" data-full="../media/shots/volcan_trone.jpg" alt="O trono de Morgrath"><figcaption>Trono do Vulcão — o trono de Morgrath</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/repaire_1280.webp" data-full="../media/shots/repaire.jpg" alt="A praia do covil dos piratas"><figcaption>O Covil de Barba-Cinza</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/fosse_1280.webp" data-full="../media/shots/fosse.jpg" alt="O brilho da fossa"><figcaption>A Fossa Silenciosa</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/col_baleine_1280.webp" data-full="../media/shots/col_baleine.jpg" alt="Um esqueleto de baleia no deserto"><figcaption>Passo dos Ossos — a baleia</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glacier_1280.webp" data-full="../media/shots/glacier.jpg" alt="A trilha da geleira"><figcaption>A Geleira das Correntes</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cristal_1280.webp" data-full="../media/shots/cristal.jpg" alt="O salão do cristal"><figcaption>O Coração de Cristal</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/crepuscule_1280.webp" data-full="../media/shots/crepuscule.jpg" alt="A arena incandescente do Pináculo"><figcaption>A Passagem do Crepúsculo</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/refuge_maison_1280.webp" data-full="../media/shots/refuge_maison.jpg" alt="A casa do refúgio"><figcaption>Hautecrête — a casa</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cendres_1280.webp" data-full="../media/shots/cendres.jpg" alt="Meteoro do Piromante contra Ignar"><figcaption>Cinzas — o Piromante contra Ignar</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/catacombes_1280.webp" data-full="../media/shots/catacombes.jpg" alt="O Senhor dos Ossuários"><figcaption>Catacumbas — o Senhor dos Ossuários</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/domaine_1280.webp" data-full="../media/shots/domaine.jpg" alt="Contágio e Foice da Ceifa"><figcaption>Domínio do Castelo de Sangue — a Ceifa</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/invasion_1280.webp" data-full="../media/shots/invasion.jpg" alt="Invasão do Vazio"><figcaption>Invasão do Vazio</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glitch_monde_1280.webp" data-full="../media/shots/glitch_monde.jpg" alt="Fenda glitchada"><figcaption>Dentro de uma fenda glitchada</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glitch_faille_1280.webp" data-full="../media/shots/glitch_faille.jpg" alt="Fenda recursiva"><figcaption>Uma fenda recursiva</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/hub_1280.webp" data-full="../media/shots/hub.jpg" alt="Hautecrête, o refúgio"><figcaption>Hautecrête, o refúgio</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cimetiere_1280.webp" data-full="../media/shots/cimetiere.jpg" alt="O exército de ossos do Invocador"><figcaption>Cemitério de Morteval</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/castel_1280.webp" data-full="../media/shots/castel.jpg" alt="Arco Elétrico contra o Conde Sanguíneo"><figcaption>O Castelo de Sangue — o Conde Sanguíneo</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/fleche_1280.webp" data-full="../media/shots/fleche.jpg" alt="Nova de Gelo"><figcaption>O Relicário Suspenso</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/lisiere_1280.webp" data-full="../media/shots/lisiere.jpg" alt="A Patrulheira contra diabretes"><figcaption>A Orla da Floresta</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/desert_1280.webp" data-full="../media/shots/desert.jpg" alt="A Chama-Tempestades contra o Rei dos Ossos"><figcaption>Dunas Secas — o Rei dos Ossos</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cote_1280.webp" data-full="../media/shots/cote.jpg" alt="Praia dos Naufrágios"><figcaption>Praia dos Naufrágios</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/graveur_1280.webp" data-full="../media/shots/graveur.jpg" alt="Os glifos do Entalhador de Runas"><figcaption>Pântano das Brumas — os glifos</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/graveur_rupture_1280.webp" data-full="../media/shots/graveur_rupture.jpg" alt="Palavra de Ruptura"><figcaption>Pântano das Brumas — Palavra de Ruptura</figcaption></figure>
+    </div>
+    <h3 class="kicker">Interface</h3>
+    <div class="gallery ui" id="gallery-ui">
+      <figure><img loading="lazy" src="../media/shots/int_inventaire_1280.webp" data-full="../media/shots/int_inventaire.jpg" alt="Inventário e ficha de personagem"><figcaption>Inventário</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_classe_1280.webp" data-full="../media/shots/int_classe.jpg" alt="Tela de Classe do Entalhador de Runas"><figcaption>Classe</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_talents_1280.webp" data-full="../media/shots/int_talents.jpg" alt="Árvore de talentos"><figcaption>Talentos</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_competences_1280.webp" data-full="../media/shots/int_competences.jpg" alt="Habilidades e suportes"><figcaption>Habilidades</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_forge_1280.webp" data-full="../media/shots/int_forge.jpg" alt="A Forja em tela cheia"><figcaption>Forja</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_carte_1280.webp" data-full="../media/shots/int_carte.jpg" alt="Mesa de mapas: o ato I em relevo"><figcaption>Mapa</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_passe_1280.webp" data-full="../media/shots/int_passe.jpg" alt="Passe de Batalha, um por herói"><figcaption>Passe de Batalha</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_hauts_faits_1280.webp" data-full="../media/shots/int_hauts_faits.jpg" alt="Conquistas e patentes de prestígio"><figcaption>Conquistas</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_filtre_1280.webp" data-full="../media/shots/int_filtre.jpg" alt="Filtro de saque com prévia no chão"><figcaption>Filtro de saque</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/ecran_presages_1280.webp" data-full="../media/shots/ecran_presages.jpg" alt="A mesa de Presságios da Vidente"><figcaption>Presságios</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/ecran_reliquaire_1280.webp" data-full="../media/shots/ecran_reliquaire.jpg" alt="O Relicário das Cinzas"><figcaption>Relicário</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_espace_expedition_1280.webp" data-full="../media/shots/int_espace_expedition.jpg" alt="Exploração espacial: a expedição"><figcaption>Exploração Espacial</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="trailer" class="alt">
+  <div class="wrap">
+    <h2>Trailer</h2>
+    <div class="video-frame">
+      <button class="yt-facade" type="button" data-yt="RTGkExAgHiw" aria-label="Reproduzir o trailer">
+        <img src="https://i.ytimg.com/vi/RTGkExAgHiw/maxresdefault.jpg" alt="Trailer de Ashfall" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p class="yt-link"><a href="https://www.youtube.com/watch?v=RTGkExAgHiw" target="_blank" rel="noopener">Assistir no YouTube</a></p>
+  </div>
+</section>
+
+<section id="apercu" class="alt">
+  <div class="wrap">
+    <h2>Prévia</h2>
+    <p class="sub">As próprias dicas do jogo, ao passar o mouse.</p>
+    <h3 class="kicker">Feitiços</h3>
+    <div class="kx-row" id="show-skills"></div>
+    <h3 class="kicker">Suportes</h3>
+    <div class="kx-row" id="show-supports"></div>
+    <h3 class="kicker">Itens</h3>
+    <div class="kx-row tiles" id="show-items"></div>
+
+    <div class="tal" id="tree"></div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <h2>Plano de desenvolvimento</h2>
+    <p class="sub">O que já foi lançado, o que está em desenvolvimento e o caminho até a 1.0.</p>
+
+    <div class="rm-shipped">
+      <h3><span class="chip done">já lançado</span></h3>
+      <div class="rm-vers">
+        <a class="rm-ver" href="news/0-12-0.html"><b>0.12</b><span>A Grande Reformulação</span><em>Cenários e monstros refeitos, 27 armas lendárias com modelos próprios e ferramenta integrada para relatar bugs.</em></a>
+        <a class="rm-ver" href="news/0-11-0.html"><b>0.11</b><span>O Rompedor</span><em>Uma décima classe, a Orla da Floresta refeita com seu rio e o Códice visto do céu.</em></a>
+        <a class="rm-ver" href="news/0-10-0.html"><b>0.10</b><span>Confidencial</span><em>O Bureau e dez anomalias, o Relicário das Cinzas, Presságios, conquistas, quadrinhos de introdução e voz do herói.</em></a>
+        <a class="rm-ver" href="news/0-9-0.html"><b>0.9</b><span>A campanha em cinco atos</span><em>Uma história até o Trono do Vulcão, mapa-múndi em relevo e menus em tela cheia.</em></a>
+      </div>
+    </div>
+
+    <div class="roadmap">
+
+      <div class="rm-col now">
+        <h3><span class="chip now">em andamento</span></h3>
+        <ul>
+          <li><strong>Campanha rebalanceada</strong> — ritmo, dificuldade e saque revistos do nível 1 ao Trono do Vulcão.</li>
+          <li><strong>Ato IV refeito</strong> — fundos marinhos, cenários e guardiões.</li>
+          <li><strong>Um tutorial completo</strong></li>
+          <li><strong>Controle em todo o jogo</strong> — da inicialização ao último menu.</li>
+          <li><strong>O jogo inteiro em inglês</strong></li>
+          <li><strong>Efeitos, sons e entradas de chefes</strong> — uma revisão de cada habilidade e cada chefe.</li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip next">a seguir</span></h3>
+        <ul>
+          <li><strong>Trailer</strong></li>
+          <li><strong>Página no Steam</strong> e lista de desejos.</li>
+          <li><strong>Executável assinado</strong> — sem mais avisos do Windows.</li>
+          <li><strong>Steam Deck</strong></li>
+          <li><strong>Missões secundárias</strong></li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip later">para a 1.0</span></h3>
+        <ul>
+          <li><strong>Mapas de fim de jogo</strong> — mapas como saque e uma moeda, as Cinzas, para moldá-los.</li>
+          <li><strong>Árvore das Terras reformulada</strong> — uma região por mecânica.</li>
+          <li><strong>Duas novas ligas</strong> e chefes supremos.</li>
+          <li><strong>Ascendências</strong> e um novo arquétipo de invocação.</li>
+          <li><strong>Demo</strong> em um festival do Steam, depois um <strong>beta aberto</strong> no Discord.</li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip after">depois da 1.0</span></h3>
+        <ul>
+          <li><strong>Contas e classificações</strong></li>
+          <li><strong>Temporadas</strong></li>
+          <li><strong>Casa de leilões on-line</strong> — entre jogadores reais.</li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="rm-note">Gratuito e jogável off-line. Atualizado em 7 de dezembro de 2026.</p>
+  </div>
+</section>
+
+<section id="changelog" class="alt">
+  <div class="wrap">
+    <h2>Atualizações</h2>
+    <p class="sub">O jogo se atualiza automaticamente ao iniciar. Notas de atualização abaixo.</p>
+    <div class="log" id="log"></div>
+  </div>
+</section>
+
+<section id="communaute">
+  <div class="wrap">
+    <h2>Comunidade</h2>
+    <div class="dl">
+      <div class="box">
+        <h3>Discord e redes sociais</h3>
+        <p class="dim">Ajuda, builds, relatos de bugs, sugestões e anúncios de versões. Clipes e bastidores no Instagram, TikTok e YouTube.</p>
+        <div class="actions left">
+          <a class="btn" href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Entrar no Discord</a>
+          <a class="btn ghost small" href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn ghost small" href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener">TikTok</a>
+          <a class="btn ghost small" href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div class="box">
+        <h3>Wiki</h3>
+        <p class="dim">Habilidades, suportes, itens, monstros, mapas e as fórmulas do jogo.</p>
+        <div class="actions left">
+          <a class="btn ghost" href="../wiki/index.html?lang=pt-BR">Abrir a wiki</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="telecharger" class="alt">
+  <div class="wrap">
+    <h2>Baixar</h2>
+    <p class="sub">Versão 0.12.0, Windows 10/11 de 64 bits.</p>
+    <div class="dl">
+      <div class="box">
+        <div class="actions left">
+          <a class="btn" href="https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/Ashfall.exe" data-dl="exe">Baixar Ashfall.exe</a>
+        </div>
+        <div class="meta">
+          O conteúdo do jogo (cerca de 5 GB) é baixado na primeira inicialização; depois, as atualizações são automáticas ao iniciar.
+          Se o Windows exibir “O Windows protegeu o computador”: <em>Mais informações</em> e depois <em>Executar assim mesmo</em>.
+          Os jogos salvos ficam em <code>%APPDATA%\Godot\app_userdata\Ashfall</code>.
+        </div>
+      </div>
+      <div class="box">
+        <h3>Configuração</h3>
+        <ul>
+          <li>Windows 10/11 de 64 bits</li>
+          <li>Placa de vídeo compatível com Vulkan (GTX 900 ou mais recente)</li>
+          <li>8 GB de RAM, 6 GB de espaço em disco</li>
+          <li>Teclado e mouse ou controle</li>
+          <li>Em inglês e francês</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">ASHFALL</span><span class="sep">·</span>
+    <span>Versão 0.12.0</span><span class="sep">·</span>
+    <a href="news/index.html">Histórico de alterações</a><span class="sep">·</span>
+    <a href="../wiki/index.html?lang=pt-BR">Wiki</a><span class="sep">·</span>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a><span class="sep">·</span>
+    <a href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener">Instagram</a><span class="sep">·</span>
+    <a href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener">TikTok</a><span class="sep">·</span>
+    <a href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span>
+    <a href="../confidentialite.html">Privacidade</a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Fechar">✕</button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Anterior">‹</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Próximo">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<div class="kx-tip" id="kx-tip" hidden></div>
+
+<script src="../data/i18n.js"></script>
+<script src="../data/pt-BR/showcase.js"></script>
+<script src="../data/pt-BR/tree.js"></script>
+<script src="../data/pt-BR/changelog.js"></script>
+<script src="../data/pt-BR/home.js"></script>
+<script src="../data/pt-BR/news.js"></script>
+<script src="../app.js"></script>
+<script src="../yt.js"></script>
+<script src="../talent-tree.js"></script>
+</body>
+</html>

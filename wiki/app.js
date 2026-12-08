@@ -1,93 +1,13 @@
 // The page selects the language; the local editor defaults to French.
+// Static export: a boot script sets <html lang> and window.ASHFALL_I18N ({locale, ui, fields} from lib/i18n/<lang>.json)
+// before this module runs. ui(fr, en) returns the French text, else the dictionary entry keyed by the English text,
+// else the English text itself.
 const _lang = (document.documentElement?.lang || 'fr').toLowerCase().split('-')[0];
-const english = _lang === 'en';
-const spanish = _lang === 'es';
-const locale = english ? 'en-US' : spanish ? 'es-ES' : 'fr-FR';
-// Spanish dictionary keyed by English string. ui(fr, en) returns ES[en] ?? en for Spanish.
-const ES = {
-  'Guide': 'Guía',
-  'VERSION': 'VERSIÓN',
-  'All content': 'Todo el contenido',
-  'Character': 'Personaje',
-  'Skills': 'Habilidades',
-  'Equipment': 'Equipamiento',
-  'World': 'Mundo',
-  'Reference': 'Referencia',
-  'Analysis': 'Análisis',
-  'entries': 'entradas',
-  'entry': 'entrada',
-  'No entries match this search.': 'Ninguna entrada coincide con esta búsqueda.',
-  'Data is read directly from the game.': 'Los datos se leen directamente del juego.',
-  'Show the next 120 entries': 'Mostrar las siguientes 120 entradas',
-  'All types': 'Todos los tipos',
-  '11 charts': '11 gráficos',
-  'Progression curves calculated from the game code.': 'Curvas de progresión calculadas desde el código del juego.',
-  'Data up to date': 'Datos actualizados',
-  'Data unavailable': 'Datos no disponibles',
-  'Unable to read game data': 'No se pueden leer los datos del juego',
-  '← Previous': '← Anterior',
-  'Next →': 'Siguiente →',
-  'Section': 'Sección',
-  'Guardian': 'Guardián',
-  'Monsters': 'Monstruos',
-  'Lv.': 'Niv.',
-  'outside the campaign': 'fuera de la campaña',
-  'In-game reference:': 'Referencia en el juego:',
-  'Maps, levels, guardians and monsters are read from game data; text is based on the story and release notes.': 'Los mapas, niveles, guardianes y monstruos se leen de los datos del juego; el texto se basa en la historia y las notas de versión.',
-  'Full data': 'Datos completos',
-  'View raw data': 'Ver datos sin procesar',
-  'Yes': 'Sí',
-  'No': 'No',
-  'None': 'Ninguno',
-  'Entry': 'Entrada',
-  'properties': 'propiedades',
-  'Possible affixes': 'Afijos posibles',
-  'Prefixes': 'Prefijos',
-  'Suffixes': 'Sufijos',
-  'Min. item level': 'Niv. mín. de objeto',
-  'Formulas copied from the game': 'Fórmulas copiadas del juego',
-  'and data from': 'y datos de',
-  '(act multipliers, curves, tiers). Hover over a chart to read values. The simulation assumes one run per zone with all monsters killed.': '(multiplicadores de acto, curvas, niveles). Pasa el cursor sobre un gráfico para leer los valores. La simulación asume una pasada por zona con todos los monstruos eliminados.',
-  'Zone level': 'Nivel de zona',
-  'Player level (end of zone)': 'Nivel del jugador (fin de zona)',
-  'Simulated progression: player vs zones (five-act campaign, then Nightmare tiers)': 'Progresión simulada: jugador vs zonas (campaña en cinco actos y luego niveles de Pesadilla)',
-  'Background color = act (I green, II red, III blue, IV yellow, V orange). Gap > 0: the player is ahead.': 'Color de fondo = acto (I verde, II rojo, III azul, IV amarillo, V naranja). Diferencia > 0: el jugador va por delante.',
-  'Levels gained per zone': 'Niveles ganados por zona',
-  'One bar per zone (campaign, then Nightmares): highlights zones where leveling is too fast or too slow.': 'Una barra por zona (campaña y luego Pesadillas): destaca las zonas donde se sube de nivel demasiado rápido o lento.',
-  'Required XP': 'XP requerida',
-  'XP required for the next level (logarithmic scale)': 'XP requerida para el siguiente nivel (escala logarítmica)',
-  'Steeper beyond level 55 (×1.07 per level).': 'Más pronunciado a partir del nivel 55 (×1,07 por nivel).',
-  'Average HP': 'PV medios',
-  'Average monster HP per zone (log)': 'PV medios de un monstruo por zona (log)',
-  'Average DPS': 'DPS medio',
-  'Average monster damage per second per zone (log)': 'Daño por segundo medio de un monstruo por zona (log)',
-  'Speed': 'Velocidad',
-  'Average monster speed per zone': 'Velocidad media de los monstruos por zona',
-  'Monsters per pack (base 4)': 'Monstruos por grupo (base 4)',
-  'Pack size by zone level': 'Tamaño de grupo según el nivel de zona',
-  'Magic pack %': 'Grupo mágico %',
-  'Rare pack %': 'Grupo raro %',
-  'Elite pack chance by zone level': 'Probabilidad de grupo élite según el nivel de zona',
-  'Base HP (data)': 'PV de base (datos)',
-  'Effective HP (30·(HP/30)^0.75)': 'PV efectivos (30·(PV/30)^0,75)',
-  'Base HP per monster (excluding bosses)': 'PV de base por monstruo (excluidos jefes)',
-  'Item quantity %': 'Cantidad de objetos %',
-  'Rarity (MF) %': 'Rareza (MF) %',
-  'HP ×100': 'PV ×100',
-  'Damage ×100': 'Daño ×100',
-  'Difficulty tiers: loot and monsters': 'Niveles de dificultad: botín y monstruos',
-  'Average multiplier': 'Multiplicador medio',
-  'Echo / Multistrike: average damage per cast by repeat chance': 'Eco / Golpe múltiple: daño medio por lanzamiento según la probabilidad de repetición',
-  'Each repeat replays the hit and adds +5% damage to the entire cast; above 100%, multiple repeats occur.': 'Cada repetición vuelve a ejecutar el golpe y añade un +5 % de daño a todo el lanzamiento; por encima del 100 %, se producen varias repeticiones.',
-  ' level(s), ': ' nivel(es), ',
-  ' monsters / pack': ' monstruos / grupo',
-  ' damage per cast': ' daño por lanzamiento',
-  'zone lv. ': 'zona niv. ',
-  'player ': 'jugador ',
-  'GAME DATA': 'DATOS DEL JUEGO',
-  'LOCAL': 'LOCAL',
-};
-const ui = (fr, en) => spanish ? (ES[en] ?? en) : english ? en : fr;
+const translated = _lang !== 'fr';
+const I18N = (translated && globalThis.ASHFALL_I18N) || {};
+const UI = I18N.ui || {};
+const locale = translated ? I18N.locale || 'en-US' : 'fr-FR';
+const ui = (fr, en) => translated ? (UI[en] ?? en) : fr;
 const number = (value, options = {}) => Number(value).toLocaleString(locale, options);
 const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
@@ -100,16 +20,7 @@ const fieldNames = {name:'Nom', desc:'Description', description:'Description', b
   cost:'Coût / multiplicateur', radius:'Rayon', r:'Rayon', color:'Couleur', links:'Connexions', max:'Maximum', min:'Minimum', val:'Valeur',
   dMin:'Dégâts minimum de base', dMax:'Dégâts maximum de base', wMin:'Dégâts minimum', wMax:'Dégâts maximum', sMin:'Progression minimum', sMax:'Progression maximum',
   model:'Ressource du jeu (non affichée)', path:'Chemin', icon:'Icône source', text:'Description', role:'Rôle', parent:'Groupe'};
-if (spanish) Object.assign(fieldNames, {
-  name:'Nombre', desc:'Descripción', description:'Descripción', base:'Base', req:'Nivel requerido', tier:'Grado', slot:'Ranura', kind:'Tipo',
-  aps:'Ataques por segundo', cd:'Recarga (s)', time:'Tiempo de lanzamiento (s)', mana:'Coste de maná', tags:'Etiquetas', baseStats:'Estadísticas de base',
-  implicit:'Implícito', aStats:'Afijos fijos', flags:'Efectos', stats:'Estadísticas', lore:'Historia', mod:'Modificadores', reqAny:'Compatibilidad',
-  tiers:'Grados', isP:'Prefijo', w:'Peso', cat:'Categoría', level:'Nivel', life:'Vida', dmg:'Daño', speed:'Velocidad', ai:'Comportamiento', xp:'Experiencia',
-  cost:'Coste / multiplicador', radius:'Radio', r:'Radio', color:'Color', links:'Conexiones', max:'Máximo', min:'Mínimo', val:'Valor',
-  dMin:'Daño mínimo de base', dMax:'Daño máximo de base', wMin:'Daño mínimo', wMax:'Daño máximo', sMin:'Progresión mínima', sMax:'Progresión máxima',
-  model:'Recurso del juego (no mostrado)', path:'Ruta', icon:'Icono fuente', text:'Descripción', role:'Rol', parent:'Grupo',
-});
-if (english) Object.assign(fieldNames, {
+if (translated) Object.assign(fieldNames, {
   name:'Name', desc:'Description', description:'Description', base:'Base', req:'Required level', tier:'Tier', slot:'Slot', kind:'Type',
   aps:'Attacks per second', cd:'Cooldown (s)', time:'Cast time (s)', mana:'Mana cost', tags:'Tags', baseStats:'Base stats',
   implicit:'Implicit', aStats:'Fixed affixes', flags:'Effects', stats:'Stats', lore:'Lore', mod:'Modifiers', reqAny:'Compatibility',
@@ -117,7 +28,7 @@ if (english) Object.assign(fieldNames, {
   cost:'Cost / multiplier', radius:'Radius', r:'Radius', color:'Color', links:'Connections', max:'Maximum', min:'Minimum', val:'Value',
   dMin:'Minimum base damage', dMax:'Maximum base damage', wMin:'Minimum damage', wMax:'Maximum damage', sMin:'Minimum scaling', sMax:'Maximum scaling',
   model:'Game resource (not displayed)', path:'Path', icon:'Source icon', text:'Description', role:'Role', parent:'Group',
-});
+}, I18N.fields || {});
 let catalogue, section = 'skills', selected = '', filter = '', limit = 120, requestActive = false;
 let byId = new Map();
 
@@ -530,7 +441,7 @@ async function refresh() {
   if (editor?.active()) return;
   requestActive = true;
   try {
-    const response = await fetch({"en":"catalogue.en.json","es":"catalogue.es.json"}[document.documentElement?.lang] || 'catalogue.json',{cache:'no-store'});
+    const response = await fetch({"en":"catalogue.en.json","es":"catalogue.es.json","de":"catalogue.de.json","it":"catalogue.it.json","pt-BR":"catalogue.pt-BR.json","ru":"catalogue.ru.json","ko":"catalogue.ko.json"}[document.documentElement?.lang] || 'catalogue.json',{cache:'no-store'});
     if (response.status === 304) { $('#error').hidden = true; $('#status').textContent = ui('Données à jour', 'Data up to date'); return; }
     const next = await response.json();
     if (!response.ok) throw Error(next.error || ui('Lecture des sources impossible', 'Unable to read game data'));

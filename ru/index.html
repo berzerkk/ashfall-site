@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall</title>
+<meta name="description" content="Ashfall: бесплатная фэнтезийная hack'n'slash для Windows. Девять классов, заклинания с модификаторами поддержки, две лиги и кампания для повторного прохождения в режиме «Кошмар».">
+<meta property="og:title" content="Ashfall">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Версия 0.12.0: Большая переработка — обновлённые декорации и монстры, 27 легендарных видов оружия с уникальными моделями, встроенные отчёты об ошибках.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
+<!--hreflang--><link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html"><!--/hreflang-->
+<script src="../lang.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">ASHFALL</a>
+    <nav>
+      <a href="#actus">Новости</a>
+      <a href="#classes">Классы</a>
+      <a href="#mecaniques">Механики</a>
+      <a href="#galerie">Скриншоты</a>
+      <a href="#apercu">Обзор</a>
+      <a href="#roadmap">План развития</a>
+      <a href="#changelog">Обновления</a>
+      <a href="../builder.html">Планировщик билдов</a>
+      <a href="../wiki/index.html?lang=ru">Wiki</a>
+      <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+      <a class="soc" href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a class="soc" href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <a class="soc" href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    </nav>
+    <div class="lang-menu" id="lang-menu"></div>
+    <a class="btn small" href="#telecharger">Скачать</a>
+  </div>
+</header>
+
+<div class="hero">
+  <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+  <div class="veil"></div>
+  <div class="inner wrap">
+    <h1>ASHFALL</h1>
+    <div class="version">Версия 0.12.0</div>
+    <div class="actions">
+      <a class="btn" href="https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/Ashfall.exe" data-dl="exe">Скачать для Windows</a>
+      <a class="btn ghost" href="news/0-12-0.html">Что нового в 0.12.0</a>
+    </div>
+  </div>
+  <div class="stats wrap" id="stats">
+    <div><b data-count="classes">10</b><span>классов</span></div>
+    <div><b data-count="skills">89</b><span>умений</span></div>
+    <div><b data-count="supports">96</b><span>модификаторов поддержки</span></div>
+    <div><b data-count="zones">27</b><span>карт кампании</span></div>
+  </div>
+</div>
+
+<section id="actus" class="alt">
+  <div class="wrap">
+    <div class="news-headline"><h2>Новости</h2><a class="more-link" href="news/index.html">Все новости →</a></div>
+    <div class="news-grid home" id="news-home"></div>
+  </div>
+</section>
+
+<section id="classes">
+  <div class="wrap">
+    <h2>Классы</h2>
+    <div class="class-icons" id="class-grid"></div>
+  </div>
+</section>
+
+<section id="mecaniques" class="alt">
+  <div class="wrap">
+    <h2>Механики</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="runes" role="tab">Руны и глифы</button>
+      <button class="tab" data-tab="espace" role="tab">Исследование космоса</button>
+      <button class="tab" data-tab="glitch" role="tab">Глитч-разломы</button>
+      <button class="tab" data-tab="terres" role="tab">Странствующие земли</button>
+      <button class="tab" data-tab="classifie" role="tab">Засекречено</button>
+    </div>
+
+    <div class="tab-panel on" data-panel="runes">
+      <div class="meca">
+        <div class="meca-text">
+          <p>Рунная резьба высекает на земле руны из четырёх ваших ячеек, по одной за применение: огонь, холод, молния, эрозия.</p>
+          <p>Два перекрывающихся глифа разных стихий вступают в <strong>реакцию</strong>:</p>
+          <ul class="ticks">
+            <li><span class="c-fire">Огонь</span> + <span class="c-cold">холод</span>: Термический разлом</li>
+            <li><span class="c-fire">Огонь</span> + <span class="c-light">молния</span>: Плазма</li>
+            <li><span class="c-cold">Холод</span> + <span class="c-light">молния</span>: Сверхпроводимость</li>
+            <li><span class="c-fire">Огонь</span> + <span class="c-ero">эрозия</span>: Чёрное пламя</li>
+            <li><span class="c-cold">Холод</span> + <span class="c-ero">эрозия</span>: Ледяной некроз</li>
+            <li><span class="c-light">Молния</span> + <span class="c-ero">эрозия</span>: Дуга пустоты</li>
+          </ul>
+          <p>Слово разрыва взрывает всё: каждая пара вступает в реакцию без перезарядки.</p>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/graveur_1280.webp" data-full="../media/shots/graveur.jpg" alt="Четыре глифа на земле" loading="lazy">
+          <img src="../media/shots/int_classe_1280.webp" data-full="../media/shots/int_classe.jpg" alt="Экран класса: ячейки рун и реакции" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="espace" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>На карте может открыться чёрная дыра (в кампании — начиная с 4-й зоны, а также в Странствующих землях). Она извергает пришельцев, пока разлом не опустеет, затем схлопывается и выбрасывает всю добычу.</p>
+          <ul class="ticks">
+            <li>За каждое отражённое вторжение вы получаете <strong>энергоячейки</strong>.</li>
+            <li>После первого вторжения в убежище поселяется <strong>астронавт</strong>.</li>
+            <li><strong>Экспедиция</strong>: одна ячейка на прыжок, астероиды, усиливающие пришельцев и добычу, встречи с выбором и планета для покорения в конце пути.</li>
+            <li><strong>Солнечная система</strong>: три орбиты для покорённых планет, постоянные бонусы, выравнивания.</li>
+            <li><strong>Чёрная звезда</strong>: три фрагмента открывают карту Пожирателя звёзд и его уникальные легендарные предметы.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/int_espace_expedition_1280.webp" data-full="../media/shots/int_espace_expedition.jpg" alt="Карта экспедиции" loading="lazy">
+          <img src="../media/shots/int_espace_solaire_1280.webp" data-full="../media/shots/int_espace_solaire.jpg" alt="Солнечная система" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="glitch" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>На карте может появиться глитч-разлом (в кампании — начиная с 3-й зоны, а также в Странствующих землях). Войдите в него: карта теряет графическую оболочку и наполняется багами, которые нужно исправить.</p>
+          <ul class="ticks">
+            <li><strong>Глитч</strong>: обычный разлом.</li>
+            <li><strong>Критический</strong>: гораздо более сильные баги и гарантированный глитч-предмет.</li>
+            <li><strong>Нестабильный</strong>: 70 секунд.</li>
+            <li><strong>Рекурсивный</strong>: четыре уровня глубины, затем Повреждённое ядро.</li>
+          </ul>
+          <p><strong>Глитч-предметы</strong> обладают уникальным аффиксом (Дублирование, Нулевой указатель, Бесконечный цикл…). Легендарные предметы Ядра становятся сильнее с каждым надетым глитч-предметом.</p>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/glitch_monde_1280.webp" data-full="../media/shots/glitch_monde.jpg" alt="Внутри глитч-разлома" loading="lazy">
+          <img src="../media/shots/glitch_faille_1280.webp" data-full="../media/shots/glitch_faille.jpg" alt="Рекурсивный разлом на пляже" loading="lazy">
+          <img src="../media/shots/int_labo_1280.webp" data-full="../media/shots/int_labo.jpg" alt="Лаборатория глитчей" loading="lazy">
+        </figure>
+      </div>
+    </div>
+
+    <div class="tab-panel" data-panel="terres" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Завершив кампанию, вы откроете Странствующие земли — обломки мира, разбросанные взрывом Трона: пять случайно выбранных карт, пять Кошмаров с 60-го по 100-й уровень.</p>
+          <ul class="ticks">
+            <li>Аффиксы выбираются случайно при открытии каждой карты.</li>
+            <li>Шесть жизней на карту. Покинутая карта остаётся открытой: портал ВОЗВРАТ в убежище вернёт вас туда.</li>
+            <li><strong>Древо земель</strong> заполняется по мере покорения земель: плотность врагов, добыча, лиги.</li>
+            <li>Точки возрождения на трети пути, на двух третях и перед стражем.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/int_carte_1280.webp" data-full="../media/shots/int_carte.jpg" alt="Картографический стол" loading="lazy">
+          <img src="../media/shots/fleche_1280.webp" data-full="../media/shots/fleche.jpg" alt="Подвесной реликварий" loading="lazy">
+        </figure>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="classifie" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Бюро сдерживает аномалии — явления, не подчиняющиеся законам мира. На некоторых картах (в кампании — начиная с 3-й зоны, а также в Странствующих землях) на пути встречается странное предзнаменование: подойдите ближе, и аномалия затянет вас в своё пространство.</p>
+          <ul class="ticks">
+            <li><strong>Десять аномалий</strong>, каждая со своей ареной и правилом: Свидетель, Нулевой лифт, Служащий, Спящий, Тот, кто считает…</li>
+            <li>Каждая победа снимает часть цензуры с <strong>досье</strong> аномалии.</li>
+            <li>Полное досье позволяет <strong>создать артефакт аномалии</strong> — уникальный легендарный предмет.</li>
+            <li>В убежище — остров <strong>Бюро</strong>: агент Смит, архивы, камеры содержания, Аккредитация.</li>
+          </ul>
+        </div>
+        <figure class="meca-shots">
+          <img src="../media/shots/anomalie_temoin_1280.webp" data-full="../media/shots/anomalie_temoin.jpg" alt="Музей Свидетеля" loading="lazy">
+          <img src="../media/shots/bureau_1280.webp" data-full="../media/shots/bureau.jpg" alt="Холл Бюро" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galerie">
+  <div class="wrap">
+    <h2>Скриншоты</h2>
+    <div class="gallery" id="gallery">
+      <figure class="big"><img loading="lazy" src="../media/shots/anomalie_temoin_1280.webp" data-full="../media/shots/anomalie_temoin.jpg" alt="Музей Свидетеля ночью"><figcaption>Засекречено — Свидетель</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/galion_1280.webp" data-full="../media/shots/galion.jpg" alt="Абордаж Чёрного галеона"><figcaption>Чёрный галеон</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/anomalie_ascenseur_1280.webp" data-full="../media/shots/anomalie_ascenseur.jpg" alt="Кабина Нулевого лифта"><figcaption>Засекречено — Нулевой лифт</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/refuge_voyante_1280.webp" data-full="../media/shots/refuge_voyante.jpg" alt="Шатёр Провидицы"><figcaption>Hautecrête — шатёр Провидицы</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/falaises_1280.webp" data-full="../media/shots/falaises.jpg" alt="Гроза над замковыми утёсами"><figcaption>Замковые утёсы — гроза над морем</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/volcan_trone_1280.webp" data-full="../media/shots/volcan_trone.jpg" alt="Трон Морграта"><figcaption>Трон вулкана — трон Морграта</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/repaire_1280.webp" data-full="../media/shots/repaire.jpg" alt="Пляж пиратского логова"><figcaption>Логово Пеплоборода</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/fosse_1280.webp" data-full="../media/shots/fosse.jpg" alt="Свечение впадины"><figcaption>Безмолвная впадина</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/col_baleine_1280.webp" data-full="../media/shots/col_baleine.jpg" alt="Скелет кита в пустыне"><figcaption>Костяной перевал — кит</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glacier_1280.webp" data-full="../media/shots/glacier.jpg" alt="Тропа по леднику"><figcaption>Ледник цепей</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cristal_1280.webp" data-full="../media/shots/cristal.jpg" alt="Кристальный зал"><figcaption>Кристальное сердце</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/crepuscule_1280.webp" data-full="../media/shots/crepuscule.jpg" alt="Пылающая арена Шпиля"><figcaption>Сумеречный проход</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/refuge_maison_1280.webp" data-full="../media/shots/refuge_maison.jpg" alt="Дом в убежище"><figcaption>Hautecrête — дом</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cendres_1280.webp" data-full="../media/shots/cendres.jpg" alt="Метеор Пироманта против Игнара"><figcaption>Пепелище — Пиромант против Игнара</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/catacombes_1280.webp" data-full="../media/shots/catacombes.jpg" alt="Повелитель костниц"><figcaption>Катакомбы — Повелитель костниц</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/domaine_1280.webp" data-full="../media/shots/domaine.jpg" alt="Заражение и Коса жатвы"><figcaption>Замковые владения — Жатва</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/invasion_1280.webp" data-full="../media/shots/invasion.jpg" alt="Вторжение пустоты"><figcaption>Вторжение пустоты</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glitch_monde_1280.webp" data-full="../media/shots/glitch_monde.jpg" alt="Глитч-разлом"><figcaption>Внутри глитч-разлома</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/glitch_faille_1280.webp" data-full="../media/shots/glitch_faille.jpg" alt="Рекурсивный разлом"><figcaption>Рекурсивный разлом</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/hub_1280.webp" data-full="../media/shots/hub.jpg" alt="Hautecrête, убежище"><figcaption>Hautecrête, убежище</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cimetiere_1280.webp" data-full="../media/shots/cimetiere.jpg" alt="Костяная армия Призывателя"><figcaption>Кладбище Morteval</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/castel_1280.webp" data-full="../media/shots/castel.jpg" alt="Электрическая дуга против Кровавого графа"><figcaption>Замок — Кровавый граф</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/fleche_1280.webp" data-full="../media/shots/fleche.jpg" alt="Ледяная нова"><figcaption>Подвесной реликварий</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/lisiere_1280.webp" data-full="../media/shots/lisiere.jpg" alt="Следопыт против бесов"><figcaption>Опушка</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/desert_1280.webp" data-full="../media/shots/desert.jpg" alt="Призывательница бурь против Короля костей"><figcaption>Сухие дюны — Король костей</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/cote_1280.webp" data-full="../media/shots/cote.jpg" alt="Пляж кораблекрушений"><figcaption>Пляж кораблекрушений</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/graveur_1280.webp" data-full="../media/shots/graveur.jpg" alt="Глифы Рунореза"><figcaption>Болота Brumevase — глифы</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/graveur_rupture_1280.webp" data-full="../media/shots/graveur_rupture.jpg" alt="Слово разрыва"><figcaption>Болота Brumevase — Слово разрыва</figcaption></figure>
+    </div>
+    <h3 class="kicker">Интерфейс</h3>
+    <div class="gallery ui" id="gallery-ui">
+      <figure><img loading="lazy" src="../media/shots/int_inventaire_1280.webp" data-full="../media/shots/int_inventaire.jpg" alt="Инвентарь и лист персонажа"><figcaption>Инвентарь</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_classe_1280.webp" data-full="../media/shots/int_classe.jpg" alt="Экран класса Рунореза"><figcaption>Класс</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_talents_1280.webp" data-full="../media/shots/int_talents.jpg" alt="Древо талантов"><figcaption>Таланты</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_competences_1280.webp" data-full="../media/shots/int_competences.jpg" alt="Умения и поддержка"><figcaption>Умения</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_forge_1280.webp" data-full="../media/shots/int_forge.jpg" alt="Кузница на весь экран"><figcaption>Кузница</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_carte_1280.webp" data-full="../media/shots/int_carte.jpg" alt="Картографический стол: рельефная карта акта I"><figcaption>Карта</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_passe_1280.webp" data-full="../media/shots/int_passe.jpg" alt="Отдельный боевой пропуск для каждого героя"><figcaption>Боевой пропуск</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_hauts_faits_1280.webp" data-full="../media/shots/int_hauts_faits.jpg" alt="Достижения и ранги престижа"><figcaption>Достижения</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_filtre_1280.webp" data-full="../media/shots/int_filtre.jpg" alt="Фильтр добычи с предпросмотром на земле"><figcaption>Фильтр добычи</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/ecran_presages_1280.webp" data-full="../media/shots/ecran_presages.jpg" alt="Стол предзнаменований Провидицы"><figcaption>Предзнаменования</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/ecran_reliquaire_1280.webp" data-full="../media/shots/ecran_reliquaire.jpg" alt="Реликварий пепла"><figcaption>Реликварий</figcaption></figure>
+      <figure><img loading="lazy" src="../media/shots/int_espace_expedition_1280.webp" data-full="../media/shots/int_espace_expedition.jpg" alt="Исследование космоса: экспедиция"><figcaption>Исследование космоса</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="trailer" class="alt">
+  <div class="wrap">
+    <h2>Трейлер</h2>
+    <div class="video-frame">
+      <button class="yt-facade" type="button" data-yt="RTGkExAgHiw" aria-label="Воспроизвести трейлер">
+        <img src="https://i.ytimg.com/vi/RTGkExAgHiw/maxresdefault.jpg" alt="Трейлер Ashfall" width="1280" height="720" loading="lazy">
+        <span class="yt-play" aria-hidden="true"></span>
+      </button>
+    </div>
+    <p class="yt-link"><a href="https://www.youtube.com/watch?v=RTGkExAgHiw" target="_blank" rel="noopener">Смотреть на YouTube</a></p>
+  </div>
+</section>
+
+<section id="apercu" class="alt">
+  <div class="wrap">
+    <h2>Обзор</h2>
+    <p class="sub">Внутриигровые подсказки при наведении.</p>
+    <h3 class="kicker">Заклинания</h3>
+    <div class="kx-row" id="show-skills"></div>
+    <h3 class="kicker">Поддержка</h3>
+    <div class="kx-row" id="show-supports"></div>
+    <h3 class="kicker">Предметы</h3>
+    <div class="kx-row tiles" id="show-items"></div>
+
+    <div class="tal" id="tree"></div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <h2>План развития</h2>
+    <p class="sub">Что уже вышло, что в работе и путь к версии 1.0.</p>
+
+    <div class="rm-shipped">
+      <h3><span class="chip done">уже вышло</span></h3>
+      <div class="rm-vers">
+        <a class="rm-ver" href="news/0-12-0.html"><b>0.12</b><span>Большая переработка</span><em>Обновлённые декорации и монстры, 27 легендарных видов оружия с уникальными моделями, встроенные отчёты об ошибках.</em></a>
+        <a class="rm-ver" href="news/0-11-0.html"><b>0.11</b><span>Сокрушитель</span><em>Десятый класс, переработанная Опушка с рекой, Кодекс с высоты птичьего полёта.</em></a>
+        <a class="rm-ver" href="news/0-10-0.html"><b>0.10</b><span>Засекречено</span><em>Бюро и десять аномалий, Реликварий пепла, Предзнаменования, достижения, вступительный комикс, голос героя.</em></a>
+        <a class="rm-ver" href="news/0-9-0.html"><b>0.9</b><span>Кампания в пяти актах</span><em>История до Трона вулкана, рельефная карта мира, полноэкранные меню.</em></a>
+      </div>
+    </div>
+
+    <div class="roadmap">
+
+      <div class="rm-col now">
+        <h3><span class="chip now">в работе</span></h3>
+        <ul>
+          <li><strong>Перебалансированная кампания</strong> — переработка темпа, сложности и добычи с 1-го уровня до Трона вулкана.</li>
+          <li><strong>Переработанный акт IV</strong> — морское дно, декорации и стражи.</li>
+          <li><strong>Полное обучение</strong></li>
+          <li><strong>Полная поддержка геймпада</strong> — от запуска до последнего меню.</li>
+          <li><strong>Вся игра на английском</strong></li>
+          <li><strong>Эффекты, звуки и появление боссов</strong> — доработка каждого умения и каждого босса.</li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip next">далее</span></h3>
+        <ul>
+          <li><strong>Трейлер</strong></li>
+          <li><strong>Страница в Steam</strong> и список желаемого.</li>
+          <li><strong>Подписанный исполняемый файл</strong> — больше никаких предупреждений Windows.</li>
+          <li><strong>Steam Deck</strong></li>
+          <li><strong>Побочные задания</strong></li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip later">к версии 1.0</span></h3>
+        <ul>
+          <li><strong>Карты после кампании</strong> — карты в добыче и валюта для их изменения: Пепел.</li>
+          <li><strong>Переработанное Древо земель</strong> — отдельная область для каждой механики.</li>
+          <li><strong>Две новые лиги</strong> и вершинные боссы.</li>
+          <li><strong>Вознесения</strong> и новый архетип призыва.</li>
+          <li><strong>Демо</strong> на фестивале Steam, затем <strong>открытая бета</strong> в Discord.</li>
+        </ul>
+      </div>
+
+      <div class="rm-col">
+        <h3><span class="chip after">после 1.0</span></h3>
+        <ul>
+          <li><strong>Аккаунты и таблицы лидеров</strong></li>
+          <li><strong>Сезоны</strong></li>
+          <li><strong>Онлайн-аукцион</strong> — торговля между реальными игроками.</li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="rm-note">Бесплатно, можно играть без интернета. Обновлено 7 декабря 2026 года.</p>
+  </div>
+</section>
+
+<section id="changelog" class="alt">
+  <div class="wrap">
+    <h2>Обновления</h2>
+    <p class="sub">Игра обновляется автоматически при запуске. Список изменений — ниже.</p>
+    <div class="log" id="log"></div>
+  </div>
+</section>
+
+<section id="communaute">
+  <div class="wrap">
+    <h2>Сообщество</h2>
+    <div class="dl">
+      <div class="box">
+        <h3>Discord и соцсети</h3>
+        <p class="dim">Помощь, билды, отчёты об ошибках, предложения и анонсы версий. Ролики и закулисье разработки в Instagram, TikTok и YouTube.</p>
+        <div class="actions left">
+          <a class="btn" href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Присоединиться к Discord</a>
+          <a class="btn ghost small" href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn ghost small" href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener">TikTok</a>
+          <a class="btn ghost small" href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div class="box">
+        <h3>Wiki</h3>
+        <p class="dim">Умения, поддержка, предметы, монстры, карты и формулы игры (пока на французском).</p>
+        <div class="actions left">
+          <a class="btn ghost" href="../wiki/index.html?lang=ru">Открыть вики</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="telecharger" class="alt">
+  <div class="wrap">
+    <h2>Скачать</h2>
+    <p class="sub">Версия 0.12.0, Windows 10/11 64 бита.</p>
+    <div class="dl">
+      <div class="box">
+        <div class="actions left">
+          <a class="btn" href="https://pub-9592b26e32aa4c2db356c1de20f24128.r2.dev/v0.12.0/Ashfall.exe" data-dl="exe">Скачать Ashfall.exe</a>
+        </div>
+        <div class="meta">
+          Содержимое игры (около 5 ГБ) скачивается при первом запуске; затем обновления загружаются автоматически при запуске.
+          Если Windows показывает сообщение «Система Windows защитила ваш компьютер»: нажмите <em>Подробнее</em>, затем <em>Выполнить в любом случае</em>.
+          Сохранения находятся в <code>%APPDATA%\Godot\app_userdata\Ashfall</code>.
+        </div>
+      </div>
+      <div class="box">
+        <h3>Системные требования</h3>
+        <ul>
+          <li>Windows 10/11 64 бита</li>
+          <li>Видеокарта с поддержкой Vulkan (GTX 900 или новее)</li>
+          <li>8 ГБ ОЗУ, 6 ГБ на диске</li>
+          <li>Клавиатура и мышь или геймпад</li>
+          <li>На английском и французском</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand">ASHFALL</span><span class="sep">·</span>
+    <span>Версия 0.12.0</span><span class="sep">·</span>
+    <a href="news/index.html">Список изменений</a><span class="sep">·</span>
+    <a href="../wiki/index.html?lang=ru">Wiki</a><span class="sep">·</span>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a><span class="sep">·</span>
+    <a href="https://www.instagram.com/ashfallgames/" target="_blank" rel="noopener">Instagram</a><span class="sep">·</span>
+    <a href="https://www.tiktok.com/@ashfallgame" target="_blank" rel="noopener">TikTok</a><span class="sep">·</span>
+    <a href="https://www.youtube.com/@ashfallarpg" target="_blank" rel="noopener">YouTube</a><span class="sep">·</span>
+    <a href="../confidentialite.html">Конфиденциальность</a>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-btn lb-close" id="lb-close" aria-label="Закрыть">✕</button>
+  <button class="lb-btn lb-prev" id="lb-prev" aria-label="Назад">‹</button>
+  <img id="lb-img" alt="">
+  <button class="lb-btn lb-next" id="lb-next" aria-label="Далее">›</button>
+  <div class="lb-cap" id="lb-cap"></div>
+</div>
+
+<div class="kx-tip" id="kx-tip" hidden></div>
+
+<script src="../data/i18n.js"></script>
+<script src="../data/ru/showcase.js"></script>
+<script src="../data/ru/tree.js"></script>
+<script src="../data/ru/changelog.js"></script>
+<script src="../data/ru/home.js"></script>
+<script src="../data/ru/news.js"></script>
+<script src="../app.js"></script>
+<script src="../yt.js"></script>
+<script src="../talent-tree.js"></script>
+</body>
+</html>
