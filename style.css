@@ -45,6 +45,7 @@ header.top .wrap { display: flex; align-items: center; gap: 22px; height: 64px; 
 header.top nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
 header.top nav a { color: var(--dim); }
 header.top nav a:hover { color: var(--text); text-decoration: none; }
+header.top nav a.on { color: var(--gold2); }
 header.top nav a.soc { display: inline-flex; align-items: center; }
 header.top nav a.soc svg { width: 16px; height: 16px; fill: currentColor; }
 header.top nav a.soc + a.soc { margin-left: -4px; }

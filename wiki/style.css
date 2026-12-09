@@ -119,6 +119,41 @@ details.edit-group > summary { padding: 4px 0; }
 .guide-maps.unordered .guide-map { padding-left: 16px; }
 .guide-maps.unordered .guide-map::before { display: none; }
 
-.back{margin:-8px 0 18px;font-size:12.5px;color:#8a93a3;text-decoration:none}.back:hover{color:#e8c46a}
-.wiki-langs{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}.wiki-langs a{padding:2px 7px;border:1px solid var(--line);border-radius:4px;color:#a6aeb7;font-size:11px}.wiki-langs a:hover{color:var(--text)}.wiki-langs a.on{color:#ebd5b5;border-color:#62543f}
-@media(max-width:760px){.sidebar{position:relative}.sidebar footer{display:block;position:absolute;top:14px;right:14px;border:0;padding:0}.sidebar footer>:not(.wiki-langs){display:none}.wiki-langs{margin:0;max-width:190px;justify-content:flex-end}}
+/* ── Habillage du site public (en-tête commun : tools/site_header.mjs du jeu) ── */
+:root{--bg:#090b0f;--bg2:#0e1117;--panel:#141821;--hover:#1a2030;--line:#232937;--text:#e9ecf2;--muted:#98a1b2;--accent:#e8b04a;--gold:#e8b04a;--gold2:#ffd27a;--display:"Cinzel","Trajan Pro",Georgia,serif;--site-h:65px;font-family:"Segoe UI",system-ui,-apple-system,sans-serif}
+html{scroll-padding-top:var(--site-h)}
+.sidebar{top:var(--site-h);background:var(--bg2)}
+.sidebar .brand{font-family:var(--display);font-weight:800;letter-spacing:.22em;color:var(--gold)}
+.sidebar .brand:hover{color:var(--gold2)}
+nav a.active{background:rgba(232,176,74,.10);color:var(--gold2)}
+main h1{font-family:var(--display);font-weight:700;letter-spacing:.02em}
+.entry-heading h2{font-family:var(--display);font-weight:700;letter-spacing:.01em}
+article{background:var(--bg2)}
+.fact,.icon,.result .icon{background:var(--panel);border-color:var(--line)}
+.result.active{background:rgba(232,176,74,.07)}
+.results,article{max-height:calc(100vh - 215px - var(--site-h))}
+header.top{position:sticky;top:0;z-index:30;display:block;margin:0;gap:0;backdrop-filter:blur(10px) saturate(1.2);background:rgba(9,11,15,.78);border-bottom:1px solid rgba(255,255,255,.06);line-height:1.6;font-size:16px}
+header.top .wrap{width:min(1240px,92vw);margin:0 auto;display:flex;align-items:center;gap:22px;height:64px}
+header.top .brand{font-family:var(--display);font-weight:800;letter-spacing:.22em;font-size:18px;padding:0;color:var(--gold)}
+header.top .brand:hover{color:var(--gold2)}
+header.top nav{margin:0 0 0 auto;padding:0;display:flex;gap:14px;font-size:14px;overflow:visible;flex:none}
+header.top nav a{display:inline;padding:0;margin:0;border-radius:0;background:none;font-size:inherit;color:var(--muted);white-space:normal}
+header.top nav a:hover{color:var(--text);background:none}
+header.top nav a.on{color:var(--gold2)}
+header.top nav a.soc{display:inline-flex;align-items:center}
+header.top nav a.soc svg{width:16px;height:16px;fill:currentColor}
+header.top nav a.soc+a.soc{margin-left:-4px}
+header.top .btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:5px;border:1px solid var(--gold);background:linear-gradient(180deg,#f3c35e,#cf8f2c);color:#1a1206;font-weight:700;letter-spacing:.06em;font-size:13px;text-transform:uppercase;transition:transform .12s ease,filter .12s ease}
+header.top .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+header.top .lang-menu{position:relative}
+header.top .lang-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 10px;background:transparent;border:1px solid #2f3747;border-radius:6px;color:var(--muted);font:600 13px/1 inherit;letter-spacing:.08em;cursor:pointer;transition:color .15s,border-color .15s}
+header.top .lang-btn:hover,header.top .lang-btn[aria-expanded="true"]{color:var(--gold2);border-color:var(--gold)}
+header.top .wiki-langs{position:absolute;right:0;top:calc(100% + 8px);min-width:170px;z-index:60;background:var(--panel);border:1px solid #2f3747;border-radius:8px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+header.top .wiki-langs[hidden]{display:none}
+header.top .wiki-langs a{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:6px;color:var(--text);font-size:14px}
+header.top .wiki-langs a b{color:var(--muted);font-size:12px;letter-spacing:.08em;width:22px}
+header.top .wiki-langs a:hover{background:rgba(232,176,74,.10);color:var(--gold2)}
+header.top .wiki-langs a.on,header.top .wiki-langs a.on b{color:var(--gold2)}
+@media(max-width:1100px){header.top nav{gap:12px;font-size:13px}}
+@media(max-width:900px){header.top nav{display:none}header.top .btn.small{margin-left:auto}}
+@media(max-width:760px){.sidebar{top:0}.results,article{max-height:none}.results{max-height:270px}}
