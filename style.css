@@ -42,6 +42,8 @@ header.top {
 header.top .wrap { display: flex; align-items: center; gap: 22px; height: 64px; }
 .brand { font-family: var(--display); font-weight: 800; letter-spacing: 0.22em; font-size: 18px; color: var(--gold); }
 .brand:hover { text-decoration: none; color: var(--gold2); }
+/* « A » stylisé du logo (même tracé que media/favicon.svg) à la place du A d'ASHFALL */
+.a-mark { display: inline-block; width: 0.444em; height: 0.74em; margin-right: 0.22em; fill: currentColor; vertical-align: baseline; overflow: visible; }
 header.top nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
 header.top nav a { color: var(--dim); }
 header.top nav a:hover { color: var(--text); text-decoration: none; }
@@ -87,6 +89,7 @@ header.top nav a.soc + a.soc { margin-left: -4px; }
   color: #fff6e6;
   text-shadow: 0 0 40px rgba(255, 150, 60, 0.35), 0 8px 34px rgba(0,0,0,0.85);
 }
+.hero h1 .a-mark { margin-right: 0.12em; fill: var(--gold); filter: drop-shadow(0 0 18px rgba(255, 150, 60, 0.55)) drop-shadow(0 6px 20px rgba(0, 0, 0, 0.85)); }
 .hero .tag { color: var(--gold2); letter-spacing: 0.32em; font-size: 13px; text-transform: uppercase; text-shadow: 0 2px 10px #000; }
 .hero p.lead {
   max-width: 660px; margin: 22px auto 0;

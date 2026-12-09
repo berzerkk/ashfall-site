@@ -136,6 +136,7 @@ header.top{position:sticky;top:0;z-index:30;display:block;margin:0;gap:0;backdro
 header.top .wrap{width:min(1240px,92vw);margin:0 auto;display:flex;align-items:center;gap:22px;height:64px}
 header.top .brand{font-family:var(--display);font-weight:800;letter-spacing:.22em;font-size:18px;padding:0;color:var(--gold)}
 header.top .brand:hover{color:var(--gold2)}
+header.top .a-mark{display:inline-block;width:.444em;height:.74em;margin-right:.22em;fill:currentColor;vertical-align:baseline;overflow:visible}
 header.top nav{margin:0 0 0 auto;padding:0;display:flex;gap:14px;font-size:14px;overflow:visible;flex:none}
 header.top nav a{display:inline;padding:0;margin:0;border-radius:0;background:none;font-size:inherit;color:var(--muted);white-space:normal}
 header.top nav a:hover{color:var(--text);background:none}
