@@ -31,6 +31,8 @@ if (translated) Object.assign(fieldNames, {
 }, I18N.fields || {});
 let catalogue, section = 'skills', selected = '', filter = '', limit = 120, requestActive = false;
 let byId = new Map();
+let unlockClass = '';
+const unlockTitle = ui('Déblocages par classe', 'Unlocks by class');
 
 let editor = null; // mode édition (wiki local uniquement)
 const order = [
@@ -57,7 +59,7 @@ function secondary(entry) {
 function badge(entry) { return entry.section === 'legendary' ? `<span class="badge t${Number(entry.data.tier) || 4}">T${Number(entry.data.tier) || 4}</span>` : ''; }
 function navigation() {
   const link = id => { const s = catalogue.sections.find(s => s.id === id); return s ? `<a href="#${id}" class="${section === id ? 'active' : ''}"><span>${escape(s.name)}</span><small>${number(s.count)}</small></a>` : ''; };
-  $('#navigation').innerHTML = `<a href="#all" class="${section === 'all' ? 'active' : ''}"><span>${ui('Tout le contenu', 'All content')}</span><small>${number(catalogue.entries.length)}</small></a>` + order.map(([group, ids]) => `<div class="nav-group">${group}</div>${ids.map(link).join('')}`).join('') + `<div class="nav-group">${ui('Analyse', 'Analysis')}</div><a class="nav-sources ${section === 'curves' ? 'active' : ''}" href="#curves"><span>Progression</span></a>`;
+  $('#navigation').innerHTML = `<a href="#all" class="${section === 'all' ? 'active' : ''}"><span>${ui('Tout le contenu', 'All content')}</span><small>${number(catalogue.entries.length)}</small></a>` + order.map(([group, ids]) => `<div class="nav-group">${group}</div>${ids.map(link).join('')}${ids.includes('skills') && catalogue.entries.some(e => e.unlockLevels) ? `<a href="#unlocks" class="${section === 'unlocks' ? 'active' : ''}"><span>${escape(unlockTitle)}</span></a>` : ''}`).join('') + `<div class="nav-group">${ui('Analyse', 'Analysis')}</div><a class="nav-sources ${section === 'curves' ? 'active' : ''}" href="#curves"><span>Progression</span></a>`;
 }
 function facetValue(entry) {
   if (section === 'legendary') return 'T' + entry.data.tier;
@@ -75,7 +77,32 @@ function candidates() {
   return (catalogue.entries.filter(e => section === 'all' || e.section === section)).filter(e =>
     (!filter || facetValue(e) === filter) && (!query || fold([e.name,e.id,e.parent || '',JSON.stringify(e.data)].join(' ')).includes(query)));
 }
+function renderUnlocks() {
+  const classes = catalogue.entries.filter(e => e.section === 'classes');
+  const columns = classes.filter(e => !unlockClass || e.id === unlockClass);
+  const query = fold($('#search').value).trim();
+  const skills = catalogue.entries.filter(e => e.section === 'skills' && e.unlockLevels &&
+    (!unlockClass || e.unlockLevels[unlockClass] != null) &&
+    (!query || fold([e.name, e.id, ...(e.data.tags || []).map(t => catalogue.tagLabels[t] || t)].join(' ')).includes(query)));
+  const rank = e => unlockClass ? e.unlockLevels[unlockClass] : e.unlockDefault ?? Math.min(...Object.values(e.unlockLevels).filter(n => n != null));
+  skills.sort((a,b) => rank(a) - rank(b) || a.name.localeCompare(b.name, locale));
+  const cell = (skill, cls) => {
+    const n = cls ? skill.unlockLevels[cls] : skill.unlockDefault;
+    const early = cls && n != null && skill.unlockDefault != null && n < skill.unlockDefault;
+    const exclusive = cls && n != null && skill.unlockDefault == null;
+    return `<td class="${early ? 'early' : exclusive ? 'exclusive' : ''}">${n == null ? '—' : number(n)}</td>`;
+  };
+  $('#count').textContent = `${number(skills.length)} ${ui('compétences', 'skills')}`;
+  const preview = catalogue.skillUnlocksPreview ? `<p class="notice">${ui('Aperçu de la prochaine mise à jour : ces seuils ne s’appliquent pas encore à la version publiée.', 'Upcoming update preview: these requirements do not apply to the currently released game.')}</p>` : '';
+  $('#detail').innerHTML = `${preview}<p>${ui('Niveau minimum du héros pour utiliser la gemme. Il faut aussi la posséder et, si nécessaire, avoir un emplacement ouvert et l’arme compatible.', 'Minimum hero level to use the gem. You must still own it and, where applicable, have an unlocked slot and a compatible weapon.')}</p>
+    <div class="unlock-controls"><label for="unlock-class">${ui('Afficher', 'Show')}</label><select id="unlock-class"><option value="">${ui('Toutes les classes', 'All classes')}</option>${classes.map(c => `<option value="${escape(c.id)}" ${c.id === unlockClass ? 'selected' : ''}>${escape(c.name)}</option>`).join('')}</select>
+    <span><b class="early">${ui('Accès anticipé', 'Early access')}</b> · <b class="exclusive">${ui('Passif exclusif', 'Exclusive passive')}</b> · ${ui('— Indisponible', '— Unavailable')}</span></div>
+    ${skills.length ? `<div class="unlock-scroll" tabindex="0" role="region" aria-label="${escape(unlockTitle)}"><table class="unlock-table"><thead><tr><th scope="col">${ui('Compétence', 'Skill')}</th>${unlockClass ? '' : `<th scope="col">${ui('Standard', 'Standard')}</th>`}${columns.map(c => `<th scope="col">${escape(c.name)}</th>`).join('')}</tr></thead><tbody>${skills.map(skill => `<tr><th scope="row"><a href="${href(skill)}">${escape(skill.name)}</a></th>${unlockClass ? '' : cell(skill, '')}${columns.map(c => cell(skill, c.id)).join('')}</tr>`).join('')}</tbody></table></div>` : `<p class="empty">${ui('Aucune compétence ne correspond.', 'No matching skills.')}</p>`}`;
+  $('#unlock-class').addEventListener('change', event => { unlockClass = event.target.value; renderUnlocks(); $('#unlock-class').focus(); });
+}
 function renderList() {
+  $('.workspace').classList.toggle('unlock-workspace', section === 'unlocks');
+  if (section === 'unlocks') { renderUnlocks(); return; }
   if (section === 'curves') {
     $('#count').textContent = ui('11 graphiques', '11 charts');
     $('#results').innerHTML = `<p class="empty">${ui('Courbes de progression calculées depuis le code du jeu.', 'Progression curves calculated from the game code.')}</p>`;
@@ -417,6 +444,7 @@ function detail(entry) {
     (entry.parent ? `<div class="technical">${escape(catalogue.slotLabels[entry.parent] || entry.parent)}</div>` : '') +
     (tags.length ? `<div class="tags">${tags.map(t=>`<span class="tag tag-${escape(t)}">${escape(catalogue.tagLabels[t] || t)}</span>`).join('')}</div>` : '') +
     (description ? `<p class="description">${escape(plain(description))}</p>` : '') +
+    (entry.unlockLevels ? `<p><a class="cross-link" href="#unlocks">${escape(unlockTitle)} ↗</a>${catalogue.skillUnlocksPreview ? ` · ${ui('Aperçu de la prochaine mise à jour', 'Upcoming update preview')}` : ''}</p>` : '') +
     factSheet(entry) +
     `<h3>${ui('Données complètes', 'Full data')}</h3>${data && typeof data === 'object' ? table(data) : renderValue(data)}` +
     `<h3>Source</h3><details><summary>${ui('Voir les données brutes', 'View raw data')}</summary><pre class="raw">${escape(JSON.stringify(data,null,2))}</pre></details>` +
@@ -430,9 +458,9 @@ function route() {
   const hash = location.hash.slice(1), index = hash.indexOf('/');
   const next = (index < 0 ? hash : hash.slice(0,index)) || 'skills';
   if (next !== section) { filter = ''; limit = 120; $('#search').value = ''; }
-  section = catalogue.sections.some(s=>s.id === next) || ['all','curves'].includes(next) ? next : 'skills';
+  section = catalogue.sections.some(s=>s.id === next) || ['all','curves','unlocks'].includes(next) ? next : 'skills';
   try { selected = index < 0 ? '' : decodeURIComponent(hash.slice(index+1)); } catch { selected = ''; }
-  $('#heading').textContent = section === 'all' ? ui('Tout le contenu', 'All content') : section === 'curves' ? 'Progression' : catalogue.sections.find(s=>s.id === section)?.name || section;
+  $('#heading').textContent = section === 'all' ? ui('Tout le contenu', 'All content') : section === 'curves' ? 'Progression' : section === 'unlocks' ? unlockTitle : catalogue.sections.find(s=>s.id === section)?.name || section;
   navigation(); prepareFacet(); renderList();
 }
 async function refresh() {
