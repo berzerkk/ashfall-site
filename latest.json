@@ -1,14 +1,14 @@
 {
-  "version": "0.13.2",
-  "date": "2026-12-10",
+  "version": "0.14.0",
+  "date": "2026-12-13",
   "files": {
     "Ashfall.exe": {
-      "url": "https://dl.play-ashfall.com/v0.13.2/Ashfall.exe",
-      "size": 174181136,
-      "sha256": "75b838aaf9a86a31acc0c908e473ae39f49ab1f5a6d42b14b71c2f54e520214b"
+      "url": "https://dl.play-ashfall.com/v0.14.0/Ashfall.exe",
+      "size": 174810536,
+      "sha256": "e1fb04f474a6f7b2df5f5f6f74b20ffc76be0f4319a1f6681257b18ff78580aa"
     }
   },
-  "changelog": "https://dl.play-ashfall.com/v0.13.2/CHANGELOG.md",
+  "changelog": "https://dl.play-ashfall.com/v0.14.0/CHANGELOG.md",
   "packs": {
     "decor_a": {
       "url": "https://dl.play-ashfall.com/packs/decor_a-6494df4d29ed.pck",
@@ -16,34 +16,34 @@
       "sha256": "6494df4d29edd7cd0e84a6da4bc0a4598790452832eb5aa30c430ab5637d4e44"
     },
     "decor_b": {
-      "url": "https://dl.play-ashfall.com/packs/decor_b-c11595b55b4e.pck",
-      "size": 1615830916,
-      "sha256": "c11595b55b4e23a9677f3718234b24876f5479416a3adf78ab5b91dec30e9be8"
+      "url": "https://dl.play-ashfall.com/packs/decor_b-f1cbfd6acc94.pck",
+      "size": 1666010232,
+      "sha256": "f1cbfd6acc9486f2bda32aea681452ff7d1c6c875154bca8f364755afb0bb312"
     },
     "decor_c": {
-      "url": "https://dl.play-ashfall.com/packs/decor_c-7bb51e4f8410.pck",
-      "size": 1293125480,
-      "sha256": "7bb51e4f84100952796e4bafe1f76d7af734b101c0c6ebfe09476554512a5205"
+      "url": "https://dl.play-ashfall.com/packs/decor_c-fb5fdcab585b.pck",
+      "size": 1293885960,
+      "sha256": "fb5fdcab585baa3045424d7f00a21ce4b347b043a115dc2e1832a0f44de76cb6"
     },
     "creatures": {
-      "url": "https://dl.play-ashfall.com/packs/creatures-ec8111e80768.pck",
-      "size": 482358704,
-      "sha256": "ec8111e80768d54ebd590c8a2cc5012685256702a80e71b6377e54e84ddda4cc"
+      "url": "https://dl.play-ashfall.com/packs/creatures-7c2b6d8bafa2.pck",
+      "size": 564174912,
+      "sha256": "7c2b6d8bafa2d16dc7d9bdd4bd1ed00e92a0e5b0ef8c606af9a994b5a9d55951"
     },
     "levels": {
-      "url": "https://dl.play-ashfall.com/packs/levels-cc71a2b7bb8e.pck",
-      "size": 651865388,
-      "sha256": "cc71a2b7bb8e714010a3adcf737e70c1c54984fcabd93905e7868b0e8655005c"
+      "url": "https://dl.play-ashfall.com/packs/levels-a5573a82c1ac.pck",
+      "size": 724623820,
+      "sha256": "a5573a82c1ac245f5dd33a231b1869a33f5af01f708f4a81c5de58c2c6be92ed"
     },
     "icons": {
-      "url": "https://dl.play-ashfall.com/packs/icons-976f638f5cc8.pck",
-      "size": 383570292,
-      "sha256": "976f638f5cc81553e233ce866ec24d554424d114b853ec3e8f65bd7060a0fb81"
+      "url": "https://dl.play-ashfall.com/packs/icons-68e22665b489.pck",
+      "size": 384189620,
+      "sha256": "68e22665b489a1cdb4073cf5fb10e892af5dd54dcd61f1b3b7112e07575f0652"
     },
     "audio": {
-      "url": "https://dl.play-ashfall.com/packs/audio-ff2cb11b5a75.pck",
-      "size": 169401028,
-      "sha256": "ff2cb11b5a75c3c7da2c330883dbc7c4ef2527cb7c984d52afb990d8c8874283"
+      "url": "https://dl.play-ashfall.com/packs/audio-46b56dced53c.pck",
+      "size": 178995884,
+      "sha256": "46b56dced53cc1861b0b6fc875158eefeed5c68d4cdb2494345bd43ceb631d55"
     }
   }
 }

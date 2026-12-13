@@ -63,12 +63,15 @@ function navigation() {
 }
 function facetValue(entry) {
   if (section === 'legendary') return 'T' + entry.data.tier;
+  if (section === 'supports' && entry.supportUnlockLevel) return String(entry.supportUnlockLevel);
   return entry.parent || entry.data?.kind || entry.data?.type || entry.data?.cat || '';
 }
 function prepareFacet() {
-  const values = [...new Set(catalogue.entries.filter(e => e.section === section).map(facetValue).filter(Boolean))].sort((a,b) => String(a).localeCompare(String(b),locale));
+  const supportLevels = section === 'supports' && catalogue.entries.some(e => e.supportUnlockLevel);
+  const values = [...new Set(catalogue.entries.filter(e => e.section === section).map(facetValue).filter(Boolean))].sort((a,b) => supportLevels ? Number(a) - Number(b) : String(a).localeCompare(String(b),locale));
+  const label = v => supportLevels ? `${ui('Obtention : niveau', 'Drop from level')} ${number(v)}` : catalogue.slotLabels[v] || v;
   $('#facet').hidden = values.length < 2;
-  $('#facet').innerHTML = `<option value="">${ui('Tous les types', 'All types')}</option>` + values.map(v => `<option value="${escape(v)}">${escape(catalogue.slotLabels[v] || v)}</option>`).join('');
+  $('#facet').innerHTML = `<option value="">${supportLevels ? ui('Tous les niveaux', 'All levels') : ui('Tous les types', 'All types')}</option>` + values.map(v => `<option value="${escape(v)}">${escape(label(v))}</option>`).join('');
   if (!values.includes(filter)) filter = '';
   $('#facet').value = filter;
 }
@@ -445,6 +448,7 @@ function detail(entry) {
     (tags.length ? `<div class="tags">${tags.map(t=>`<span class="tag tag-${escape(t)}">${escape(catalogue.tagLabels[t] || t)}</span>`).join('')}</div>` : '') +
     (description ? `<p class="description">${escape(plain(description))}</p>` : '') +
     (entry.unlockLevels ? `<p><a class="cross-link" href="#unlocks">${escape(unlockTitle)} ↗</a>${catalogue.skillUnlocksPreview ? ` · ${ui('Aperçu de la prochaine mise à jour', 'Upcoming update preview')}` : ''}</p>` : '') +
+    (entry.supportUnlockLevel ? `<p>${ui('Niveau de héros requis pour le trouver et le sertir :', 'Hero level required to find and link:')} <b>${number(entry.supportUnlockLevel)}</b></p>` : '') +
     factSheet(entry) +
     `<h3>${ui('Données complètes', 'Full data')}</h3>${data && typeof data === 'object' ? table(data) : renderValue(data)}` +
     `<h3>Source</h3><details><summary>${ui('Voir les données brutes', 'View raw data')}</summary><pre class="raw">${escape(JSON.stringify(data,null,2))}</pre></details>` +
