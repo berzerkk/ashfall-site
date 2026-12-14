@@ -6,7 +6,40 @@
   "tag": "0.14.0",
   "summary": "Les Catacombes de Morteval entièrement refaites avec un nouveau Seigneur des Ossuaires, le Marais et le Domaine repris, une arène infinie au Refuge, et Ashfall devient social : amis, chat et messages privés. Les compétences se débloquent désormais au fil des niveaux, propres à chaque héros.",
   "date": "2026-12-13",
-  "image": "https://play-ashfall.com/media/shots/cover_0_14.jpg"
+  "image": "https://play-ashfall.com/media/shots/cover_0_14.jpg",
+  "intro": "Les **Catacombes de Morteval** sont entièrement refaites, le **Marais** et le **Domaine** repris, une **arène infinie** ouvre au Refuge et Ashfall devient social : **amis, chat et messages privés**. Les compétences se débloquent désormais au fil des niveaux, propres à chaque héros. Bon jeu !",
+  "sections": [
+   {
+    "title": "Catacombes de Morteval",
+    "text": "Un **nouveau tracé** du grand escalier au tombeau : galeries de fémurs en lacets, salle-ossuaire, **nef des mille crânes** fermée par des herses où les morts se relèvent autour de vous, charnier inondé, galerie des gisants. Archer, Spectre et Squelette des catacombes refaits, et un **Seigneur des Ossuaires** entièrement nouveau : faux à deux mains, Grande Moisson dont il faut s'abriter, colonnes qui s'effondrent.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_14_1280.webp",
+    "caption": "La nef des mille crânes"
+   },
+   {
+    "title": "Arène infinie",
+    "text": "Le **Gardien de l'arène** vous attend sur la place du Refuge : neuf vagues de monstres puis **un boss tiré au sort**. Chaque victoire débloque le palier suivant, **5 niveaux de zone plus haut**, sans limite. Jusqu'où irez-vous ?",
+    "image": "https://play-ashfall.com/media/shots/arene_14_1280.webp",
+    "caption": "L'inscription à l'arène"
+   },
+   {
+    "title": "Amis, chat et messages privés",
+    "text": "Un **profil en ligne** (nom, icône et cadre), une liste d'**amis** qui montre où joue chacun, un **chat Global** et des **messages privés** entre amis, avec notifications. Le salon Global se masque d'un clic si vous préférez jouer au calme.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Compétences au fil des niveaux",
+    "text": "Les compétences se **débloquent par niveau de héros**, plus tôt pour celles de votre classe, et chaque héros a **sa propre collection** de gemmes. Cinq nouveaux supports de **dégâts plats**, un nouveau sort, l'**Éclat arcanique**, et ses premières **apparences** dans les cosmétiques.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Et aussi",
+    "text": "**Marais de Brumevase** et **Zig-Zag** refaits, le marchand à recruter au début du Marais, **Domaine du Castel Sanguin** repris, monstres qui ne vous voient qu'à vue et contournent le décor, héros masculin resculpté, monstre survolé cerné de rouge, **HDR** avec Direct3D 12.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-13-0",
@@ -15,7 +48,34 @@
   "tag": "0.13.0",
   "summary": "Gobelins et loups de La Lisière refaits, un nouveau Chevaucheur gobelin et un décor qui se brise sous vos coups. Ashfall se connecte (compte Steam ou Discord, hôtel des ventes entre joueurs), parle six nouvelles langues, et le refuge entame sa refonte.",
   "date": "2026-12-09",
-  "image": "https://play-ashfall.com/media/shots/cover_0_13.jpg"
+  "image": "https://play-ashfall.com/media/shots/cover_0_13.jpg",
+  "intro": "Les premiers monstres de La Lisière sont **refaits** et le décor se **brise** sous vos coups. Ashfall se **connecte** (compte Steam ou Discord, hôtel des ventes entre joueurs) et parle désormais **six nouvelles langues**. Le **refuge** entame sa refonte en crique adossée aux falaises. Bon jeu !",
+  "sections": [
+   {
+    "title": "Monstres de La Lisière",
+    "text": "**Gobelin pugnace** et **Loup affamé** entièrement refaits, et un nouveau venu : le **Chevaucheur gobelin**, en selle sur un warg. Les monstres ont maintenant une voix, et le **décor se brise** sous vos coups sur toutes les cartes.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "En ligne",
+    "text": "Au lancement, **Jouer en ligne** (Steam ou Discord) ou **hors ligne**. Les personnages en mode Échange ont désormais un **hôtel des ventes entre joueurs** : annonces de 24 h, paiement en séquestre, livraison et encaissement.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Six nouvelles langues",
+    "text": "**Espagnol, allemand, italien, portugais du Brésil, russe et coréen**, dans le jeu, sur ce site et dans le wiki, notes de version comprises.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Le refuge, refonte en cours",
+    "text": "Première étape d'une refonte **encore en cours** : le refuge devient une **crique en demi-lune** adossée aux falaises — terrasse avec la maison et la forge, village sur pilotis, ponton, hutte de la Voyante, et un **escalier taillé dans la falaise** jusqu'au belvédère.",
+    "image": "https://play-ashfall.com/media/shots/refuge_13_crique_1280.webp",
+    "caption": "La crique et son village sur pilotis"
+   }
+  ]
  },
  {
   "id": "0-12-0",
@@ -24,7 +84,40 @@
   "tag": "0.12.0",
   "summary": "Grande refonte : décors des cinq actes et monstres refaits, et chacune des 27 armes légendaires a sa propre allure. Un bouton pour signaler un bug de n'importe où, un passe de combat propre à chaque héros et un affichage mieux adapté aux portables.",
   "date": "2026-12-06",
-  "image": "https://play-ashfall.com/media/shots/cover_0_12.jpg"
+  "image": "https://play-ashfall.com/media/shots/cover_0_12.jpg",
+  "intro": "Ashfall passe par une **grande refonte** : les décors des cinq actes et des Terres errantes et les monstres sont refaits, et chacune des armes légendaires a enfin sa propre allure. Un bouton permet de **signaler un bug** de n'importe où, le passe de combat devient propre à chaque héros, et l'affichage s'adapte mieux aux portables. Bon jeu !",
+  "sections": [
+   {
+    "title": "Un monde refait",
+    "text": "Plus aucun décor emprunté à des packs gratuits. Le **Marais de Brumevase**, le **Sentier des Os**, les **Catacombes de Morteval**, le **Castel Sanguin** et son **Domaine** sont entièrement refaits, et tous les autres décors reçoivent des **textures peintes** : forêts, côte et fonds marins, volcan, neige, désert, Flèche Cendrée, refuge, Bureau, espace…",
+    "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
+    "caption": "Les pontons du Marais de Brumevase"
+   },
+   {
+    "title": "Le Castel Sanguin",
+    "text": "Salons, colonnes, tapis et lustres du **Castel Sanguin** ont été entièrement refaits et peints, comme le reste de ses salles et de son Domaine.",
+    "image": "https://play-ashfall.com/media/shots/castel_12_1280.webp",
+    "caption": "Les Grands Salons"
+   },
+   {
+    "title": "Un bestiaire refait",
+    "text": "Pirates et créatures de la mer, gardiens de la **Flèche Cendrée**, **Morgrath**, golems, momie, araignées, et les invasions de l'espace — la **Couvée**, les **Abyssaux**, les **Cristallins** et le **Dévoreur d'Étoiles** — ont de nouveaux modèles, sur leurs animations d'origine.",
+    "image": "https://play-ashfall.com/media/shots/pirates_12_1280.webp",
+    "caption": "Le Capitaine Barbe-Cendre et son équipage"
+   },
+   {
+    "title": "27 armes légendaires",
+    "text": "Chaque arme et chaque bouclier légendaire a enfin **sa propre allure** au lieu du modèle de sa base : Aube Jumelle et ses deux lames, Lame du Crépuscule recourbée en faux, Tampon APPROUVÉ, Feutre Noir, Cœur de Phénix, Horizon des Événements, Lexique du Silence…",
+    "image": "https://play-ashfall.com/media/shots/legendaires_12_1280.webp",
+    "caption": "Les 27 légendaires"
+   },
+   {
+    "title": "Signaler un bug",
+    "text": "**F2** ou le bouton en bas à droite, de n'importe où : l'image se fige, vous décrivez le problème, et le signalement part à l'équipe avec la capture et votre position sur la carte.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-11-0",
@@ -33,7 +126,34 @@
   "tag": "0.11.0",
   "summary": "Une nouvelle classe, le Briseur, et son Fracas. La Lisière entièrement refaite : on remonte une rivière de pont en cascade. Le Codex montre toutes les cartes vues du ciel, et les armes à deux mains, le Tourbillon et les effets gagnent en netteté.",
   "date": "2026-12-04",
-  "image": "https://play-ashfall.com/media/shots/cover_0_11.jpg"
+  "image": "https://play-ashfall.com/media/shots/cover_0_11.jpg",
+  "intro": "Une nouvelle classe, **le Briseur**, fait trembler le sol à chaque coup. **La Lisière**, la toute première carte, est entièrement refaite : on remonte une rivière depuis la plage, de pont en cascade, à travers une forêt de plus en plus dense. Le **Codex** montre désormais toutes les cartes vues du ciel, et les armes à deux mains, le Tourbillon et les effets des compétences gagnent en netteté. Bon jeu !",
+  "sections": [
+   {
+    "title": "Le Briseur et son Fracas",
+    "text": "Chaque attaque qui touche déclenche **Fracas**, une onde de choc physique en zone qui part de la cible. Le Briseur commence avec **Taillade Croisée**, à l'épée, à la hache ou à la masse, et son arbre de 13 nœuds joue sur la **recharge** de Fracas, sa **zone** et le **Brise-armure**. L'onde déforme l'image, avec un front incandescent, de la poussière et des éclats.",
+    "image": "https://play-ashfall.com/media/shots/briseur_fracas_1280.webp",
+    "caption": "Fracas en pleine forêt"
+   },
+   {
+    "title": "La Lisière refaite",
+    "text": "La toute première carte change de visage. Depuis la plage du naufrage, on **remonte une rivière** vers le nord : deux ponts de bois, **deux cascades**, une montée rocheuse le long de la chute, puis un plateau où la forêt devient de plus en plus dense. Les sons sont placés dans le décor : la mer s'éteint en s'éloignant, la rivière court, les cascades grondent.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_cascades_1280.webp",
+    "caption": "La première cascade et sa vasque"
+   },
+   {
+    "title": "Une rivière qui vit",
+    "text": "L'eau est **transparente** : on voit son lit de galets sous un filtre bleu-vert, le courant dessiné en traits nets et parfois un **poisson** qui remonte. À l'embouchure, la rivière se mêle à la mer. Et l'on peut désormais descendre jusqu'à l'eau : plus de mur invisible sans obstacle.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_riviere_1280.webp",
+    "caption": "Le premier pont"
+   },
+   {
+    "title": "Le Codex, vu du ciel",
+    "text": "Nouvel onglet **Cartes** : toutes les cartes du jeu, et le refuge, vues de très haut, avec un quadrillage et un bouton **Visiter** pour les parcourir en vol libre, sans monstres. L'onglet **Modèles 3D** présente tous les modèles du jeu.",
+    "image": "https://play-ashfall.com/media/shots/codex_cartes_1280.webp",
+    "caption": "L'onglet Cartes du Codex"
+   }
+  ]
  },
  {
   "id": "0-10-0",
@@ -42,7 +162,58 @@
   "tag": "0.10.0",
   "summary": "La ligue Classifié ouvre le Bureau et ses dix anomalies. Le Reliquaire des Cendres pour les héros en Solo, les cartes de Présage de la Voyante, les hauts faits, une BD d'introduction, la voix du héros et de nouveaux gardiens.",
   "date": "2026-11-29",
-  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg"
+  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg",
+  "intro": "La plus grosse mise à jour d'Ashfall. Une nouvelle ligue, **Classifié**, ouvre le Bureau et ses dix anomalies. Les héros en Solo reçoivent le **Reliquaire des Cendres**, la Voyante lit les **cartes de Présage**, et les **Hauts faits** gardent la trace de tout ce que vous accomplissez. Le voyage commence par une **BD d'introduction**, le héros prend la parole, et la campagne gagne de vrais gardiens, de nouvelles cartes et une passe complète sur ses décors. Bon jeu !",
+  "sections": [
+   {
+    "title": "Classifié : dix anomalies",
+    "text": "Le **Bureau** confine depuis des siècles des choses qui ne suivent pas les règles du monde. Les cendres ont fissuré les confinements : sur certaines cartes, un **présage** étrange attend sur le chemin, et l'anomalie vous **happe** dans son propre espace. **Le Témoin** ne bouge que quand vous bougez, **l'Ascenseur Zéro** descend jusqu'à −13, **le Dormeur** respire sous vos pieds… Dix arènes, dix règles, et à chaque victoire un pan de censure arraché à son dossier.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_temoin_1280.webp",
+    "caption": "Le musée du Témoin, la nuit"
+   },
+   {
+    "title": "Le Bureau et ses artefacts",
+    "text": "Le Bureau a son île au refuge. L'**Agent Smith** vous accueille ; plus loin, les archives, les cellules de confinement qui se remplissent avec vos progrès et le bureau sombre où l'on lit les dossiers. Un dossier entièrement déclassifié permet de **fabriquer l'artefact** de l'anomalie, un légendaire exclusif. L'**Accréditation** et les **lignes classifiées** prolongent la ligue.",
+    "image": "https://play-ashfall.com/media/shots/bureau_1280.webp",
+    "caption": "Le hall du Bureau et l'accueil de l'Agent Smith"
+   },
+   {
+    "title": "L'Ascenseur Zéro et le Dormeur",
+    "text": "Chaque anomalie se joue autrement : tenir dans une cabine qui chute en évitant le vide aux portes, détruire les organes d'un géant enfoui sans le réveiller, abattre une famille dans l'ordre de sa photo, jouer à cache-cache contre Celui qui compte.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_ascenseur_1280.webp",
+    "caption": "La cabine de l'Ascenseur Zéro"
+   },
+   {
+    "title": "Le Reliquaire des Cendres",
+    "text": "Les héros en **Solo** reçoivent leur équivalent de l'hôtel des ventes. La **Cendre d'âme** gagnée dans les Terres errantes nourrit un arbre en quatre branches (Abondance, Éclat, Affinité, Augures) et achète des **Augures**, des contrats qui rapportent rares, légendaires ou cristaux. Au refuge, l'Arbre des Cendres grandit avec vos points et porte un fruit par Augure.",
+    "image": "https://play-ashfall.com/media/shots/ecran_reliquaire_1280.webp",
+    "caption": "Le Reliquaire des Cendres"
+   },
+   {
+    "title": "La Voyante et les cartes de Présage",
+    "text": "**Sélène, la Voyante**, plante sa tente violet et or au refuge. Les dix jeux de **cartes de Présage** tombent dès le niveau de zone 10 ; un jeu complet se tire sous un ciel astrologique animé et rapporte un légendaire ou des matériaux.",
+    "image": "https://play-ashfall.com/media/shots/ecran_presages_1280.webp",
+    "caption": "La table des Présages"
+   },
+   {
+    "title": "Hauts faits",
+    "text": "Un nouvel écran garde la trace de tout ce que vous accomplissez : 125 hauts faits, des niveaux aux paliers de Cauchemar, des Terres errantes aux ligues, et dix hauts faits par classe. Points et rangs de prestige à la clé.",
+    "image": "https://play-ashfall.com/media/shots/ecran_hauts_faits_1280.webp",
+    "caption": "L'écran des hauts faits"
+   },
+   {
+    "title": "Une BD, une voix, un galion",
+    "text": "Une nouvelle partie s'ouvre sur une **BD animée** : le naufrage, en sept temps forts. Le héros **parle** désormais, avec une voix d'homme ou de femme selon sa silhouette. Dans la campagne, on aborde **le Galion Noir** en pleine mer, le Repaire de Barbe-Cendre devient une grotte fortifiée, et six nouveaux gardiens attendent de l'acte III à l'acte V.",
+    "image": "https://play-ashfall.com/media/shots/galion_1280.webp",
+    "caption": "Abordage du Galion Noir"
+   },
+   {
+    "title": "Talents, classes et filtre",
+    "text": "Les arbres de classe et de talents sont refondus (points rendus une fois), les Talents passent en plein écran avec le choix du dieu en panthéon, et le passe donne 21 points de talent par héros. Dix nouveaux affixes d'élite, un filtre de butin refait avec ses mises en valeur, un flux de ramassage, la manette sur tous les nouveaux écrans et des chargements bien plus courts complètent la version.",
+    "image": "https://play-ashfall.com/media/shots/ecran_filtre_1280.webp",
+    "caption": "Le nouvel éditeur de filtre"
+   }
+  ]
  },
  {
   "id": "0-9-0",
@@ -51,7 +222,52 @@
   "tag": "0.9.0",
   "summary": "La campagne réécrite en cinq actes, seize cartes créées ou refaites, l'Homme de Cendre à vos trousses, une carte en relief par acte, des écrans plein écran et un refuge agrandi.",
   "date": "2026-11-22",
-  "image": "https://play-ashfall.com/media/shots/falaises.jpg"
+  "image": "https://play-ashfall.com/media/shots/falaises.jpg",
+  "intro": "La campagne est réécrite en cinq actes, de la Forêt de Verdeclat au Trône du Volcan. Seize cartes ont été créées ou entièrement refaites, avec chacune son ambiance et ses sons. On y suit enfin l'Homme de Cendre. S'y ajoutent des écrans de Compétences, de Classe et de Forge en plein écran, et un refuge agrandi. Bon jeu !",
+  "sections": [
+   {
+    "title": "Cinq actes et un fil rouge",
+    "text": "La campagne est réécrite en cinq actes, de la **Forêt de Verdeclat** au **Trône du Volcan**. De carte en carte, **Sévrin l'Archiviste**, l'Homme de Cendre, laisse ses traces : il pille la Cloche des Profondeurs, vole le Cœur des Marées et brise les chaînes de la Flèche. Au Trône du Volcan, Morgrath tombe, Sévrin boit ce qui reste du démon et devient **Sévrin-Morgrath** pour un dernier combat. Chaque carte a maintenant sa musique, son ambiance sonore et sa météo.",
+    "image": "https://play-ashfall.com/media/shots/volcan_trone_1280.webp",
+    "caption": "Le trône de Morgrath, au bord du cratère"
+   },
+   {
+    "title": "Des Falaises à la côte des pirates",
+    "text": "Les **Falaises du Castel** ferment l'acte II : une descente en lacets du château vers la mer, un pont de corde au-dessus d'une cascade, et un temps doré qui tourne à l'orage, la foudre tombant sur la mer. L'acte III suit la **côte des pirates** : la Plage des Naufrageurs et ses faux feux, les Gués du Corail, le Galion Échoué et le **Repaire de Barbe-Cendre**, avec sa palissade, ses fumoirs et son navire amiral.",
+    "image": "https://play-ashfall.com/media/shots/falaises_1280.webp",
+    "caption": "L'orage éclate au-dessus de la calanque"
+   },
+   {
+    "title": "La mer qui se retire",
+    "text": "L'acte IV descend sous la mer : le **Récif Turquoise** lumineux, la carcasse géante du **Léviathan**, les Dunes Pâles et la **Fosse Silencieuse**, noire et bioluminescente. Puis la mer se retire : le **Col des Ossements** traverse un fond de mer asséché, entre croûte de sel, épaves et squelette de baleine, jusqu'à une nécropole engloutie qui refait surface.",
+    "image": "https://play-ashfall.com/media/shots/col_baleine_1280.webp",
+    "caption": "Le squelette de baleine du Col des Ossements"
+   },
+   {
+    "title": "Givre, Flèche et Faille",
+    "text": "L'acte V monte dans la neige, des **Contreforts Gelés** au **Glacier des Chaînes**, où les chaînes géantes du Pic sortent de la glace. La **Flèche** se dresse au-dessus d'un gouffre : le **Cœur de Cristal** prismatique, puis le Passage du Crépuscule, où les chaînes cèdent et la Faille rougeoie. On finit sur les crêtes de basalte du volcan, au-dessus d'une mer de lave, jusqu'à la forge de Morgrath.",
+    "image": "https://play-ashfall.com/media/shots/cristal_1280.webp",
+    "caption": "Le Cœur de Cristal"
+   },
+   {
+    "title": "Une carte en relief par acte",
+    "text": "La carte du monde montre chaque acte en relief : l'île de Verdeclat, le Castel, la côte, la mer qui se retire, le Pic, la Flèche et le volcan. Les cartes restent nettes à toutes les résolutions.",
+    "image": "https://play-ashfall.com/media/shots/carte_relief3_1280.webp",
+    "caption": "L'acte III sur la table des cartes"
+   },
+   {
+    "title": "Compétences, Classe et Forge en plein écran",
+    "text": "Trois écrans passent en plein écran. **Compétences** : un nouveau sélecteur de compétences et de supports. **Classe** : l'arbre de classe entier, colonne du Graveur de Runes comprise. **Forge** : l'Enclume s'anime à chaque coup ; on choisit l'objet dans un sélecteur, on peut **annuler** le dernier coup ou passer l'animation, et la forge automatique est revue. L'onglet Améliorations du personnage donne aussi des conseils pour la suite.",
+    "image": "https://play-ashfall.com/media/shots/ecran_forge_1280.webp",
+    "caption": "La Forge en plein écran"
+   },
+   {
+    "title": "Un refuge agrandi",
+    "text": "L'île du refuge s'agrandit : une **maison** où l'on entre (le coffre est dedans), une **ferme** de douze parcelles où l'on sème, regarde pousser et récolte, le marchand et des traces de pas dans le sable et l'herbe. **Maëlle**, gardienne du phare, s'installe sur la plage, **Ondine**, sirène exilée, dans sa baie, et Cliquetis devient un crâne spectral animé.",
+    "image": "https://play-ashfall.com/media/shots/refuge_ferme_1280.webp",
+    "caption": "La ferme du refuge"
+   }
+  ]
  },
  {
   "id": "createur-de-build",
@@ -60,7 +276,46 @@
   "tag": "Site",
   "summary": "Planifiez votre personnage sur le site : équipement, compétences et supports, classe, talents, Arbre des Terres et système solaire, avec les vraies règles du jeu.",
   "date": "2026-11-17",
-  "image": "https://play-ashfall.com/media/shots/builder.jpg"
+  "image": "https://play-ashfall.com/media/shots/builder.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Tout le personnage, au même endroit",
+    "text": "Le **créateur de build** réunit tout ce qui fait un personnage d'Ashfall : l'**équipement** des dix emplacements, la **barre de compétences** avec ses supports, les **auras** et les **runes** du Graveur, l'**arbre de classe**, les **dieux** et leurs talents majeurs, l'**Arbre des Terres** et le **système solaire**. Choisissez une classe et un niveau, le reste suit : points de talent, points de classe, emplacements et niveaux de gemme.",
+    "image": "https://play-ashfall.com/media/shots/builder_1280.webp",
+    "caption": "Équipement : la Lame du Crépuscule et son infobulle"
+   },
+   {
+    "title": "L'objet que vous visez",
+    "text": "Pour chaque emplacement, choisissez la rareté, la base et le **niveau d'objet** : seuls les **tiers** accessibles à ce niveau sont proposés, avec leur fourchette de valeurs. Préfixes et suffixes respectent les limites du jeu (3 et 3, au plus 2 spéciaux et 2 ultimes). Ajoutez l'énergie, une **corruption** ou un **affixe glitché**, ou choisissez directement un **légendaire** : l'aperçu reprend l'infobulle du jeu.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Compétences et supports",
+    "text": "Seuls les **supports que le jeu accepte** sur la compétence sont proposés, avec le coût en énergie de chaque emplacement. Les **auras** calculent leur **réservation** comme en jeu (supports d'aura, réservation réduite ou en vie) et ajoutent leurs statistiques au résumé.",
+    "image": "https://play-ashfall.com/media/shots/builder_skills_1280.webp",
+    "caption": "La barre de compétences et les auras"
+   },
+   {
+    "title": "Talents, Terres et étoiles",
+    "text": "Les arbres des dieux suivent les règles du jeu : seuils de colonne, prérequis au rang maximum, second dieu ouvert à 10 points. L'**Arbre des Terres** affiche ses bonus de carte à part, et le **système solaire** calcule le bonus de chaque orbite selon les étoiles de la planète et la composition des familles.",
+    "image": "https://play-ashfall.com/media/shots/builder_talents_1280.webp",
+    "caption": "Deux dieux : Dieu de la Guerre et Maître du Flux"
+   },
+   {
+    "title": "Un résumé qui vérifie tout",
+    "text": "À droite, le résumé additionne les statistiques de toutes les sources — survolez une ligne pour voir d'où elle vient — et signale ce qui ne passerait pas en jeu : points dépassés, énergie insuffisante, niveau requis trop haut, arme requise par une compétence.",
+    "image": "https://play-ashfall.com/media/shots/builder_solar_1280.webp",
+    "caption": "Le système solaire et le résumé du personnage"
+   },
+   {
+    "title": "Enregistrer et partager",
+    "text": "Vos builds restent **dans votre navigateur** : créez-en autant que vous voulez, dupliquez-les, renommez-les. **Copier le lien** donne une adresse qui rouvre le build chez n'importe qui, idéal pour le Discord ; **Exporter le code** donne la même chose sous forme de texte. Les données viennent directement du jeu, en français et en anglais.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-8-0",
@@ -69,7 +324,46 @@
   "tag": "0.8.0",
   "summary": "Deux familles de mêlée et vos ombres, des rayons canalisés, un hôtel des ventes, la ligue Encre et le jeu en anglais.",
   "date": "2026-11-16",
-  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg"
+  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg",
+  "intro": "Deux nouvelles familles de mêlée avec leurs ombres, des rayons canalisés, un hôtel des ventes, la ligue Encre, le jeu en anglais et beaucoup de finitions. Bon jeu !",
+  "sections": [
+   {
+    "title": "Tailles et estocs",
+    "text": "La mêlée se partage maintenant en deux familles. Les **tailles** balaient un arc devant vous : le **Fendoir** refait, la **Taillade Croisée** et le **Grand Fauchage**, qui repousse tout ce qu'il touche. Les frappes multiples rejouent le geste en alternant le sens, chaque coup un peu plus grand. Les **estocs** sont une pointe fine qui traverse : **Estoc**, **Empalement**, **Rafale d'Estocs**, et deux estocs élémentaires, l'**Estoc Foudroyant** et la **Pique de Givre**.",
+    "image": "https://play-ashfall.com/media/shots/lames_fauchage_1280.webp",
+    "caption": "Grand Fauchage sur la Plage des Naufrageurs"
+   },
+   {
+    "title": "Vos ombres",
+    "text": "Nouvelle statistique : les **ombres**. À chaque estoc, chacune apparaît autour de la cible, copie translucide de votre héros, et porte le même coup au même instant, à 70 % des dégâts. Une ombre se place à l'opposé, deux forment un triangle avec vous, cinq encerclent la cible. Elles viennent des supports **Ombre Jumelle** et **Meute d'Ombres** et du nouvel arbre de talents **Maître d'Armes**.",
+    "image": "https://play-ashfall.com/media/shots/lames_ombres_1280.webp",
+    "caption": "Estoc Foudroyant porté par trois ombres"
+   },
+   {
+    "title": "Rayons canalisés",
+    "text": "Quatre rayons à maintenir — **Braise**, **Givre**, **Foudre** et **Néant** — et un **Rayon Élémentaire** refait, qui change d'élément avec ses cumuls. Le rayon s'arrête sur le premier ennemi : la **réfraction** le divise ensuite vers d'autres cibles. La zone d'effet élargit le faisceau, la portée des rayons l'allonge.",
+    "image": "https://play-ashfall.com/media/shots/rayons_1280.webp",
+    "caption": "Rayon Élémentaire réfracté au Reliquaire Suspendu"
+   },
+   {
+    "title": "L'hôtel des ventes",
+    "text": "À la création, chaque personnage choisit **Échange** ou **Solo**. En Échange, l'hôtel des ventes s'ouvre depuis le menu de droite : on parcourt l'équipement, les légendaires et les matériaux jusqu'à la base voulue, on compare chaque annonce à ce que l'on porte, et des **filtres de lignes** (ET, OU, AU MOINS) trouvent la pièce exacte. On y vend aussi ses objets et ses matériaux. Le marché est simulé pour l'instant.",
+    "image": "https://play-ashfall.com/media/shots/hdv_filtres_1280.webp",
+    "caption": "Filtres de lignes : vie et au moins deux résistances"
+   },
+   {
+    "title": "Ligue Encre",
+    "text": "Le monde se décolore : des **pages blanches** en papier millimétré mangent certaines cartes et libèrent des monstres d'encre. Rendre la couleur remplit des fioles ; la **Grue** en origami s'installe au refuge et ouvre avec elles le **Grand Cahier**, une carte tout en papier dont on libère les origamis d'une éclaboussure d'encre.",
+    "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
+    "caption": "Une page blanche sur la Lisière"
+   },
+   {
+    "title": "Et aussi",
+    "text": "Le jeu est disponible **en anglais**. Les aides de jeu se proposent sans interrompre, chaque classe commence avec une arme, les icônes de tous les objets ont été refaites, le Codex dit où trouver chaque monstre et les options graphiques gagnent le SMAA, le FSR 2 et une échelle de HUD séparée.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-7-0",
@@ -78,7 +372,34 @@
   "tag": "0.7.0",
   "summary": "Le Graveur de Runes, les invasions spatiales, les failles glitchées et le Castel Sanguin en acte II.",
   "date": "2026-11-14",
-  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg"
+  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg",
+  "intro": "Une neuvième classe, deux ligues (invasions spatiales et failles glitchées), le Castel Sanguin en acte II, une passe de combat, la manette et une trentaine de nouvelles compétences. Bon jeu !",
+  "sections": [
+   {
+    "title": "Le Graveur de Runes",
+    "text": "Neuvième classe : la **Gravure Runique** grave au sol, tour à tour, les runes de vos quatre emplacements. Deux glyphes d'éléments différents qui se chevauchent **réagissent** — Fracture thermique, Plasma, Supraconduction… — et le **Verbe de Rupture** les fait tous détoner.",
+    "image": "https://play-ashfall.com/media/shots/graveur_rupture_1280.webp",
+    "caption": "Verbe de Rupture"
+   },
+   {
+    "title": "Ligue spatiale",
+    "text": "Des **trous noirs** s'ouvrent sur les cartes et crachent des aliens. Les fermer rapporte des cellules d'énergie : l'**astronaute** du refuge les échange contre des **expéditions** vers dix planètes à conquérir, jusqu'au **Dévoreur d'Étoiles**.",
+    "image": "https://play-ashfall.com/media/shots/invasion_1280.webp",
+    "caption": "Invasion du Vide"
+   },
+   {
+    "title": "Failles glitchées",
+    "text": "Des cartes corrompues remplies de bugs, quatre types de failles, des **objets glitchés** avec un affixe exclusif et le **Noyau Corrompu** au bout de la faille récursive.",
+    "image": "https://play-ashfall.com/media/shots/glitch_monde_1280.webp",
+    "caption": "Une carte dé-rendue par une faille"
+   },
+   {
+    "title": "Le Castel Sanguin",
+    "text": "Le Castel devient l'**acte II**, avec ses quatre gardiens : le Bourreau des Geôles, la Comtesse Écarlate, Sire Morvan et le Gardien de la Nef. Le Domaine du Castel ouvre la voie sous une lune de sang.",
+    "image": "https://play-ashfall.com/media/shots/castel_1280.webp",
+    "caption": "Les Grands Salons"
+   }
+  ]
  },
  {
   "id": "0-6-5",
@@ -87,7 +408,28 @@
   "tag": "0.6.5",
   "summary": "Les monstres des premiers niveaux bougent comme de vraies créatures, chaque boss a ses attaques et les catacombes débouchent à l'air libre.",
   "date": "2026-11-08",
-  "image": "https://play-ashfall.com/media/shots/catacombes.jpg"
+  "image": "https://play-ashfall.com/media/shots/catacombes.jpg",
+  "intro": "Les monstres des trois premiers niveaux bougent enfin comme des vraies créatures, les boss ont chacun leurs attaques et les catacombes débouchent à l'air libre. Bon jeu !",
+  "sections": [
+   {
+    "title": "Des monstres vivants",
+    "text": "Le loup, le crabe, les gobelins, les squelettes, les morts errants et les spectres ont été **réanimés de zéro** : les pieds restent posés au sol et chaque créature a son allure. Le loup rôde au pas puis **galope** quand il chasse, le crabe **marche de côté**, les morts errants boitent bras tendus et le crâne des squelettes **roule au sol** à leur mort.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Des boss redoutables",
+    "text": "**Grumm** arrache un rocher pour vous le lancer, **le Fossoyeur** fait surgir des mains de squelettes sous vos pieds et lâche les âmes de sa lanterne, **le Seigneur des Ossuaires** fait tourner ses faux et referme une cage de pieux d'os autour de vous. Chaque attaque s'annonce au sol avant de frapper.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_1280.webp",
+    "caption": "Le Seigneur des Ossuaires"
+   },
+   {
+    "title": "Sortie au grand jour",
+    "text": "Après la dernière porte des catacombes de Morteval, une galerie de terre remonte vers la lumière : on aperçoit la surface comme en sortant d'un terrier, puis on débouche dans une prairie ensoleillée.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-6-4",
@@ -96,7 +438,34 @@
   "tag": "0.6.4",
   "summary": "La forêt de Verdeclat refaite, un cimetière sous la pluie, des catacombes d'ossements, l'auto-craft à la forge et une campagne jusqu'au niveau 55.",
   "date": "2026-11-08",
-  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg"
+  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg",
+  "intro": "La forêt de Verdeclat a été entièrement refaite, un cimetière sous la pluie et des catacombes d'ossements vous attendent, la forge sait maintenant crafter toute seule et la campagne monte jusqu'au niveau 55. Bon jeu !",
+  "sections": [
+   {
+    "title": "Verdeclat refaite",
+    "text": "**La Lisière** commence par un débarquement sur une plage étroite, puis la forêt se resserre jusqu'à un arbre géant et son gardien. Le **Sentier des Os** traverse des tombes oubliées jusqu'au portail du cimetière de Morteval.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "La Lisière"
+   },
+   {
+    "title": "Cimetière et catacombes",
+    "text": "Rangées de stèles, enclos, ange en deuil, puis un grand escalier sous la crypte : les **catacombes de Morteval**, tapissées de crânes et presque noires. Votre lanterne découpe les ombres. Squelettes, morts errants, archers et spectres y gardent **le Fossoyeur** et **le Seigneur des Ossuaires**.",
+    "image": "https://play-ashfall.com/media/shots/cimetiere_1280.webp",
+    "caption": "Le cimetière de Morteval"
+   },
+   {
+    "title": "La forge travaille seule",
+    "text": "L'**auto-craft** vise un ou plusieurs affixes avec un palier minimum (« Force T3 ou mieux ») et enchaîne de vrais essais jusqu'au résultat. Le **filtre de butin** est refait, avec un aperçu réel du butin au sol et neuf préréglages.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Une campagne resserrée",
+    "text": "Niveau 1 au début, **niveau 55** sur la toute dernière carte ; les actes II et III gagnent dix tracés neufs et l'on poursuit par le chemin plutôt que par un portail.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-6-3",
@@ -105,7 +474,28 @@
   "tag": "0.6.3",
   "summary": "Un bestiaire fait main pour chaque acte, des décors qui s'animent, trois actes en avant-première et un vrai tir à l'arc.",
   "date": "2026-11-05",
-  "image": "https://play-ashfall.com/media/shots/desert.jpg"
+  "image": "https://play-ashfall.com/media/shots/desert.jpg",
+  "intro": "Chaque acte a désormais ses propres monstres, faits main, les décors s'animent et trois nouveaux actes sont ouverts en avant-première. Les archers tirent enfin comme des archers. Bon jeu !",
+  "sections": [
+   {
+    "title": "Un bestiaire par acte",
+    "text": "Aucun monstre n'est réutilisé d'un acte à l'autre : six monstres par acte, du tireur au kamikaze, et deux ou trois boss. Loups et chamans gobelins en forêt, **momies** et golems de grès au désert, élémentaires de lave dans la faille, et trois nouveaux pirates sur la côte.",
+    "image": "https://play-ashfall.com/media/shots/desert_1280.webp",
+    "caption": "Le Roi des Os au désert"
+   },
+   {
+    "title": "Trois actes en avant-première",
+    "text": "Ouverts dès le départ depuis la carte : **la Flèche Cendrée**, sanctuaire de mana suspendu au-dessus d'un gouffre, **les Fonds Engloutis** et leur récif, et **le Castel Sanguin**, ses salons et ses geôles.",
+    "image": "https://play-ashfall.com/media/shots/fleche_1280.webp",
+    "caption": "La Flèche Cendrée"
+   },
+   {
+    "title": "Décors vivants et vrai tir à l'arc",
+    "text": "Papillons, lucioles et feuilles qui tombent en forêt, virevoltants au désert, geysers dans la faille. L'arc se tient de profil, corde tirée jusqu'à la joue, et la flèche part au lâcher. On peut aussi **courir en attaquant**, et le support **Incantation Mobile** permet de bouger pendant un lancement.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-6-2",
@@ -114,7 +504,28 @@
   "tag": "0.6.2",
   "summary": "L'invocateur reçoit une vraie armée, le monde gagne la pluie, l'orage et la nuit, les talents sont remis à plat.",
   "date": "2026-11-04",
-  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg"
+  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg",
+  "intro": "L'invocateur reçoit enfin une vraie armée, le monde gagne la pluie, l'orage et la nuit, les talents sont remis à plat et des dizaines de retours du playtest sont corrigés. Merci à tous les testeurs !",
+  "sections": [
+   {
+    "title": "Une vraie armée",
+    "text": "Fini le nombre maximum de squelettes : chaque serviteur d'Os réserve de l'**essence**. Nouveaux squelettes, archers d'os et golem ; les monstres les attaquent, ils vous suivent de zone en zone. Le sort **Convocation** les rappelle au curseur, et huit supports de serviteurs arrivent avec trois légendaires d'Os.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Pluie, orage et nuit",
+    "text": "Bruine, averse ou tempête avec éclairs sur la plupart des cartes, et parfois **la nuit** : lune bleutée et lanterne pour vous éclairer. Le désert est repensé avec cinq tracés, et le **coffre du refuge** est partagé entre vos personnages.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Talents remis à plat",
+    "text": "Chaque rang ajoute la même valeur, les effets forts n'ont qu'un rang, et les **talents majeurs** s'affichent à droite de l'arbre. La compatibilité des supports est refaite : plus de support de dégâts sur une compétence qui n'en fait pas.",
+    "image": "https://play-ashfall.com/media/shots/ui_talents_1280.webp",
+    "caption": "L'arbre du Dieu de la Guerre"
+   }
+  ]
  },
  {
   "id": "0-6-1",
@@ -123,7 +534,28 @@
   "tag": "0.6.1",
   "summary": "Le feu repensé de fond en comble, de vraies musiques, des ambiances enregistrées et des sorts qui s'enchaînent librement.",
   "date": "2026-11-02",
-  "image": "https://play-ashfall.com/media/shots/cendres.jpg"
+  "image": "https://play-ashfall.com/media/shots/cendres.jpg",
+  "intro": "Le feu repensé de fond en comble, de vraies musiques et des ambiances enregistrées, des sorts qui s'enchaînent enfin librement. Bon jeu !",
+  "sections": [
+   {
+    "title": "Le feu repensé",
+    "text": "Un ennemi peut **brûler jusqu'à quatre fois** à la fois, chaque embrasement avec ses dégâts. Toucher un ennemi embrasé propage le feu à son voisin, le **Brasier** laisse un sol en feu et la Boule de feu sait revenir vers vous.",
+    "image": "https://play-ashfall.com/media/shots/cendres_1280.webp",
+    "caption": "Ignar, Salamandre ardente"
+   },
+   {
+    "title": "Des sorts qui s'enchaînent",
+    "text": "Chaque compétence attend son propre temps d'incantation, mais vous pouvez lancer un autre sort, vous téléporter ou boire un élixir pendant ce temps. Fini le Météore qui bloque le Clignement.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Musique et ambiance",
+    "text": "Un thème composé par acte, plus le refuge, l'arène et les boss. Oiseaux en forêt, vent du désert, grondement du volcan, vagues et mouettes sur la côte.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-6-0",
@@ -132,7 +564,34 @@
   "tag": "0.6.0",
   "summary": "Un quatrième acte au bord de la mer, une île refaite, les attributs, des arbres de talents repensés et un nouvel écran titre.",
   "date": "2026-11-02",
-  "image": "https://play-ashfall.com/media/shots/cote.jpg"
+  "image": "https://play-ashfall.com/media/shots/cote.jpg",
+  "intro": "Un quatrième acte au bord de la mer, une île refaite de fond en comble, des arbres de talents repensés et un tout nouvel écran titre. Bonne traversée !",
+  "sections": [
+   {
+    "title": "La Côte des Naufrageurs",
+    "text": "Cinq zones de plages, de gués et de lagons, avec enfin du **relief**, jusqu'à la carcasse d'un **galion échoué** parcourue de la proue à la poupe. Trois boss, dont le redoutable **Capitaine Barbe-Cendre**.",
+    "image": "https://play-ashfall.com/media/shots/cote_1280.webp",
+    "caption": "La Côte des Naufrageurs"
+   },
+   {
+    "title": "L'île de Hautecrête",
+    "text": "Le refuge devient une vraie île tropicale : vagues et écume, traces de pas dans le sable, feu de camp, barques qui tanguent et un ponton où se promener.",
+    "image": "https://play-ashfall.com/media/shots/hub_1280.webp",
+    "caption": "Le refuge de Hautecrête"
+   },
+   {
+    "title": "Force, Dextérité, Intelligence",
+    "text": "Chaque point d'attribut donne +0,5 % de dégâts aux compétences qui le portent. Les attributs apparaissent sur les objets, dans les talents et la fiche du personnage, avec cinq légendaires construits autour d'eux.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Cauchemars et écran titre",
+    "text": "Quatre paliers de Cauchemar plus longs, jusqu'au niveau 100. Un nouvel écran titre animé, au choix **Braises** ou **Cendres**, et une nouvelle police nette à toutes les résolutions.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-5-0",
@@ -141,7 +600,28 @@
   "tag": "0.5.0",
   "summary": "La forge refaite de fond en comble, une seule compétence de départ par classe et des icônes nettes à toutes les échelles.",
   "date": "2026-11-01",
-  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg"
+  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "La forge des cendres",
+    "text": "Trois qualités d'affixes — **Normal**, **Spécial** et **Ultime** — chacune avec ses statistiques. Un **comparatif avant/après** montre l'objet transformé ligne par ligne, avec Annuler, Reforger ou Confirmer. Les meilleurs tiers sont protégés et brillent d'un halo doré.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Un vrai départ",
+    "text": "Une seule compétence de base par classe, les autres se gagnent en jeu ; on part sans équipement, sans aura ni élixir.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Interface et options",
+    "text": "Icônes générées pour tout le jeu, infobulle épinglée au clic avec un bouton Forger direct, résolutions jusqu'à la 4K, échelle d'interface de 75 à 200 % et cinq volumes réglables.",
+    "image": "https://play-ashfall.com/media/shots/ui_inventaire_1280.webp",
+    "caption": "Inventaire et équipement"
+   }
+  ]
  },
  {
   "id": "0-4-0",
@@ -150,7 +630,28 @@
   "tag": "0.4.0",
   "summary": "Une campagne en trois actes et quinze donjons, des attaques ennemies lisibles et une palette par classe.",
   "date": "2026-10-31",
-  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg"
+  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Trois actes, quinze donjons",
+    "text": "La forêt de Verdeclat, le désert des Ossements et la faille Écarlate, chacun avec son thème, sa palette et sa musique. Le refuge devient une île posée sur la mer.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "On voit venir les coups",
+    "text": "Arcs, cercles et lignes au sol annoncent les attaques ennemies, dans la couleur de leur élément. L'arène infinie gagne des élites, et chaque carte de cauchemar tire ses modificateurs.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Une silhouette par classe",
+    "text": "Tissu, cheveux et halo des yeux changent selon la classe : on se repère d'un coup d'œil dans une arène chargée.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-3-0",
@@ -159,7 +660,28 @@
   "tag": "0.3.0",
   "summary": "Huit classes jouables, trente légendaires de plus, l'Arbre des Terres et un nouveau menu principal.",
   "date": "2026-10-30",
-  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg"
+  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Huit classes",
+    "text": "Gardien de braise, Arcaniste, Rôdeuse, Invocateur, Pyromancien, Tisse-Givre, Mande-Tempête et Porte-Peste, chacune avec sa mécanique et son arbre de classe, et des personnages enfin animés.",
+    "image": "https://play-ashfall.com/media/shots/ui_classe_1280.webp",
+    "caption": "L'arbre de classe"
+   },
+   {
+    "title": "Légendaires et Terres",
+    "text": "**48 légendaires** répartis en quatre tiers, du T4 courant au T1 rarissime, l'**Arbre des Terres**, des coffres et des bonus de carte. Le Rayon Élémentaire devient un faisceau persistant.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Menu et confort",
+    "text": "Nouveau menu principal et sélection de personnages, un seul écran de chargement, un Codex de mots-clés survolables et des options graphiques complètes.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-2-0",
@@ -168,7 +690,28 @@
   "tag": "0.2.0",
   "summary": "L'Invocateur, la canalisation à cumuls, un Tourbillon refait et une forge plus claire.",
   "date": "2026-10-26",
-  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg"
+  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "L'Invocateur",
+    "text": "Une nouvelle classe et ses serviteurs, avec l'arbre Légion, Os et Esprits et le Golem d'os.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Canaliser",
+    "text": "Chaque compétence canalisée monte un buff : le **Tourbillon**, refait, gagne 10 % de zone par cumul. Le support **Pas de Danse** permet de se déplacer sans rompre la canalisation, et la Frappe multiple répète vraiment l'attaque.",
+    "image": "https://play-ashfall.com/media/shots/ui_competences_1280.webp",
+    "caption": "Compétences et supports"
+   },
+   {
+    "title": "Forge et confort",
+    "text": "Tiers d'affixes strictement croissants, résultats possibles affichés, son et éclat à chaque forge ; un hub agrandi et un mannequin d'entraînement qu'on lance à la demande.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  },
  {
   "id": "0-1-0",
@@ -177,6 +720,27 @@
   "tag": "0.1.0",
   "summary": "La première version jouable : une campagne dans la forêt de Verdeclat, trois classes, onze arbres de talents et la forge.",
   "date": "2026-10-23",
-  "image": "https://play-ashfall.com/media/shots/lisiere.jpg"
+  "image": "https://play-ashfall.com/media/shots/lisiere.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Premier pas dans les cendres",
+    "text": "Une campagne de cinq niveaux dans la forêt de Verdeclat, un boss au bout de chacun, une **arène infinie** et un niveau de cauchemar qui monte quand on termine la campagne.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "La Lisière"
+   },
+   {
+    "title": "Trois classes, onze dieux",
+    "text": "Gardien de braise, Arcaniste et Rôdeuse, chacun avec son passif et son arbre d'ascension, et **onze arbres de talents** à talents majeurs. Compétences, supports et auras se débloquent pour tout le compte.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "La forge",
+    "text": "Modificateurs normaux, spéciaux et ultimes, re-forge en un clic, re-jet d'une ligne ou de tout l'objet, et corruption.",
+    "image": "",
+    "caption": ""
+   }
+  ]
  }
 ]

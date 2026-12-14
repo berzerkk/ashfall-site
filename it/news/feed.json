@@ -1,0 +1,746 @@
+[
+ {
+  "id": "0-14-0",
+  "url": "https://play-ashfall.com/it/news/0-14-0.html",
+  "title": "Ashfall 0.14.0 — Catacombe, arena e amici",
+  "tag": "0.14.0",
+  "summary": "Le Catacombe di Morteval completamente rifatte con un nuovo Signore degli Ossari, la Palude e la Tenuta riprese, un'arena infinita al Rifugio, e Ashfall diventa social: amici, chat e messaggi privati. Le abilità si sbloccano man mano che si sale di livello, proprie di ogni eroe.",
+  "date": "2026-12-13",
+  "image": "https://play-ashfall.com/media/shots/cover_0_14_it.jpg",
+  "intro": "Le **Catacombe di Morteval** sono completamente rifatte, la **Palude** e la **Tenuta** riprese, un'**arena infinita** apre al Rifugio e Ashfall diventa social: **amici, chat e messaggi privati**. Le abilità si sbloccano man mano che si sale di livello, proprie di ogni eroe. Buon gioco!",
+  "sections": [
+   {
+    "title": "Catacombe di Morteval",
+    "text": "Un **nuovo tracciato** dalla grande scalinata alla tomba: gallerie di femori a serpentina, sala-ossario, **navata dei mille teschi** chiusa da erpici dove i morti risorgono intorno a te, carnaio allagato, galleria dei giacenti. Arciere, Spettro e Scheletro delle Catacombe rifatti, e un **Signore degli Ossari** completamente nuovo: falce a due mani, Falce della Mietitura da cui ripararsi, colonne che crollano.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_14_1280.webp",
+    "caption": "La navata dei mille teschi"
+   },
+   {
+    "title": "Arena infinita",
+    "text": "Il **Guardiano dell'Arena** ti aspetta sulla piazza del Rifugio: nove ondate di mostri e poi **un boss estratto a caso**. Ogni vittoria sblocca il livello successivo, **5 livelli di zona più in alto**, senza limite. Fino a dove arriverai?",
+    "image": "https://play-ashfall.com/media/shots/arene_14_1280.webp",
+    "caption": "L'iscrizione all'arena"
+   },
+   {
+    "title": "Amici, chat e messaggi privati",
+    "text": "Un **profilo online** (nome, icona e cornice), una lista di **amici** che mostra dove gioca ciascuno, una **chat Globale** e **messaggi privati** tra amici, con notifiche. Il canale Globale si nasconde con un clic se preferisci giocare in tranquillità.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Abilità man mano che si sale",
+    "text": "Le abilità si **sbloccano per livello eroe**, prima per quelle della tua classe, e ogni eroe ha **la propria collezione** di gemme. Cinque nuovi supporti di **danni piatti**, un nuovo incantesimo, la **Scheggia Arcana**, e i suoi primi **aspetti** nei cosmetici.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "E anche",
+    "text": "**Palude delle Nebbie** e **Zig-Zag** rifatti, il mercante da reclutare all'inizio della Palude, **Tenuta del Castello di Sangue** ripresa, mostri che ti notano solo se ti vedono e aggirano lo scenario, eroe maschile riscolpito, mostro evidenziato in rosso al passaggio del cursore, **HDR** con Direct3D 12.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-13-0",
+  "url": "https://play-ashfall.com/it/news/0-13-0.html",
+  "title": "Ashfall 0.13.0 — Il Rifugio online",
+  "tag": "0.13.0",
+  "summary": "Goblin e lupi del Limitare della Foresta rifatti, un nuovo Cavaliere goblin e uno scenario che si spezza sotto i tuoi colpi. Ashfall va online (account Steam o Discord, casa d'aste tra giocatori), parla sei nuove lingue e il rifugio inizia il suo rifacimento.",
+  "date": "2026-12-09",
+  "image": "https://play-ashfall.com/media/shots/cover_0_13_it.jpg",
+  "intro": "I primi mostri del Limitare della Foresta sono **rifatti** e lo scenario **si spezza** sotto i tuoi colpi. Ashfall va **online** (account Steam o Discord, casa d'aste tra giocatori) e ora parla **sei nuove lingue**. Il **rifugio** inizia la sua trasformazione in un'insenatura ai piedi delle scogliere. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Mostri del Limitare della Foresta",
+    "text": "Il **Goblin Battagliero** e il **Lupo Affamato** sono completamente rifatti, ed ecco un nuovo arrivato: il **Cavaliere goblin**, in sella a un warg. I mostri ora hanno una voce, e lo **scenario si spezza** sotto i tuoi colpi su tutte le mappe.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Online",
+    "text": "All'avvio, **Gioca online** (Steam o Discord) o **offline**. I personaggi in modalità Scambio hanno ora una **casa d'aste tra giocatori**: annunci di 24 h, pagamento in deposito, consegna e incasso.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Sei nuove lingue",
+    "text": "**Spagnolo, tedesco, italiano, portoghese del Brasile, russo e coreano**, nel gioco, su questo sito e nella wiki, note di versione comprese.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Il rifugio, rifacimento in corso",
+    "text": "Prima tappa di un rifacimento **ancora in corso**: il rifugio diventa un'**insenatura a mezzaluna** addossata alle scogliere — una terrazza con la casa e la forgia, un villaggio su palafitte, un pontile, la capanna della Veggente e una **scala scavata nella scogliera** fino al belvedere.",
+    "image": "https://play-ashfall.com/media/shots/refuge_13_crique_1280.webp",
+    "caption": "L'insenatura e il suo villaggio su palafitte"
+   }
+  ]
+ },
+ {
+  "id": "0-12-0",
+  "url": "https://play-ashfall.com/it/news/0-12-0.html",
+  "title": "Ashfall 0.12.0 — La Grande Revisione",
+  "tag": "0.12.0",
+  "summary": "Una grande revisione: gli scenari di tutti e cinque gli atti e i mostri rifatti, e ognuna delle 27 armi leggendarie ha il suo aspetto. Un pulsante per segnalare un bug ovunque, un pass battaglia per ogni eroe e una visualizzazione più adatta ai portatili.",
+  "date": "2026-12-06",
+  "image": "https://play-ashfall.com/media/shots/cover_0_12_en.jpg",
+  "intro": "Ashfall riceve una **grande revisione**: gli scenari di tutti e cinque gli atti e delle Terre Erranti e i mostri sono rifatti, e ogni arma leggendaria ha finalmente un aspetto tutto suo. Un pulsante ti permette di **segnalare un bug** ovunque, il pass battaglia ora appartiene a ciascun eroe e la visualizzazione si adatta meglio ai portatili. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Un mondo rifatto",
+    "text": "Basta scenari presi in prestito da pacchetti di asset gratuiti. La **Palude delle Nebbie**, il **Sentiero delle Ossa**, le **Catacombe di Morteval**, il **Castello di Sangue** e la sua **Tenuta** sono completamente rifatti, e tutti gli altri scenari ricevono **texture dipinte**: foreste, costa e fondale marino, vulcano, neve, deserto, la Guglia Cinerea, il rifugio, il Bureau, lo spazio…",
+    "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
+    "caption": "Le passerelle della Palude delle Nebbie"
+   },
+   {
+    "title": "Il Castello di Sangue",
+    "text": "Saloni, colonne, tappeti e lampadari del **Castello di Sangue** sono stati completamente rifatti e dipinti, come il resto delle sue sale e la sua Tenuta.",
+    "image": "https://play-ashfall.com/media/shots/castel_12_1280.webp",
+    "caption": "I Grandi Saloni"
+   },
+   {
+    "title": "Un bestiario rifatto",
+    "text": "I pirati e le creature marine, i guardiani della **Guglia Cinerea**, **Morgrath**, i golem, la mummia, i ragni e le invasioni spaziali — la **Covata**, gli **Abissali**, i **Cristallini** e il **Divoratore di Stelle** — hanno nuovi modelli, sulle loro animazioni originali.",
+    "image": "https://play-ashfall.com/media/shots/pirates_12_1280.webp",
+    "caption": "Capitan Barbacenere e la sua ciurma"
+   },
+   {
+    "title": "27 armi leggendarie",
+    "text": "Ogni arma e ogni scudo leggendario ha finalmente **il suo aspetto** invece del modello della sua base: Alba Gemella e le sue due lame, la Lama del Crepuscolo ricurva come una falce, il Timbro APPROVATO, il Pennarello Nero, Cuore di Fenice, Orizzonte degli Eventi, il Lessico del Silenzio…",
+    "image": "https://play-ashfall.com/media/shots/legendaires_12_1280.webp",
+    "caption": "I 27 leggendari"
+   },
+   {
+    "title": "Segnala un bug",
+    "text": "**F2** o il pulsante in basso a destra, ovunque tu sia: l'immagine si blocca, descrivi il problema e la segnalazione arriva al team con lo screenshot e la tua posizione sulla mappa.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-11-0",
+  "url": "https://play-ashfall.com/it/news/0-11-0.html",
+  "title": "Ashfall 0.11.0 — Il Frantumatore",
+  "tag": "0.11.0",
+  "summary": "Una nuova classe, il Frantumatore, e il suo Scoppio. Il Limitare della Foresta completamente rifatto: risali un fiume dal ponte fino alla cascata. Il Codex mostra ogni mappa dal cielo, e armi a due mani, Turbine ed effetti diventano più nitidi.",
+  "date": "2026-12-04",
+  "image": "https://play-ashfall.com/media/shots/cover_0_11_en.jpg",
+  "intro": "Una nuova classe, **il Frantumatore**, fa tremare il terreno a ogni colpo. **Il Limitare della Foresta**, la primissima mappa, è completamente rifatto: risali un fiume dalla spiaggia, di ponte in cascata, attraverso una foresta sempre più fitta. Il **Codex** ora mostra ogni mappa dal cielo, e armi a due mani, Turbine ed effetti delle abilità diventano tutti più nitidi. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Il Frantumatore e il suo Scoppio",
+    "text": "Ogni attacco che va a segno innesca lo **Scoppio**, un'onda d'urto fisica ad area che parte dal bersaglio. Il Frantumatore inizia con il **Fendente Incrociato**, con una spada, un'ascia o una mazza, e il suo albero da 13 nodi gioca sul **tempo di ricarica** dello Scoppio, sulla sua **area** e sulla **Rottura Armatura**. L'onda deforma l'immagine, con un fronte luminoso, polvere e schegge.",
+    "image": "https://play-ashfall.com/media/shots/briseur_fracas_1280.webp",
+    "caption": "Lo Scoppio in piena foresta"
+   },
+   {
+    "title": "Il Limitare della Foresta, rifatto",
+    "text": "La primissima mappa cambia volto. Dalla spiaggia del naufragio **risali un fiume** verso nord: due ponti di legno, **due cascate**, una salita rocciosa accanto alle cascate, poi un altopiano dove la foresta si fa sempre più fitta. I suoni sono collocati nello scenario: il mare si affievolisce man mano che ti allontani, il fiume scorre, le cascate rombano.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_cascades_1280.webp",
+    "caption": "La prima cascata e la sua pozza"
+   },
+   {
+    "title": "Un fiume vivo",
+    "text": "L'acqua è **trasparente**: si intravede il letto di ciottoli sotto un filtro verde-azzurro, la corrente disegnata a tratti netti e, di tanto in tanto, un **pesce** che risale la corrente. Alla foce, il fiume incontra il mare. E ora puoi scendere fino all'acqua: niente più muri invisibili senza ostacoli.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_riviere_1280.webp",
+    "caption": "Il primo ponte"
+   },
+   {
+    "title": "Il Codex, dal cielo",
+    "text": "Nuova scheda **Mappe**: ogni mappa del gioco, e il rifugio, viste dall'alto, con una griglia e un pulsante **Visita** per percorrerle in volo libero, senza mostri. La scheda **Modelli 3D** mostra ogni modello del gioco.",
+    "image": "https://play-ashfall.com/media/shots/codex_cartes_1280.webp",
+    "caption": "La scheda Mappe del Codex"
+   }
+  ]
+ },
+ {
+  "id": "0-10-0",
+  "url": "https://play-ashfall.com/it/news/0-10-0.html",
+  "title": "Ashfall 0.10.0 — Classificato",
+  "tag": "0.10.0",
+  "summary": "La lega Classificato apre il Bureau e le sue dieci anomalie. Il Reliquiario delle Ceneri per gli eroi in Solitario, le Carte del Presagio della Veggente, le imprese, un fumetto introduttivo, la voce dell'eroe e nuovi guardiani.",
+  "date": "2026-11-29",
+  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg",
+  "intro": "Il più grande aggiornamento di Ashfall finora. Una nuova lega, **Classificato**, apre il Bureau e le sue dieci anomalie. Gli eroi in Solitario ricevono il **Reliquiario delle Ceneri**, la Veggente legge le **Carte del Presagio** e le **Imprese** tengono traccia di tutto ciò che compi. Il viaggio ora inizia con un **fumetto introduttivo**, l'eroe trova una voce e la campagna guadagna veri guardiani, nuove mappe e una revisione completa dei suoi scenari. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Classificato: dieci anomalie",
+    "text": "Da secoli il **Bureau** tiene in contenimento cose che non seguono le regole del mondo. Le ceneri hanno incrinato il contenimento: su alcune mappe uno strano **presagio** attende sul sentiero, e l'anomalia ti **risucchia** nel proprio spazio. **Il Testimone** si muove solo quando ti muovi tu, **l'Ascensore Zero** scende fino a −13, **il Dormiente** respira sotto i tuoi piedi… Dieci arene, dieci regole, e ogni vittoria strappa un'altra striscia di censura dal suo fascicolo.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_temoin_1280.webp",
+    "caption": "Il museo del Testimone, di notte"
+   },
+   {
+    "title": "Il Bureau e i suoi artefatti",
+    "text": "Il Bureau ha la sua isola al rifugio. **L'Agente Smith** ti accoglie; più avanti ci sono gli archivi, le celle di contenimento che si riempiono con i tuoi progressi e l'ufficio buio dove si leggono i fascicoli. Un fascicolo completamente declassificato ti permette di **fabbricare l'artefatto dell'anomalia**, un leggendario esclusivo. L'**Accreditamento** e le **righe classificate** estendono la lega.",
+    "image": "https://play-ashfall.com/media/shots/bureau_1280.webp",
+    "caption": "L'atrio del Bureau e il bancone dell'Agente Smith"
+   },
+   {
+    "title": "L'Ascensore Zero e il Dormiente",
+    "text": "Ogni anomalia si gioca in modo diverso: resistere in una cabina d'ascensore in caduta mentre il vuoto tira le porte, distruggere gli organi di un gigante sepolto senza svegliarlo, abbattere una famiglia nell'ordine della sua foto, giocare a nascondino contro Colui che Conta.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_ascenseur_1280.webp",
+    "caption": "La cabina dell'Ascensore Zero"
+   },
+   {
+    "title": "Il Reliquiario delle Ceneri",
+    "text": "Gli eroi in **Solitario** ricevono il loro equivalente della casa d'aste. La **Cenere d'Anima** guadagnata nelle Terre Erranti alimenta un albero a quattro rami (Abbondanza, Splendore, Affinità, Auspici) e compra gli **Auspici**, contratti che ricompensano con rari, leggendari o cristalli. Al rifugio, il Frassino cresce con i tuoi punti e porta un frutto per ogni Auspicio.",
+    "image": "https://play-ashfall.com/media/shots/ecran_reliquaire_1280.webp",
+    "caption": "Il Reliquiario delle Ceneri"
+   },
+   {
+    "title": "La Veggente e le Carte del Presagio",
+    "text": "**Selene, la Veggente**, pianta la sua tenda viola e oro al rifugio. I dieci set di **Carte del Presagio** cadono dal livello di zona 10; un set completo si estrae sotto un cielo astrologico animato e ricompensa con un leggendario o materiali.",
+    "image": "https://play-ashfall.com/media/shots/ecran_presages_1280.webp",
+    "caption": "Il Tavolo dei Presagi"
+   },
+   {
+    "title": "Imprese",
+    "text": "Una nuova schermata tiene traccia di tutto ciò che compi: 125 imprese, dai livelli ai gradi di Incubo, dalle Terre Erranti alle leghe, più dieci per classe. Punti e gradi di prestigio da ottenere.",
+    "image": "https://play-ashfall.com/media/shots/ecran_hauts_faits_1280.webp",
+    "caption": "La schermata delle imprese"
+   },
+   {
+    "title": "Un fumetto, una voce, un galeone",
+    "text": "Una nuova partita ora si apre con un **fumetto animato**: il naufragio, in sette tempi. L'eroe **parla**, con una voce maschile o femminile a seconda del corpo. Nella campagna abbordi **il Galeone Nero** in mare aperto, il Covo di Barbacenere diventa una grotta fortificata e sei nuovi guardiani ti attendono dall'atto III all'atto V.",
+    "image": "https://play-ashfall.com/media/shots/galion_1280.webp",
+    "caption": "Abbordaggio del Galeone Nero"
+   },
+   {
+    "title": "Talenti, classi e filtro",
+    "text": "Gli alberi di classe e dei talenti sono rivisti (punti rimborsati una volta), i Talenti passano a schermo intero con un pantheon per scegliere il tuo dio, e il pass dà 21 punti talento per eroe. Dieci nuovi affissi élite, un filtro del bottino ricostruito con evidenziazioni, un elenco degli oggetti raccolti, il supporto del controller su ogni nuova schermata e caricamenti molto più brevi completano l'aggiornamento.",
+    "image": "https://play-ashfall.com/media/shots/ecran_filtre_1280.webp",
+    "caption": "Il nuovo editor del filtro"
+   }
+  ]
+ },
+ {
+  "id": "0-9-0",
+  "url": "https://play-ashfall.com/it/news/0-9-0.html",
+  "title": "Ashfall 0.9.0 — La campagna in cinque atti",
+  "tag": "0.9.0",
+  "summary": "La campagna riscritta in cinque atti, sedici mappe create o rifatte, l'Uomo di Cenere sulle tue tracce, una mappa in rilievo per ogni atto, menu a schermo intero e un rifugio più grande.",
+  "date": "2026-11-22",
+  "image": "https://play-ashfall.com/media/shots/falaises.jpg",
+  "intro": "La campagna è riscritta in cinque atti, dalla Foresta di Verdeclat al Trono del Vulcano. Sedici mappe sono state create o completamente rifatte, ciascuna con la propria atmosfera e i propri suoni. Finalmente segui l'Uomo di Cenere. A questo si aggiungono i menu Abilità, Classe e Forgia a schermo intero e un rifugio più grande. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Cinque atti e un filo conduttore",
+    "text": "La campagna è riscritta in cinque atti, dalla **Foresta di Verdeclat** al **Trono del Vulcano**. Di mappa in mappa, **Sévrin l'Archivista**, l'Uomo di Cenere, lascia le sue tracce: saccheggia la Campana degli Abissi, ruba il Cuore delle Maree e spezza le catene della Guglia. Al Trono del Vulcano, Morgrath cade, Sévrin beve ciò che resta del demone e diventa **Sévrin-Morgrath** per un ultimo scontro. Ogni mappa ora ha la sua musica, il suo paesaggio sonoro e il suo meteo.",
+    "image": "https://play-ashfall.com/media/shots/volcan_trone_1280.webp",
+    "caption": "Il trono di Morgrath, sul bordo del cratere"
+   },
+   {
+    "title": "Dalle Scogliere alla costa dei pirati",
+    "text": "Le **Scogliere del Castello** chiudono l'atto II: una discesa a tornanti dal castello al mare, un ponte di corda sopra una cascata e un tempo dorato che volge in tempesta, con i fulmini che colpiscono il mare. L'atto III segue la **costa dei pirati**: la Spiaggia dei Naufragatori e i suoi falsi fuochi, i Guadi di Corallo, il Galeone Arenato e il **Covo di Barbacenere**, con la sua palizzata, i suoi affumicatoi e la sua nave ammiraglia.",
+    "image": "https://play-ashfall.com/media/shots/falaises_1280.webp",
+    "caption": "La tempesta scoppia sopra la cala"
+   },
+   {
+    "title": "Il mare che si ritira",
+    "text": "L'atto IV scende sotto il mare: la luminosa **Scogliera Turchese**, la carcassa gigante del **Leviatano**, le Dune Pallide e la **Fossa Silenziosa**, nera come la pece e bioluminescente. Poi il mare si ritira: il **Passo delle Ossa** attraversa un fondale prosciugato, tra croste di sale, relitti e uno scheletro di balena, fino a una necropoli sommersa che riemerge in superficie.",
+    "image": "https://play-ashfall.com/media/shots/col_baleine_1280.webp",
+    "caption": "Lo scheletro di balena del Passo delle Ossa"
+   },
+   {
+    "title": "Gelo, Guglia e Squarcio",
+    "text": "L'atto V sale nella neve, dalle **Pendici Ghiacciate** al **Ghiacciaio delle Catene**, dove le catene giganti della Vetta escono dal ghiaccio. La **Guglia** si erge sopra un abisso: il prismatico **Cuore di Cristallo**, poi il Passaggio del Crepuscolo, dove le catene cedono e lo Squarcio si tinge di rosso. Finisci sulle creste di basalto del vulcano, sopra un mare di lava, fino alla forgia di Morgrath.",
+    "image": "https://play-ashfall.com/media/shots/cristal_1280.webp",
+    "caption": "Il Cuore di Cristallo"
+   },
+   {
+    "title": "Una mappa in rilievo per ogni atto",
+    "text": "La mappa del mondo mostra ogni atto in rilievo: l'isola di Verdeclat, il Castel, la costa, il mare che si ritira, la Vetta, la Guglia e il vulcano. Le mappe restano nitide a ogni risoluzione.",
+    "image": "https://play-ashfall.com/media/shots/carte_relief3_1280.webp",
+    "caption": "L'atto III sul tavolo delle mappe"
+   },
+   {
+    "title": "Abilità, Classe e Forgia a schermo intero",
+    "text": "Tre menu passano a schermo intero. **Abilità**: un nuovo selettore per abilità e supporti. **Classe**: l'intero albero di classe, colonna dell'Incisore di Rune inclusa. **Forgia**: l'Incudine si anima a ogni colpo; scegli l'oggetto in un selettore, puoi **annullare** l'ultimo colpo o saltare l'animazione, e la forgia automatica è stata rivista. La scheda Miglioramenti del personaggio dà anche consigli su cosa fare dopo.",
+    "image": "https://play-ashfall.com/media/shots/ecran_forge_1280.webp",
+    "caption": "La Forgia a schermo intero"
+   },
+   {
+    "title": "Un rifugio più grande",
+    "text": "L'isola del rifugio si ingrandisce: una **casa** in cui puoi entrare (il forziere è dentro), una **fattoria** con dodici appezzamenti dove semini, guardi crescere i raccolti e li raccogli, il mercante, e impronte nella sabbia e nell'erba. **Maëlle**, la guardiana del faro, si stabilisce sulla spiaggia, **Ondine**, la sirena esiliata, nella sua baia, e Cliquetis diventa un teschio spettrale animato.",
+    "image": "https://play-ashfall.com/media/shots/refuge_ferme_1280.webp",
+    "caption": "La fattoria del rifugio"
+   }
+  ]
+ },
+ {
+  "id": "createur-de-build",
+  "url": "https://play-ashfall.com/it/news/createur-de-build.html",
+  "title": "Il pianificatore di build è online",
+  "tag": "Sito",
+  "summary": "Pianifica il tuo personaggio sul sito: equipaggiamento, abilità e supporti, classe, talenti, Albero delle Terre e sistema solare, con le vere regole del gioco.",
+  "date": "2026-11-17",
+  "image": "https://play-ashfall.com/media/shots/builder_en.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "L'intero personaggio, in un solo posto",
+    "text": "Il **pianificatore di build** riunisce tutto ciò che compone un personaggio di Ashfall: l'**equipaggiamento** dei dieci slot, la **barra delle abilità** con i suoi supporti, le **aure**, le **rune** dell'Incisore di Rune, l'**albero di classe**, gli **dèi** e i loro talenti maggiori, l'**Albero delle Terre** e il **sistema solare**. Scegli una classe e un livello, e il resto segue: punti talento, punti classe, slot e livelli delle gemme.",
+    "image": "https://play-ashfall.com/media/shots/builder_en_1280.webp",
+    "caption": "Equipaggiamento: la Lama del Crepuscolo e il suo tooltip"
+   },
+   {
+    "title": "L'oggetto a cui punti",
+    "text": "Per ogni slot, scegli la rarità, la base e il **livello oggetto**: vengono proposti solo i **gradi** disponibili a quel livello, con i loro intervalli di valori. Prefissi e suffissi seguono i limiti del gioco (3 e 3, al massimo 2 speciali e 2 supremi). Aggiungi energia, una **corruzione** o un **affisso glitchato**, oppure scegli direttamente un **leggendario**: l'anteprima usa il tooltip del gioco stesso.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Abilità e supporti",
+    "text": "Vengono proposti solo i **supporti che il gioco accetta** su un'abilità, con il costo in energia di ogni slot. Le **aure** calcolano la loro **riserva** come nel gioco (supporti d'aura, riserva ridotta o riservata sulla vita) e aggiungono le loro statistiche al riepilogo.",
+    "image": "https://play-ashfall.com/media/shots/builder_skills_en_1280.webp",
+    "caption": "La barra delle abilità e le aure"
+   },
+   {
+    "title": "Talenti, Terre e stelle",
+    "text": "Gli alberi degli dèi seguono le regole del gioco: soglie di colonna, prerequisiti al grado massimo, un secondo dio aperto a 10 punti. L'**Albero delle Terre** mostra a parte i suoi bonus delle mappe, e il **sistema solare** calcola il bonus di ogni orbita in base alle stelle del pianeta e alla composizione delle famiglie.",
+    "image": "https://play-ashfall.com/media/shots/builder_talents_en_1280.webp",
+    "caption": "Due dèi: Dio della Guerra e Maestro del Flusso"
+   },
+   {
+    "title": "Un riepilogo che controlla tutto",
+    "text": "A destra, il riepilogo somma le statistiche di ogni fonte — passa il cursore su una riga per vedere da dove viene — e segnala ciò che non funzionerebbe nel gioco: troppi punti, energia insufficiente, un livello richiesto troppo alto, un'arma richiesta da un'abilità.",
+    "image": "https://play-ashfall.com/media/shots/builder_solar_en_1280.webp",
+    "caption": "Il sistema solare e il riepilogo del personaggio"
+   },
+   {
+    "title": "Salva e condividi",
+    "text": "Le tue build restano **nel tuo browser**: creane quante vuoi, duplicale, rinominale. **Copia link** fornisce un indirizzo che riapre la build per chiunque, ideale per il Discord; **Esporta codice** fornisce la stessa cosa come testo. I dati arrivano direttamente dal gioco, in inglese e in francese.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-8-0",
+  "url": "https://play-ashfall.com/it/news/0-8-0.html",
+  "title": "Ashfall 0.8.0 — Lame, raggi, casa d'aste e la lega Inchiostro",
+  "tag": "0.8.0",
+  "summary": "Due famiglie di mischia e le tue ombre, raggi canalizzati, una casa d'aste, la lega Inchiostro e il gioco in inglese.",
+  "date": "2026-11-16",
+  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg",
+  "intro": "Due nuove famiglie di mischia con le loro ombre, raggi canalizzati, una casa d'aste, la lega Inchiostro, il gioco in inglese e molte rifiniture. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Fendenti e affondi",
+    "text": "La mischia ora si divide in due famiglie. I **Fendenti** spazzano un arco davanti a te: lo **Squarcio Ampio** rivisto, il **Fendente Incrociato** e la **Grande Mietitura**, che respinge tutto ciò che colpisce. I colpi multipli ripetono il fendente alternando la direzione, ogni colpo un po' più ampio. Gli **Affondi** sono una punta sottile che trapassa: **Affondo**, **Impalare**, **Raffica di Affondi** e due affondi elementali, **Affondo del Tuono** e **Picca di Gelo**.",
+    "image": "https://play-ashfall.com/media/shots/lames_fauchage_1280.webp",
+    "caption": "Grande Mietitura sulla Spiaggia dei Naufragatori"
+   },
+   {
+    "title": "Le tue ombre",
+    "text": "Una nuova statistica: le **ombre**. A ogni affondo, ciascuna appare attorno al bersaglio — una copia traslucida del tuo eroe — e sferra lo stesso colpo nello stesso istante, per il 70% dei danni. Un'ombra si mette sul lato opposto, due formano un triangolo con te, cinque circondano il bersaglio. Provengono dai supporti **Ombra Gemella** e **Branco d'Ombre** e dal nuovo albero dei talenti **Maestro d'Armi**.",
+    "image": "https://play-ashfall.com/media/shots/lames_ombres_1280.webp",
+    "caption": "Affondo del Tuono portato da tre ombre"
+   },
+   {
+    "title": "Raggi canalizzati",
+    "text": "Quattro raggi da tenere premuti — **Brace**, **Gelo**, **Fulmine** e **Vuoto** — e un **Raggio Elementale** rivisto che cambia elemento con i suoi cumuli. Il raggio si ferma sul primo nemico: la **rifrazione** lo divide poi verso altri bersagli. L'area d'effetto allarga il raggio, la portata del raggio lo allunga.",
+    "image": "https://play-ashfall.com/media/shots/rayons_1280.webp",
+    "caption": "Raggio Elementale rifratto nel Reliquiario Sospeso"
+   },
+   {
+    "title": "La casa d'aste",
+    "text": "Quando crei un personaggio, scegli **Scambi** o **Solitario**. In Scambi, la casa d'aste si apre dal menu di destra: sfoglia equipaggiamento, leggendari e materiali fino alla base che desideri, confronta ogni inserzione con ciò che indossi, e i **filtri per linea** (E, O, ALMENO) trovano il pezzo esatto. Lì puoi anche vendere i tuoi oggetti e materiali. Per ora il mercato è simulato.",
+    "image": "https://play-ashfall.com/media/shots/hdv_filtres_1280.webp",
+    "caption": "Filtri per linea: vita e almeno due resistenze"
+   },
+   {
+    "title": "La lega Inchiostro",
+    "text": "Il mondo perde i suoi colori: **pagine bianche** di carta millimetrata divorano alcune mappe e liberano mostri d'inchiostro. Riportare il colore riempie delle fiale; la **Gru** di origami si stabilisce al rifugio e le usa per aprire il **Grande Quaderno**, una mappa fatta interamente di carta di cui liberi gli origami con uno schizzo d'inchiostro.",
+    "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
+    "caption": "Una pagina bianca sul Limitare della Foresta"
+   },
+   {
+    "title": "E inoltre",
+    "text": "Il gioco è disponibile **in inglese**. I suggerimenti di gioco si propongono senza interromperti, ogni classe inizia con un'arma, le icone di tutti gli oggetti sono state rifatte, il Codex ti dice dove trovare ogni mostro, e le opzioni grafiche guadagnano SMAA, FSR 2 e una scala dell'HUD separata.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-7-0",
+  "url": "https://play-ashfall.com/it/news/0-7-0.html",
+  "title": "Ashfall 0.7.0 — L'Incisore di Rune, le leghe e il Castello",
+  "tag": "0.7.0",
+  "summary": "L'Incisore di Rune, le invasioni spaziali, gli squarci glitchati e il Castello di Sangue come atto II.",
+  "date": "2026-11-14",
+  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg",
+  "intro": "Una nona classe, due leghe (invasioni spaziali e squarci glitchati), il Castello di Sangue come atto II, un pass battaglia, il supporto del controller e una trentina di nuove abilità. Buon divertimento!",
+  "sections": [
+   {
+    "title": "L'Incisore di Rune",
+    "text": "Nona classe: l'**Incisione Runica** incide sul terreno le rune dei tuoi quattro slot, una dopo l'altra. Due glifi sovrapposti di elementi diversi **reagiscono** — Frattura Termica, Plasma, Superconduzione… — e la **Parola di Rottura** li fa detonare tutti.",
+    "image": "https://play-ashfall.com/media/shots/graveur_rupture_1280.webp",
+    "caption": "Parola di Rottura"
+   },
+   {
+    "title": "Lega Spazio",
+    "text": "Dei **buchi neri** si aprono sulle mappe e sputano alieni. Chiuderli frutta Celle di Energia: l'**astronauta** del rifugio le scambia con **spedizioni** verso dieci pianeti da conquistare, fino al **Divoratore di Stelle**.",
+    "image": "https://play-ashfall.com/media/shots/invasion_1280.webp",
+    "caption": "Invasione del Vuoto"
+   },
+   {
+    "title": "Squarci glitchati",
+    "text": "Mappe corrotte piene di bug, quattro tipi di squarci, **oggetti glitchati** con un affisso esclusivo e il **Kernel Corrotto** in fondo allo squarcio ricorsivo.",
+    "image": "https://play-ashfall.com/media/shots/glitch_monde_1280.webp",
+    "caption": "Una mappa non più renderizzata da uno squarcio"
+   },
+   {
+    "title": "Il Castello di Sangue",
+    "text": "Il Castello diventa l'**atto II**, con i suoi quattro guardiani: il Boia delle Segrete, la Contessa Scarlatta, Ser Morvan e il Guardiano della Navata. La Tenuta del Castello apre la strada sotto una luna di sangue.",
+    "image": "https://play-ashfall.com/media/shots/castel_1280.webp",
+    "caption": "I Grandi Saloni"
+   }
+  ]
+ },
+ {
+  "id": "0-6-5",
+  "url": "https://play-ashfall.com/it/news/0-6-5.html",
+  "title": "Ashfall 0.6.5 — Mostri vivi, boss temibili e uscita alla luce del giorno",
+  "tag": "0.6.5",
+  "summary": "I mostri dei primi livelli si muovono come vere creature, ogni boss ha i suoi attacchi e le catacombe sbucano all'aperto.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/catacombes.jpg",
+  "intro": "I mostri dei primi tre livelli si muovono finalmente come vere creature, ogni boss ha i suoi attacchi e le catacombe sbucano all'aperto. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Mostri vivi",
+    "text": "Il lupo, il granchio, i goblin, gli scheletri, i morti erranti e gli spettri sono stati **animati da zero**: i piedi restano ben piantati a terra e ogni creatura ha la sua andatura. Il lupo si aggira al passo, poi **galoppa** quando caccia, il granchio **cammina di lato**, i morti erranti zoppicano a braccia tese e i teschi degli scheletri **rotolano a terra** quando muoiono.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Boss temibili",
+    "text": "**Grumm** strappa un macigno per lanciartelo addosso, **il Becchino** fa spuntare mani scheletriche sotto i tuoi piedi e libera le anime della sua lanterna, **il Signore degli Ossari** fa roteare le sue falci e chiude attorno a te una gabbia di punte d'osso. Ogni attacco è segnalato a terra prima di colpire.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_1280.webp",
+    "caption": "Il Signore degli Ossari"
+   },
+   {
+    "title": "Alla luce del giorno",
+    "text": "Oltre l'ultima porta delle catacombe di Morteval, un tunnel di terra sale verso la luce: intravedi la superficie come uscendo da una tana, poi sbuchi in un prato assolato.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-4",
+  "url": "https://play-ashfall.com/it/news/0-6-4.html",
+  "title": "Ashfall 0.6.4 — Cimitero, catacombe e una nuova forgia",
+  "tag": "0.6.4",
+  "summary": "La foresta di Verdeclat rifatta, un cimitero sotto la pioggia, catacombe d'ossa, la forgia automatica e una campagna fino al livello 55.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg",
+  "intro": "La foresta di Verdeclat è stata completamente rifatta, ti attendono un cimitero sotto la pioggia e catacombe d'ossa, la forgia ora può lavorare da sola e la campagna arriva fino al livello 55. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Verdeclat rifatta",
+    "text": "**Il Limitare della Foresta** si apre con uno sbarco su una spiaggia stretta, poi la foresta si chiude fino a un albero gigante e al suo guardiano. **Il Sentiero delle Ossa** si snoda tra tombe dimenticate fino al cancello del cimitero di Morteval.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "Il Limitare della Foresta"
+   },
+   {
+    "title": "Cimitero e catacombe",
+    "text": "File di lapidi, recinti, un angelo in lutto, poi una grande scalinata sotto la cripta: le **catacombe di Morteval**, tappezzate di teschi e quasi completamente buie. La tua lanterna squarcia le ombre. Scheletri, morti erranti, arcieri e spettri proteggono **il Becchino** e **il Signore degli Ossari**.",
+    "image": "https://play-ashfall.com/media/shots/cimetiere_1280.webp",
+    "caption": "Il cimitero di Morteval"
+   },
+   {
+    "title": "La forgia lavora da sola",
+    "text": "La **forgia automatica** punta a uno o più affissi con un grado minimo («Forza T3 o migliore») ed esegue tentativi reali finché non ci arriva. Il **filtro del bottino** è rifatto, con una vera anteprima del bottino a terra e nove preset.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Una campagna più compatta",
+    "text": "Livello 1 all'inizio, **livello 55** sull'ultimissima mappa; gli atti II e III guadagnano dieci nuovi tracciati e prosegui lungo il sentiero invece che attraverso un portale.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-3",
+  "url": "https://play-ashfall.com/it/news/0-6-3.html",
+  "title": "Ashfall 0.6.3 — Bestiari e abissi",
+  "tag": "0.6.3",
+  "summary": "Un bestiario fatto a mano per ogni atto, scenari che prendono vita, tre atti in accesso anticipato e un vero tiro con l'arco.",
+  "date": "2026-11-05",
+  "image": "https://play-ashfall.com/media/shots/desert.jpg",
+  "intro": "Ogni atto ora ha i suoi mostri fatti a mano, gli scenari prendono vita e tre nuovi atti sono aperti in accesso anticipato. Gli arcieri finalmente tirano come arcieri. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Un bestiario per atto",
+    "text": "Nessun mostro viene riutilizzato da un atto all'altro: sei mostri per atto, dal tiratore al kamikaze, e due o tre boss. Lupi e sciamani goblin nella foresta, **mummie** e golem di arenaria nel deserto, elementali di lava nello squarcio e tre nuovi pirati sulla costa.",
+    "image": "https://play-ashfall.com/media/shots/desert_1280.webp",
+    "caption": "Il Re delle Ossa nel deserto"
+   },
+   {
+    "title": "Tre atti in accesso anticipato",
+    "text": "Aperti fin dall'inizio sulla mappa: **la Guglia Cinerea**, un santuario di mana sospeso sopra un abisso, **gli Abissi Sommersi** e la loro barriera corallina, e **il Castello di Sangue**, con i suoi saloni e le sue segrete.",
+    "image": "https://play-ashfall.com/media/shots/fleche_1280.webp",
+    "caption": "La Guglia Cinerea"
+   },
+   {
+    "title": "Scenari vivi e vero tiro con l'arco",
+    "text": "Farfalle, lucciole e foglie che cadono nella foresta, rotolacampo nel deserto, geyser nello squarcio. L'arco si tiene di profilo, la corda tirata fino alla guancia, e la freccia parte al rilascio. Puoi anche **correre mentre attacchi**, e il supporto **Lancio in Movimento** ti permette di muoverti mentre lanci.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-2",
+  "url": "https://play-ashfall.com/it/news/0-6-2.html",
+  "title": "Ashfall 0.6.2 — Ossa, tempeste e una grande pulizia",
+  "tag": "0.6.2",
+  "summary": "L'Evocatore riceve un vero esercito, il mondo guadagna pioggia, temporali e notte, e i talenti sono ricostruiti.",
+  "date": "2026-11-04",
+  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg",
+  "intro": "L'Evocatore riceve finalmente un vero esercito, il mondo guadagna pioggia, temporali e notte, i talenti sono ricostruiti e decine di segnalazioni dei playtest sono corrette. Grazie a tutti i tester!",
+  "sections": [
+   {
+    "title": "Un vero esercito",
+    "text": "Niente più numero massimo di scheletri: ogni servitore d'Osso riserva **essenza**. Nuovi scheletri, arcieri d'ossa e golem; i mostri li attaccano e loro ti seguono di zona in zona. L'incantesimo **Adunata** li richiama verso il cursore, e arrivano otto supporti per servitori insieme a tre leggendari d'Osso.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Pioggia, temporali e notte",
+    "text": "Pioggerella, acquazzone o temporale sulla maggior parte delle mappe, e a volte la **notte**: una luna bluastra e una lanterna per illuminarti la strada. Il deserto è ridisegnato con cinque tracciati, e il **forziere del rifugio** è condiviso tra i tuoi personaggi.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Talenti ricostruiti",
+    "text": "Ogni grado aggiunge lo stesso valore, gli effetti forti hanno un solo grado e i **talenti maggiori** sono mostrati a destra dell'albero. La compatibilità dei supporti è rifatta: niente più supporto di danni su un'abilità che non ne infligge.",
+    "image": "https://play-ashfall.com/media/shots/ui_talents_1280.webp",
+    "caption": "L'albero del Dio della Guerra"
+   }
+  ]
+ },
+ {
+  "id": "0-6-1",
+  "url": "https://play-ashfall.com/it/news/0-6-1.html",
+  "title": "Ashfall 0.6.1 — Braci e spruzzi di mare",
+  "tag": "0.6.1",
+  "summary": "Il fuoco ripensato da cima a fondo, vera musica, ambienti registrati e incantesimi che si concatenano liberamente.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cendres.jpg",
+  "intro": "Il fuoco ripensato da cima a fondo, vera musica e atmosfere registrate, incantesimi che finalmente si concatenano liberamente. Buon divertimento!",
+  "sections": [
+   {
+    "title": "Il fuoco ripensato",
+    "text": "Un nemico può **bruciare fino a quattro volte** contemporaneamente, ogni incendio con i suoi danni. Colpire un nemico incendiato propaga il fuoco al suo vicino, il **Rogo** lascia un terreno in fiamme e la Palla di Fuoco può tornare da te.",
+    "image": "https://play-ashfall.com/media/shots/cendres_1280.webp",
+    "caption": "Ignar, Salamandra Ardente"
+   },
+   {
+    "title": "Incantesimi che si concatenano",
+    "text": "Ogni abilità attende il proprio tempo di lancio, ma nel frattempo puoi lanciare un altro incantesimo, teletrasportarti o bere un elisir. Niente più Meteora che blocca la tua Traslazione.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Musica e atmosfera",
+    "text": "Un tema composto per ogni atto, più il rifugio, l'arena e i boss. Uccelli nella foresta, vento del deserto, il brontolio del vulcano, onde e gabbiani sulla costa.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-0",
+  "url": "https://play-ashfall.com/it/news/0-6-0.html",
+  "title": "Ashfall 0.6.0 — La Costa dei Naufragatori",
+  "tag": "0.6.0",
+  "summary": "Un quarto atto sul mare, un'isola rifatta, gli attributi, alberi dei talenti ripensati e una nuova schermata del titolo.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cote.jpg",
+  "intro": "Un quarto atto sul mare, un'isola rifatta da cima a fondo, alberi dei talenti ripensati e una schermata del titolo tutta nuova. Buona traversata!",
+  "sections": [
+   {
+    "title": "La Costa dei Naufragatori",
+    "text": "Cinque zone di spiagge, guadi e lagune, finalmente con **dislivelli del terreno**, fino al relitto di un **galeone arenato** che esplori da prua a poppa. Tre boss, tra cui il temibile **Capitan Barbacenere**.",
+    "image": "https://play-ashfall.com/media/shots/cote_1280.webp",
+    "caption": "La Costa dei Naufragatori"
+   },
+   {
+    "title": "L'isola di Hautecrête",
+    "text": "Il rifugio diventa una vera isola tropicale: onde e schiuma, impronte nella sabbia, un fuoco da campo, barche che dondolano e un pontile su cui passeggiare.",
+    "image": "https://play-ashfall.com/media/shots/hub_1280.webp",
+    "caption": "Il rifugio di Hautecrête"
+   },
+   {
+    "title": "Forza, Destrezza, Intelligenza",
+    "text": "Ogni punto attributo conferisce +0,5% di danni alle abilità che lo possiedono. Gli attributi compaiono sugli oggetti, nei talenti e sulla scheda del personaggio, con cinque leggendari costruiti attorno a loro.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Incubi e schermata del titolo",
+    "text": "Quattro gradi di Incubo più lunghi, fino al livello 100. Una nuova schermata del titolo animata, in versione **Braci** o **Ceneri**, e un nuovo carattere che resta nitido a ogni risoluzione.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-5-0",
+  "url": "https://play-ashfall.com/it/news/0-5-0.html",
+  "title": "Ashfall 0.5.0 — La forgia delle ceneri",
+  "tag": "0.5.0",
+  "summary": "La forgia rifatta da cima a fondo, una sola abilità iniziale per classe e icone che restano nitide a ogni scala.",
+  "date": "2026-11-01",
+  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "La forgia delle ceneri",
+    "text": "Tre qualità di affisso — **Normale**, **Speciale** e **Supremo** — ognuna con le sue statistiche. Un **confronto prima/dopo** mostra l'oggetto trasformato riga per riga, con Annulla, Riforgia o Conferma. I gradi migliori sono protetti e brillano con un alone dorato.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Un vero inizio",
+    "text": "Una sola abilità di base per classe, le altre si ottengono giocando; inizi senza equipaggiamento, senza aura e senza elisir.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Interfaccia e opzioni",
+    "text": "Icone generate per tutto il gioco, un tooltip che si fissa con un clic con un pulsante Forgia diretto, risoluzioni fino al 4K, una scala dell'interfaccia dal 75 al 200% e cinque volumi regolabili.",
+    "image": "https://play-ashfall.com/media/shots/ui_inventaire_1280.webp",
+    "caption": "Inventario ed equipaggiamento"
+   }
+  ]
+ },
+ {
+  "id": "0-4-0",
+  "url": "https://play-ashfall.com/it/news/0-4-0.html",
+  "title": "Ashfall 0.4.0 — Tre atti, quindici dungeon",
+  "tag": "0.4.0",
+  "summary": "Una campagna in tre atti con quindici dungeon, attacchi nemici leggibili e una palette per ogni classe.",
+  "date": "2026-10-31",
+  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Tre atti, quindici dungeon",
+    "text": "La foresta di Verdeclat, il Deserto delle Ossa e lo Squarcio Scarlatto, ognuno con il suo tema, la sua palette e la sua musica. Il rifugio diventa un'isola adagiata sul mare.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Vedere arrivare i colpi",
+    "text": "Archi, cerchi e linee a terra annunciano gli attacchi nemici, nel colore del loro elemento. L'arena infinita guadagna le élite, e ogni mappa da incubo estrae i suoi modificatori.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Una silhouette per ogni classe",
+    "text": "Stoffa, capelli e il bagliore degli occhi cambiano con la classe: ti riconosci al primo sguardo in un'arena affollata.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-3-0",
+  "url": "https://play-ashfall.com/it/news/0-3-0.html",
+  "title": "Ashfall 0.3.0 — Terre, leggendari e una revisione grafica",
+  "tag": "0.3.0",
+  "summary": "Otto classi giocabili, trenta leggendari in più, l'Albero delle Terre e un nuovo menu principale.",
+  "date": "2026-10-30",
+  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Otto classi",
+    "text": "Guardiano delle Braci, Arcanista, Ramingo, Evocatore, Piromante, Tessigelo, Chiamatempeste e Portapeste, ognuno con la sua meccanica e il suo albero di classe, e personaggi finalmente animati.",
+    "image": "https://play-ashfall.com/media/shots/ui_classe_1280.webp",
+    "caption": "L'albero di classe"
+   },
+   {
+    "title": "Leggendari e Terre",
+    "text": "**48 leggendari** su quattro gradi, dal comune T4 all'estremamente raro T1, l'**Albero delle Terre**, forzieri e bonus delle mappe. Il Raggio Elementale diventa un raggio persistente.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Menu e comodità",
+    "text": "Un nuovo menu principale e una nuova selezione del personaggio, un'unica schermata di caricamento, un Codex di parole chiave consultabili al passaggio del cursore e opzioni grafiche complete.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-2-0",
+  "url": "https://play-ashfall.com/it/news/0-2-0.html",
+  "title": "Ashfall 0.2.0 — Canalizzazione, forgia e comodità",
+  "tag": "0.2.0",
+  "summary": "L'Evocatore, la canalizzazione che si cumula, un Turbine rivisto e una forgia più chiara.",
+  "date": "2026-10-26",
+  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "L'Evocatore",
+    "text": "Una nuova classe e i suoi servitori, con l'albero Legione, Ossa e Spiriti e il Golem d'Ossa.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Canalizzazione",
+    "text": "Ogni abilità canalizzata accumula un potenziamento: il **Turbine** rivisto guadagna il 10% di area per cumulo. Il supporto **Passo di Danza** ti permette di muoverti senza interrompere la canalizzazione, e Colpo Multiplo ripete davvero l'attacco.",
+    "image": "https://play-ashfall.com/media/shots/ui_competences_1280.webp",
+    "caption": "Abilità e supporti"
+   },
+   {
+    "title": "Forgia e comodità",
+    "text": "Gradi di affisso strettamente crescenti, risultati possibili mostrati, un suono e un lampo a ogni forgiatura; un hub più grande e un manichino d'addestramento da avviare a richiesta.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-1-0",
+  "url": "https://play-ashfall.com/it/news/0-1-0.html",
+  "title": "Ashfall 0.1.0 — Prima versione giocabile",
+  "tag": "0.1.0",
+  "summary": "La prima versione giocabile: una campagna nella foresta di Verdeclat, tre classi, undici alberi dei talenti e la forgia.",
+  "date": "2026-10-23",
+  "image": "https://play-ashfall.com/media/shots/lisiere.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Primi passi nelle ceneri",
+    "text": "Una campagna di cinque livelli nella foresta di Verdeclat, un boss alla fine di ciascuno, un'**arena infinita** e un livello incubo che sale quando finisci la campagna.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "Il Limitare della Foresta"
+   },
+   {
+    "title": "Tre classi, undici dèi",
+    "text": "Guardiano delle Braci, Arcanista e Ramingo, ognuno con una passiva e un albero di ascensione, e **undici alberi dei talenti** con talenti maggiori. Abilità, supporti e aure si sbloccano per l'intero account.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "La forgia",
+    "text": "Modificatori normali, speciali e supremi, riforgiatura con un clic, rilancio di una singola linea o dell'intero oggetto, e corruzione.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ }
+]

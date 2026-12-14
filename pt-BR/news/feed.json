@@ -1,0 +1,746 @@
+[
+ {
+  "id": "0-14-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-14-0.html",
+  "title": "Ashfall 0.14.0 — Catacumbas, arena e amigos",
+  "tag": "0.14.0",
+  "summary": "As Catacumbas de Morteval completamente refeitas com um novo Senhor dos Ossuários, o Pântano e o Domínio revisados, uma arena infinita no Refúgio, e Ashfall fica social: amigos, chat e mensagens privadas. As habilidades se desbloqueiam conforme você sobe de nível, exclusivas de cada herói.",
+  "date": "2026-12-13",
+  "image": "https://play-ashfall.com/media/shots/cover_0_14_pt-BR.jpg",
+  "intro": "As **Catacumbas de Morteval** são completamente refeitas, o **Pântano** e o **Domínio** revisados, uma **arena infinita** abre no Refúgio e Ashfall fica social: **amigos, chat e mensagens privadas**. As habilidades se desbloqueiam conforme você sobe de nível, exclusivas de cada herói. Bom jogo!",
+  "sections": [
+   {
+    "title": "Catacumbas de Morteval",
+    "text": "Um **novo traçado** da grande escadaria até a tumba: galerias de fêmures em caracol, sala-ossário, **nave dos mil crânios** fechada por grades onde os mortos se levantam ao seu redor, charnel inundado, galeria dos jacentes. Arqueiro, Espectro e Esqueleto das Catacumbas refeitos, e um **Senhor dos Ossuários** completamente novo: foice de duas mãos, Foice da Ceifa da qual é preciso se abrigar, colunas que desabam.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_14_1280.webp",
+    "caption": "A nave dos mil crânios"
+   },
+   {
+    "title": "Arena infinita",
+    "text": "O **Guardião da Arena** espera por você na praça do Refúgio: nove ondas de monstros e depois **um chefe sorteado**. Cada vitória desbloqueia o próximo nível, **5 níveis de zona mais alto**, sem limite. Até onde você vai chegar?",
+    "image": "https://play-ashfall.com/media/shots/arene_14_1280.webp",
+    "caption": "A inscrição na arena"
+   },
+   {
+    "title": "Amigos, chat e mensagens privadas",
+    "text": "Um **perfil online** (nome, ícone e moldura), uma lista de **amigos** que mostra onde cada um joga, um **chat Global** e **mensagens privadas** entre amigos, com notificações. O canal Global se oculta com um clique se preferir jogar tranquilo.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Habilidades ao subir de nível",
+    "text": "As habilidades se **desbloqueiam por nível de herói**, mais cedo para as da sua classe, e cada herói tem **sua própria coleção** de gemas. Cinco novos suportes de **dano fixo**, um novo feitiço, o **Estilhaço Arcano**, e suas primeiras **aparências** nos cosméticos.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "E também",
+    "text": "**Pântano das Brumas** e **Zig-Zag** refeitos, o mercador a recrutar no início do Pântano, **Domínio do Castelo de Sangue** revisado, monstros que só te notam se te veem e contornam o cenário, herói masculino resculpido, monstro circulado de vermelho ao passar o cursor, **HDR** com Direct3D 12.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-13-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-13-0.html",
+  "title": "Ashfall 0.13.0 — O Refúgio online",
+  "tag": "0.13.0",
+  "summary": "Goblins e lobos da Orla da Floresta refeitos, um novo Cavaleiro Goblin e um cenário que se quebra sob seus golpes. Ashfall fica online (conta Steam ou Discord, casa de leilões entre jogadores), fala seis novos idiomas e o refúgio começa sua reformulação.",
+  "date": "2026-12-09",
+  "image": "https://play-ashfall.com/media/shots/cover_0_13_pt-BR.jpg",
+  "intro": "Os primeiros monstros da Orla da Floresta foram **refeitos** e o cenário **se quebra** sob seus golpes. Ashfall fica **online** (conta Steam ou Discord, casa de leilões entre jogadores) e agora fala **seis novos idiomas**. O **refúgio** começa sua reformulação como uma enseada encostada nas falésias. Bom jogo!",
+  "sections": [
+   {
+    "title": "Monstros da Orla da Floresta",
+    "text": "O **Goblin Brigão** e o **Lobo Faminto** foram totalmente refeitos, e chega um novato: o **Cavaleiro Goblin**, montado num warg. Os monstros agora têm voz, e o **cenário se quebra** sob seus golpes em todos os mapas.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Online",
+    "text": "Ao iniciar, **Jogar online** (Steam ou Discord) ou **offline**. Personagens no modo Troca agora têm uma **casa de leilões entre jogadores**: anúncios de 24 h, pagamento em garantia, entrega e recebimento.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Seis novos idiomas",
+    "text": "**Espanhol, alemão, italiano, português do Brasil, russo e coreano**, no jogo, neste site e na wiki, notas de versão incluídas.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "O refúgio, reformulação em andamento",
+    "text": "Primeira etapa de uma reformulação **ainda em andamento**: o refúgio vira uma **enseada em meia-lua** encostada nas falésias — um terraço com a casa e a forja, uma vila sobre palafitas, um píer, a cabana da Vidente e uma **escada talhada na falésia** até o mirante.",
+    "image": "https://play-ashfall.com/media/shots/refuge_13_crique_1280.webp",
+    "caption": "A enseada e sua vila sobre palafitas"
+   }
+  ]
+ },
+ {
+  "id": "0-12-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-12-0.html",
+  "title": "Ashfall 0.12.0 — A Grande Reformulação",
+  "tag": "0.12.0",
+  "summary": "Uma grande reformulação: os cenários dos cinco atos e os monstros foram refeitos, e cada uma das 27 armas lendárias ganhou visual próprio. Um botão para relatar bugs de qualquer lugar, um passe de batalha para cada herói e uma tela mais adequada aos notebooks.",
+  "date": "2026-12-06",
+  "image": "https://play-ashfall.com/media/shots/cover_0_12_en.jpg",
+  "intro": "Ashfall recebe uma **grande reformulação**: os cenários dos cinco atos e das Terras Errantes e os monstros foram refeitos, e cada arma lendária finalmente tem visual próprio. Um botão permite **relatar um bug** de qualquer lugar, o passe de batalha agora pertence a cada herói e a tela se adapta melhor aos notebooks. Divirta-se!",
+  "sections": [
+   {
+    "title": "Um mundo refeito",
+    "text": "Chega de cenários tirados de pacotes de assets gratuitos. O **Pântano das Brumas**, o **Caminho dos Ossos**, as **Catacumbas de Morteval**, **O Castelo de Sangue** e seu **Domínio** foram totalmente refeitos, e todos os outros cenários ganham **texturas pintadas**: florestas, litoral e fundo do mar, vulcão, neve, deserto, o Pináculo Cinzento, o refúgio, o Bureau, o espaço…",
+    "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
+    "caption": "As passarelas do Pântano das Brumas"
+   },
+   {
+    "title": "O Castelo de Sangue",
+    "text": "Os salões, colunas, tapetes e lustres d'**O Castelo de Sangue** foram totalmente refeitos e pintados, assim como o resto das suas salas e o seu Domínio.",
+    "image": "https://play-ashfall.com/media/shots/castel_12_1280.webp",
+    "caption": "Os Grandes Salões"
+   },
+   {
+    "title": "Um bestiário refeito",
+    "text": "Piratas e criaturas marinhas, os guardiões do **Pináculo Cinzento**, **Morgrath**, golems, a múmia, as aranhas e as invasões espaciais — o **Enxame**, os **Abissais**, os **Cristalinos** e o **Devorador de Estrelas** — ganham novos modelos, com suas animações originais.",
+    "image": "https://play-ashfall.com/media/shots/pirates_12_1280.webp",
+    "caption": "O Capitão Barba-Cinza e sua tripulação"
+   },
+   {
+    "title": "27 armas lendárias",
+    "text": "Cada arma e escudo lendário finalmente tem **visual próprio** em vez do modelo da sua base: a Aurora Gêmea e suas duas lâminas, a Lâmina do Crepúsculo curvada como uma foice, o Carimbo APROVADO, o Marcador Preto, o Coração de Fênix, o Horizonte de Eventos, o Léxico do Silêncio…",
+    "image": "https://play-ashfall.com/media/shots/legendaires_12_1280.webp",
+    "caption": "Os 27 lendários"
+   },
+   {
+    "title": "Relatar um bug",
+    "text": "**F2** ou o botão no canto inferior direito, de qualquer lugar: a imagem congela, você descreve o problema e o relatório chega à equipe com a captura de tela e a sua posição no mapa.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-11-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-11-0.html",
+  "title": "Ashfall 0.11.0 — O Rompedor",
+  "tag": "0.11.0",
+  "summary": "Uma nova classe, o Rompedor, e seu Estouro. A Orla da Floresta totalmente refeita: siga um rio correnteza acima, da ponte até a cachoeira. O Códice mostra cada mapa visto do céu, e as armas de duas mãos, o Redemoinho e os efeitos ficam mais nítidos.",
+  "date": "2026-12-04",
+  "image": "https://play-ashfall.com/media/shots/cover_0_11_en.jpg",
+  "intro": "Uma nova classe, **o Rompedor**, faz o chão tremer a cada acerto. **A Orla da Floresta**, o primeiro mapa de todos, foi totalmente refeita: você segue um rio correnteza acima a partir da praia, de ponte em cachoeira, por uma floresta cada vez mais densa. O **Códice** agora mostra cada mapa visto do céu, e as armas de duas mãos, o Redemoinho e os efeitos das habilidades ficam mais nítidos. Divirta-se!",
+  "sections": [
+   {
+    "title": "O Rompedor e seu Estouro",
+    "text": "Cada ataque que acerta dispara o **Estouro**, uma onda de choque física em área que parte do alvo. O Rompedor começa com **Corte Cruzado**, com uma espada, um machado ou uma maça, e sua árvore de 13 nós joga com a **recarga** do Estouro, sua **área** e a **Quebra-Armadura**. A onda distorce a imagem, com uma frente luminosa, poeira e estilhaços.",
+    "image": "https://play-ashfall.com/media/shots/briseur_fracas_1280.webp",
+    "caption": "O Estouro no meio da floresta"
+   },
+   {
+    "title": "A Orla da Floresta, refeita",
+    "text": "O primeiro mapa de todos ganha uma cara nova. Da praia do naufrágio, você **segue um rio correnteza acima** rumo ao norte: duas pontes de madeira, **duas cachoeiras**, uma subida rochosa ao lado das quedas e depois um planalto onde a floresta fica cada vez mais densa. Os sons estão posicionados no cenário: o mar some à medida que você se afasta, o rio corre, as cachoeiras rugem.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_cascades_1280.webp",
+    "caption": "A primeira cachoeira e seu poço"
+   },
+   {
+    "title": "Um rio vivo",
+    "text": "A água é **transparente**: dá para ver o leito de seixos sob um filtro verde-azulado, a correnteza desenhada em traços nítidos e, de vez em quando, um **peixe** nadando contra a corrente. Na foz, o rio encontra o mar. E agora você pode descer até a água: chega de paredes invisíveis sem obstáculo.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_riviere_1280.webp",
+    "caption": "A primeira ponte"
+   },
+   {
+    "title": "O Códice, visto do céu",
+    "text": "Nova aba **Mapas**: todos os mapas do jogo, e o refúgio, vistos do alto, com uma grade e um botão **Visitar** para percorrê-los voando livremente, sem monstros. A aba **Modelos 3D** mostra todos os modelos do jogo.",
+    "image": "https://play-ashfall.com/media/shots/codex_cartes_1280.webp",
+    "caption": "A aba Mapas do Códice"
+   }
+  ]
+ },
+ {
+  "id": "0-10-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-10-0.html",
+  "title": "Ashfall 0.10.0 — Confidencial",
+  "tag": "0.10.0",
+  "summary": "A liga Confidencial abre o Bureau e suas dez anomalias. O Relicário das Cinzas para os heróis Solo, as Cartas de Presságio da Vidente, conquistas, um quadrinho de introdução, a voz do herói e novos guardiões.",
+  "date": "2026-11-29",
+  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg",
+  "intro": "A maior atualização de Ashfall até agora. Uma nova liga, **Confidencial**, abre o Bureau e suas dez anomalias. Os heróis Solo ganham o **Relicário das Cinzas**, a Vidente lê as **Cartas de Presságio** e as **Conquistas** registram tudo o que você realiza. A jornada agora começa com um **quadrinho de introdução**, o herói ganha voz e a campanha ganha guardiões de verdade, novos mapas e uma revisão completa dos cenários. Divirta-se!",
+  "sections": [
+   {
+    "title": "Confidencial: dez anomalias",
+    "text": "Há séculos o **Bureau** contém coisas que não seguem as regras do mundo. As cinzas racharam a contenção: em alguns mapas, um estranho **presságio** espera no caminho, e a anomalia **puxa** você para o seu próprio espaço. **A Testemunha** só se move quando você se move, o **Elevador Zero** desce até o −13, **o Adormecido** respira sob seus pés… Dez arenas, dez regras, e cada vitória arranca mais uma faixa de censura do seu dossiê.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_temoin_1280.webp",
+    "caption": "O museu da Testemunha, à noite"
+   },
+   {
+    "title": "O Bureau e seus artefatos",
+    "text": "O Bureau tem sua própria ilha no refúgio. O **Agente Smith** recebe você; mais adiante ficam os arquivos, as celas de contenção que se enchem com o seu progresso e o escritório escuro onde os dossiês são lidos. Um dossiê totalmente desclassificado permite **criar o artefato da anomalia**, um lendário exclusivo. O **Credenciamento** e as **linhas confidenciais** ampliam a liga.",
+    "image": "https://play-ashfall.com/media/shots/bureau_1280.webp",
+    "caption": "O saguão do Bureau e a recepção do Agente Smith"
+   },
+   {
+    "title": "O Elevador Zero e o Adormecido",
+    "text": "Cada anomalia joga de um jeito diferente: aguente firme numa cabine de elevador em queda enquanto o vazio puxa as portas, destrua os órgãos de um gigante enterrado sem acordá-lo, derrube uma família na ordem da sua foto, brinque de esconde-esconde contra Aquele que Conta.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_ascenseur_1280.webp",
+    "caption": "A cabine do Elevador Zero"
+   },
+   {
+    "title": "O Relicário das Cinzas",
+    "text": "Os heróis **Solo** ganham o seu equivalente da casa de leilões. A **Cinza de Alma** obtida nas Terras Errantes alimenta uma árvore de quatro ramos (Abundância, Esplendor, Afinidade, Augúrios) e compra **Augúrios**, contratos que rendem raros, lendários ou cristais. No refúgio, a Árvore das Cinzas cresce com os seus pontos e dá um fruto por Augúrio.",
+    "image": "https://play-ashfall.com/media/shots/ecran_reliquaire_1280.webp",
+    "caption": "O Relicário das Cinzas"
+   },
+   {
+    "title": "A Vidente e as Cartas de Presságio",
+    "text": "**Selene, a Vidente**, arma sua tenda roxa e dourada no refúgio. Os dez conjuntos de **Cartas de Presságio** caem a partir do nível de zona 10; um conjunto completo é tirado sob um céu astrológico animado e rende um lendário ou materiais.",
+    "image": "https://play-ashfall.com/media/shots/ecran_presages_1280.webp",
+    "caption": "A mesa de Presságios"
+   },
+   {
+    "title": "Conquistas",
+    "text": "Uma nova tela registra tudo o que você realiza: 125 conquistas, dos níveis aos graus de Pesadelo, das Terras Errantes às ligas, mais dez por classe. Pontos e patentes de prestígio para ganhar.",
+    "image": "https://play-ashfall.com/media/shots/ecran_hauts_faits_1280.webp",
+    "caption": "A tela de conquistas"
+   },
+   {
+    "title": "Um quadrinho, uma voz, um galeão",
+    "text": "Um novo jogo agora começa com um **quadrinho animado**: o naufrágio, em sete quadros. O herói **fala**, com voz masculina ou feminina conforme o corpo. Na campanha, você aborda **O Galeão Negro** em mar aberto, o Covil de Barba-Cinza vira uma caverna fortificada e seis novos guardiões esperam do Ato III ao Ato V.",
+    "image": "https://play-ashfall.com/media/shots/galion_1280.webp",
+    "caption": "A abordagem do Galeão Negro"
+   },
+   {
+    "title": "Talentos, classes e filtro",
+    "text": "As árvores de classe e de talentos foram reformuladas (pontos reembolsados uma vez), os Talentos passam para tela cheia com um panteão para escolher o seu deus, e o passe dá 21 pontos de talento por herói. Dez novos afixos de elite, um filtro de saque reconstruído com destaques, um registro de coleta, suporte a controle em todas as novas telas e carregamentos muito mais curtos completam a atualização.",
+    "image": "https://play-ashfall.com/media/shots/ecran_filtre_1280.webp",
+    "caption": "O novo editor de filtro"
+   }
+  ]
+ },
+ {
+  "id": "0-9-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-9-0.html",
+  "title": "Ashfall 0.9.0 — A campanha em cinco atos",
+  "tag": "0.9.0",
+  "summary": "A campanha reescrita em cinco atos, dezesseis mapas criados ou refeitos, o Homem de Cinza no seu encalço, um mapa em relevo para cada ato, menus em tela cheia e um refúgio maior.",
+  "date": "2026-11-22",
+  "image": "https://play-ashfall.com/media/shots/falaises.jpg",
+  "intro": "A campanha foi reescrita em cinco atos, da Floresta de Verdeclat ao Trono do Vulcão. Dezesseis mapas foram criados ou totalmente refeitos, cada um com sua atmosfera e seus sons. Finalmente, você segue o Homem de Cinza. Somam-se a isso menus de Habilidades, Classe e Forja em tela cheia e um refúgio maior. Divirta-se!",
+  "sections": [
+   {
+    "title": "Cinco atos e um fio condutor",
+    "text": "A campanha foi reescrita em cinco atos, da **Floresta de Verdeclat** ao **Trono do Vulcão**. De mapa em mapa, **Sévrin, o Arquivista**, o Homem de Cinza, deixa os seus rastros: ele saqueia o Sino das Profundezas, rouba o Coração das Marés e rompe as correntes do Pináculo. No Trono do Vulcão, Morgrath cai, Sévrin bebe o que resta do demônio e se torna **Sévrin-Morgrath** para uma última luta. Cada mapa agora tem sua própria música, ambientação sonora e clima.",
+    "image": "https://play-ashfall.com/media/shots/volcan_trone_1280.webp",
+    "caption": "O trono de Morgrath, na borda da cratera"
+   },
+   {
+    "title": "Dos Penhascos à costa pirata",
+    "text": "**Os Penhascos do Castelo** encerram o Ato II: uma descida em zigue-zague do castelo até o mar, uma ponte de cordas sobre uma cachoeira e um clima dourado que vira tempestade, com raios caindo no mar. O Ato III segue a **costa pirata**: a Praia dos Naufrágios e seus faróis falsos, os Vaus de Coral, o Galeão Encalhado e **o Covil de Barba-Cinza**, com sua paliçada, seus defumadouros e sua nau capitânia.",
+    "image": "https://play-ashfall.com/media/shots/falaises_1280.webp",
+    "caption": "A tempestade desaba sobre a enseada"
+   },
+   {
+    "title": "O mar que recua",
+    "text": "O Ato IV vai para o fundo do mar: o luminoso **Recife Turquesa**, a carcaça gigante do **Leviatã**, as Dunas Pálidas e a **Fossa Silenciosa**, escura como breu e bioluminescente. Depois o mar recua: o **Passo dos Ossos** atravessa um leito marinho seco, entre crostas de sal, destroços e um esqueleto de baleia, até uma necrópole submersa que volta à superfície.",
+    "image": "https://play-ashfall.com/media/shots/col_baleine_1280.webp",
+    "caption": "O esqueleto de baleia do Passo dos Ossos"
+   },
+   {
+    "title": "Gelo, Pináculo e Fenda",
+    "text": "O Ato V sobe para a neve, dos **Contrafortes Gelados** à **Geleira das Correntes**, onde as correntes gigantes do Pico saem do gelo. O **Pináculo** se ergue sobre um abismo: o prismático **Coração de Cristal**, depois a Passagem do Crepúsculo, onde as correntes cedem e a Fenda brilha em vermelho. Você termina nas cristas de basalto do vulcão, acima de um mar de lava, até a forja de Morgrath.",
+    "image": "https://play-ashfall.com/media/shots/cristal_1280.webp",
+    "caption": "O Coração de Cristal"
+   },
+   {
+    "title": "Um mapa em relevo para cada ato",
+    "text": "O mapa-múndi mostra cada ato em relevo: a ilha de Verdeclat, o Castelo, a costa, o mar que recua, o Pico, o Pináculo e o vulcão. Os mapas continuam nítidos em qualquer resolução.",
+    "image": "https://play-ashfall.com/media/shots/carte_relief3_1280.webp",
+    "caption": "O Ato III na mesa do mapa"
+   },
+   {
+    "title": "Habilidades, Classe e Forja em tela cheia",
+    "text": "Três menus passam para tela cheia. **Habilidades**: um novo seletor de habilidades e suportes. **Classe**: a árvore de classe inteira, incluindo a coluna do Entalhador de Runas. **Forja**: a bigorna ganha vida a cada golpe; você escolhe o item num seletor, pode **desfazer** o último golpe ou pular a animação, e a forja automática foi reformulada. A aba Melhorias do personagem também dá conselhos sobre o que fazer em seguida.",
+    "image": "https://play-ashfall.com/media/shots/ecran_forge_1280.webp",
+    "caption": "A Forja em tela cheia"
+   },
+   {
+    "title": "Um refúgio maior",
+    "text": "A ilha do refúgio cresce: uma **casa** onde você pode entrar (o baú fica lá dentro), uma **fazenda** com doze canteiros onde você semeia, vê as plantas crescerem e faz a colheita, o mercador, e pegadas na areia e na grama. **Maëlle**, a faroleira, se instala na praia, **Ondine**, a sereia exilada, na sua baía, e Cliquetis vira um crânio espectral animado.",
+    "image": "https://play-ashfall.com/media/shots/refuge_ferme_1280.webp",
+    "caption": "A fazenda do refúgio"
+   }
+  ]
+ },
+ {
+  "id": "createur-de-build",
+  "url": "https://play-ashfall.com/pt-BR/news/createur-de-build.html",
+  "title": "O planejador de builds está no ar",
+  "tag": "Site",
+  "summary": "Planeje o seu personagem no site: equipamento, habilidades e suportes, classe, talentos, Árvore das Terras e sistema solar, com as regras reais do jogo.",
+  "date": "2026-11-17",
+  "image": "https://play-ashfall.com/media/shots/builder_en.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "O personagem inteiro, num só lugar",
+    "text": "O **planejador de builds** reúne tudo o que forma um personagem de Ashfall: o **equipamento** dos dez espaços, a **barra de habilidades** com seus suportes, as **auras**, as **runas** do Entalhador de Runas, a **árvore de classe**, os **deuses** e seus talentos principais, a **Árvore das Terras** e o **sistema solar**. Escolha uma classe e um nível, e o resto acompanha: pontos de talento, pontos de classe, espaços e níveis de gema.",
+    "image": "https://play-ashfall.com/media/shots/builder_en_1280.webp",
+    "caption": "Equipamento: a Lâmina do Crepúsculo e sua dica"
+   },
+   {
+    "title": "O item que você procura",
+    "text": "Para cada espaço, escolha a raridade, a base e o **nível do item**: só são oferecidos os **graus** disponíveis nesse nível, com suas faixas de valores. Prefixos e sufixos seguem os limites do jogo (3 e 3, no máximo 2 especiais e 2 supremos). Adicione energia, uma **corrupção** ou um **afixo glitchado**, ou escolha diretamente um **lendário**: a prévia usa a própria dica do jogo.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Habilidades e suportes",
+    "text": "Só são oferecidos os **suportes que o jogo aceita** numa habilidade, com o custo de energia de cada espaço. As **auras** calculam a sua **reserva** como no jogo (suportes de aura, reserva reduzida ou reservada na vida) e somam seus atributos ao resumo.",
+    "image": "https://play-ashfall.com/media/shots/builder_skills_en_1280.webp",
+    "caption": "A barra de habilidades e as auras"
+   },
+   {
+    "title": "Talentos, Terras e estrelas",
+    "text": "As árvores dos deuses seguem as regras do jogo: limiares de coluna, pré-requisitos no grau máximo, um segundo deus aberto com 10 pontos. A **Árvore das Terras** mostra seus bônus de mapa à parte, e o **sistema solar** calcula o bônus de cada órbita a partir das estrelas do planeta e da composição das famílias.",
+    "image": "https://play-ashfall.com/media/shots/builder_talents_en_1280.webp",
+    "caption": "Dois deuses: Deus da Guerra e Mestre do Fluxo"
+   },
+   {
+    "title": "Um resumo que confere tudo",
+    "text": "À direita, o resumo soma os atributos de todas as fontes — passe o mouse sobre uma linha para ver de onde ela vem — e aponta o que não funcionaria no jogo: pontos demais, energia insuficiente, nível exigido alto demais, uma arma exigida por uma habilidade.",
+    "image": "https://play-ashfall.com/media/shots/builder_solar_en_1280.webp",
+    "caption": "O sistema solar e o resumo do personagem"
+   },
+   {
+    "title": "Salvar e compartilhar",
+    "text": "Suas builds ficam **no seu navegador**: crie quantas quiser, duplique, renomeie. **Copiar link** gera um endereço que reabre a build para qualquer pessoa, ideal para o Discord; **Exportar código** gera a mesma coisa em texto. Os dados vêm direto do jogo, em inglês e francês.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-8-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-8-0.html",
+  "title": "Ashfall 0.8.0 — Lâminas, feixes, casa de leilões e a liga da Tinta",
+  "tag": "0.8.0",
+  "summary": "Duas famílias de corpo a corpo e suas sombras, feixes canalizados, uma casa de leilões, a liga da Tinta e o jogo em inglês.",
+  "date": "2026-11-16",
+  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg",
+  "intro": "Duas novas famílias de corpo a corpo com suas sombras, feixes canalizados, uma casa de leilões, a liga da Tinta, o jogo em inglês e muito acabamento. Divirta-se!",
+  "sections": [
+   {
+    "title": "Cortes e estocadas",
+    "text": "O corpo a corpo agora se divide em duas famílias. Os **cortes** varrem um arco à sua frente: o reformulado **Talho**, o **Corte Cruzado** e a **Grande Ceifada**, que repele tudo o que atinge. Os golpes múltiplos repetem o movimento, alternando a direção, cada golpe um pouco mais largo. As **estocadas** são uma ponta fina que atravessa: **Estocada**, **Empalar**, **Saraivada de Estocadas** e duas estocadas elementais, **Estocada Trovejante** e **Pique de Gelo**.",
+    "image": "https://play-ashfall.com/media/shots/lames_fauchage_1280.webp",
+    "caption": "Grande Ceifada na Praia dos Naufrágios"
+   },
+   {
+    "title": "Suas sombras",
+    "text": "Um novo atributo: as **sombras**. A cada estocada, cada uma aparece ao redor do alvo — uma cópia translúcida do seu herói — e desfere o mesmo golpe no mesmo instante, com 70% do dano. Uma sombra fica do lado oposto, duas formam um triângulo com você, cinco cercam o alvo. Elas vêm dos suportes **Sombra Gêmea** e **Matilha de Sombras** e da nova árvore de talentos **Mestre das Armas**.",
+    "image": "https://play-ashfall.com/media/shots/lames_ombres_1280.webp",
+    "caption": "Estocada Trovejante com três sombras"
+   },
+   {
+    "title": "Feixes canalizados",
+    "text": "Quatro feixes para manter pressionados — **Brasas**, **Gelo**, **Raios** e **Vazio** — e um **Feixe Elemental** reformulado que muda de elemento com seus acúmulos. O feixe para no primeiro inimigo: a **refração** então o divide rumo a outros alvos. A área de efeito alarga o feixe, e o alcance do feixe o alonga.",
+    "image": "https://play-ashfall.com/media/shots/rayons_1280.webp",
+    "caption": "Feixe Elemental refratado no Relicário Suspenso"
+   },
+   {
+    "title": "A casa de leilões",
+    "text": "Ao criar um personagem, você escolhe **Troca** ou **Solo**. Em Troca, a casa de leilões abre pelo menu da direita: navegue por equipamentos, lendários e materiais até a base que você quer, compare cada anúncio com o que você está usando, e os **filtros de linha** (E, OU, PELO MENOS) encontram a peça exata. Você também pode vender seus itens e materiais lá. Por enquanto, o mercado é simulado.",
+    "image": "https://play-ashfall.com/media/shots/hdv_filtres_1280.webp",
+    "caption": "Filtros de linha: vida e pelo menos duas resistências"
+   },
+   {
+    "title": "A liga da Tinta",
+    "text": "O mundo perde a cor: **páginas em branco** de papel quadriculado corroem alguns mapas e liberam monstros de tinta. Devolver a cor enche frascos; a **Garça** de origami se instala no refúgio e os usa para abrir o **Grande Caderno**, um mapa feito inteiramente de papel cujos origamis você liberta com um respingo de tinta.",
+    "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
+    "caption": "Uma página em branco na Orla da Floresta"
+   },
+   {
+    "title": "E mais",
+    "text": "O jogo está disponível **em inglês**. As dicas do jogo aparecem sem interromper você, todas as classes começam com uma arma, os ícones de todos os itens foram refeitos, o Códice diz onde encontrar cada monstro, e as opções gráficas ganham SMAA, FSR 2 e uma escala de HUD separada.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-7-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-7-0.html",
+  "title": "Ashfall 0.7.0 — O Entalhador de Runas, ligas e o Castelo",
+  "tag": "0.7.0",
+  "summary": "O Entalhador de Runas, invasões espaciais, fendas glitchadas e O Castelo de Sangue como ato II.",
+  "date": "2026-11-14",
+  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg",
+  "intro": "Uma nona classe, duas ligas (invasões espaciais e fendas glitchadas), O Castelo de Sangue como ato II, um passe de batalha, suporte a controle e umas trinta novas habilidades. Divirta-se!",
+  "sections": [
+   {
+    "title": "O Entalhador de Runas",
+    "text": "Nona classe: o **Entalhe Rúnico** entalha no chão as runas dos seus quatro espaços, uma após a outra. Dois glifos sobrepostos de elementos diferentes **reagem** — Fratura Térmica, Plasma, Supercondução… — e a **Palavra de Ruptura** detona todos eles.",
+    "image": "https://play-ashfall.com/media/shots/graveur_rupture_1280.webp",
+    "caption": "Palavra de Ruptura"
+   },
+   {
+    "title": "Liga Exploração Espacial",
+    "text": "**Buracos negros** se abrem nos mapas e cospem alienígenas. Fechá-los rende células de energia: o **astronauta** do refúgio as troca por **expedições** a dez planetas para conquistar, até o **Devorador de Estrelas**.",
+    "image": "https://play-ashfall.com/media/shots/invasion_1280.webp",
+    "caption": "Invasão do Vazio"
+   },
+   {
+    "title": "Fendas glitchadas",
+    "text": "Mapas corrompidos cheios de bugs, quatro tipos de fendas, **itens glitchados** com um afixo exclusivo e o **Núcleo Corrompido** no fundo da fenda recursiva.",
+    "image": "https://play-ashfall.com/media/shots/glitch_monde_1280.webp",
+    "caption": "Um mapa sem renderização por causa de uma fenda"
+   },
+   {
+    "title": "O Castelo de Sangue",
+    "text": "O Castelo se torna o **ato II**, com seus quatro guardiões: o Carrasco das Masmorras, a Condessa Escarlate, Sir Morvan e o Guardião da Nave. O Domínio do Castelo leva até lá sob uma lua de sangue.",
+    "image": "https://play-ashfall.com/media/shots/castel_1280.webp",
+    "caption": "Os Grandes Salões"
+   }
+  ]
+ },
+ {
+  "id": "0-6-5",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-5.html",
+  "title": "Ashfall 0.6.5 — Monstros vivos, chefes temíveis e rumo à luz do dia",
+  "tag": "0.6.5",
+  "summary": "Os monstros dos primeiros níveis se movem como criaturas de verdade, cada chefe tem seus próprios ataques e as catacumbas levam para o ar livre.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/catacombes.jpg",
+  "intro": "Os monstros dos três primeiros níveis finalmente se movem como criaturas de verdade, cada chefe tem seus próprios ataques e as catacumbas levam para o ar livre. Divirta-se!",
+  "sections": [
+   {
+    "title": "Monstros vivos",
+    "text": "O lobo, o caranguejo, os goblins, os esqueletos, os mortos errantes e os espectros foram **animados do zero**: os pés ficam firmes no chão e cada criatura tem seu próprio jeito de andar. O lobo ronda a passo e depois **galopa** quando caça, o caranguejo **anda de lado**, os mortos errantes mancam com os braços estendidos e os crânios dos esqueletos **rolam pelo chão** quando eles morrem.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Chefes temíveis",
+    "text": "**Grumm** arranca uma rocha para arremessar em você, **o Coveiro** ergue mãos de esqueleto sob seus pés e liberta as almas da sua lanterna, **o Senhor dos Ossuários** gira suas foices e fecha uma jaula de espinhos de osso ao seu redor. Cada ataque é sinalizado no chão antes de atingir.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_1280.webp",
+    "caption": "O Senhor dos Ossuários"
+   },
+   {
+    "title": "Rumo à luz do dia",
+    "text": "Depois da última porta das catacumbas de Morteval, um túnel de terra sobe rumo à luz: você vislumbra a superfície como quem sai de uma toca e depois sai para um prado ensolarado.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-4",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-4.html",
+  "title": "Ashfall 0.6.4 — Cemitério, catacumbas e uma nova forja",
+  "tag": "0.6.4",
+  "summary": "A floresta de Verdeclat refeita, um cemitério na chuva, catacumbas de ossos, forja automática e uma campanha até o nível 55.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg",
+  "intro": "A floresta de Verdeclat foi totalmente refeita, um cemitério na chuva e catacumbas de ossos esperam por você, a forja agora pode trabalhar sozinha e a campanha vai até o nível 55. Divirta-se!",
+  "sections": [
+   {
+    "title": "Verdeclat refeita",
+    "text": "**A Orla da Floresta** começa com um desembarque numa praia estreita, depois a floresta se fecha até uma árvore gigante e seu guardião. **O Caminho dos Ossos** serpenteia por túmulos esquecidos até o portão do cemitério de Morteval.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "A Orla da Floresta"
+   },
+   {
+    "title": "Cemitério e catacumbas",
+    "text": "Fileiras de lápides, jazigos cercados, um anjo de luto e depois uma grande escadaria sob a cripta: as **catacumbas de Morteval**, forradas de crânios e quase totalmente escuras. Sua lanterna corta as sombras. Esqueletos, mortos errantes, arqueiros e espectros protegem **o Coveiro** e **o Senhor dos Ossuários**.",
+    "image": "https://play-ashfall.com/media/shots/cimetiere_1280.webp",
+    "caption": "O cemitério de Morteval"
+   },
+   {
+    "title": "A forja trabalha sozinha",
+    "text": "A **forja automática** mira um ou mais afixos com um grau mínimo (“Força T3 ou melhor”) e faz tentativas reais até chegar lá. O **filtro de saque** foi refeito, com uma prévia real do saque no chão e nove predefinições.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Uma campanha mais enxuta",
+    "text": "Nível 1 no começo, **nível 55** no último mapa; os atos II e III ganham dez novos traçados e você segue pelo caminho em vez de passar por um portal.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-3",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-3.html",
+  "title": "Ashfall 0.6.3 — Bestiários e profundezas",
+  "tag": "0.6.3",
+  "summary": "Um bestiário feito à mão para cada ato, cenários que ganham vida, três atos em acesso antecipado e arco e flecha de verdade.",
+  "date": "2026-11-05",
+  "image": "https://play-ashfall.com/media/shots/desert.jpg",
+  "intro": "Cada ato agora tem seus próprios monstros feitos à mão, o cenário ganha vida e três novos atos estão abertos em acesso antecipado. Os arqueiros finalmente atiram como arqueiros. Divirta-se!",
+  "sections": [
+   {
+    "title": "Um bestiário por ato",
+    "text": "Nenhum monstro é reaproveitado de um ato para outro: seis monstros por ato, do atirador ao kamikaze, e dois ou três chefes. Lobos e xamãs goblins na floresta, **múmias** e golems de arenito no deserto, elementais de lava na fenda e três novos piratas no litoral.",
+    "image": "https://play-ashfall.com/media/shots/desert_1280.webp",
+    "caption": "O Rei dos Ossos no deserto"
+   },
+   {
+    "title": "Três atos em acesso antecipado",
+    "text": "Abertos desde o início no mapa: **o Pináculo Cinzento**, um santuário de mana suspenso sobre um abismo, **as Profundezas Submersas** e seu recife, e **O Castelo de Sangue**, seus salões e suas masmorras.",
+    "image": "https://play-ashfall.com/media/shots/fleche_1280.webp",
+    "caption": "O Pináculo Cinzento"
+   },
+   {
+    "title": "Cenários vivos e arco e flecha de verdade",
+    "text": "Borboletas, vaga-lumes e folhas caindo na floresta, plantas rolando pelo deserto, gêiseres na fenda. O arco é segurado de lado, a corda puxada até a bochecha, e a flecha parte ao soltar. Você também pode **correr enquanto ataca**, e o suporte **Conjuração Móvel** permite se mover enquanto conjura.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-2",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-2.html",
+  "title": "Ashfall 0.6.2 — Ossos, tempestades e uma grande faxina",
+  "tag": "0.6.2",
+  "summary": "O Invocador ganha um exército de verdade, o mundo ganha chuva, tempestades e noite, e os talentos são reconstruídos.",
+  "date": "2026-11-04",
+  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg",
+  "intro": "O Invocador finalmente ganha um exército de verdade, o mundo ganha chuva, tempestades e noite, os talentos são reconstruídos e dezenas de relatos de testes foram corrigidos. Obrigado a todos os testadores!",
+  "sections": [
+   {
+    "title": "Um exército de verdade",
+    "text": "Chega de número máximo de esqueletos: cada lacaio de Osso reserva **essência**. Novos esqueletos, arqueiros de osso e golem; os monstros os atacam, e eles seguem você de zona em zona. O feitiço **Convocação** os chama de volta até o cursor, e chegam oito suportes de lacaios junto com três lendários de Osso.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Chuva, tempestades e noite",
+    "text": "Garoa, aguaceiro ou tempestade com trovões na maioria dos mapas, e às vezes a **noite**: uma lua azulada e uma lanterna para iluminar o caminho. O deserto foi redesenhado com cinco traçados, e o **baú do refúgio** é compartilhado entre os seus personagens.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Talentos reconstruídos",
+    "text": "Cada grau adiciona o mesmo valor, efeitos fortes têm um só grau e os **talentos principais** aparecem à direita da árvore. A compatibilidade dos suportes foi refeita: chega de suporte de dano numa habilidade que não causa dano.",
+    "image": "https://play-ashfall.com/media/shots/ui_talents_1280.webp",
+    "caption": "A árvore do Deus da Guerra"
+   }
+  ]
+ },
+ {
+  "id": "0-6-1",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-1.html",
+  "title": "Ashfall 0.6.1 — Brasas e maresia",
+  "tag": "0.6.1",
+  "summary": "O fogo repensado de cima a baixo, música de verdade, ambientações gravadas e feitiços que se encadeiam livremente.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cendres.jpg",
+  "intro": "O fogo repensado de cima a baixo, música de verdade e ambientações gravadas, feitiços que finalmente se encadeiam livremente. Divirta-se!",
+  "sections": [
+   {
+    "title": "O fogo repensado",
+    "text": "Um inimigo pode **queimar até quatro vezes** ao mesmo tempo, cada ignição com seu próprio dano. Atingir um inimigo incendiado espalha o fogo para o vizinho, o **Braseiro** deixa o chão em chamas e a Bola de Fogo pode voltar até você.",
+    "image": "https://play-ashfall.com/media/shots/cendres_1280.webp",
+    "caption": "Ignar, Salamandra Ardente"
+   },
+   {
+    "title": "Feitiços que se encadeiam",
+    "text": "Cada habilidade espera o seu próprio tempo de conjuração, mas você pode lançar outro feitiço, se teleportar ou beber um elixir nesse meio-tempo. Chega de Meteoro bloqueando o seu Lampejo.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Música e ambientação",
+    "text": "Um tema composto para cada ato, além do refúgio, da arena e dos chefes. Pássaros na floresta, vento no deserto, o ronco do vulcão, ondas e gaivotas no litoral.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-6-0.html",
+  "title": "Ashfall 0.6.0 — A Costa dos Naufrágios",
+  "tag": "0.6.0",
+  "summary": "Um quarto ato à beira-mar, uma ilha refeita, atributos, árvores de talentos repensadas e uma nova tela de título.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cote.jpg",
+  "intro": "Um quarto ato à beira-mar, uma ilha refeita de cima a baixo, árvores de talentos repensadas e uma tela de título totalmente nova. Boa travessia!",
+  "sections": [
+   {
+    "title": "A Costa dos Naufrágios",
+    "text": "Cinco zonas de praias, vaus e lagunas, finalmente com **relevo no terreno**, até os destroços de um **galeão encalhado** que você explora da proa à popa. Três chefes, entre eles o temível **Capitão Barba-Cinza**.",
+    "image": "https://play-ashfall.com/media/shots/cote_1280.webp",
+    "caption": "A Costa dos Naufrágios"
+   },
+   {
+    "title": "A ilha de Hautecrête",
+    "text": "O refúgio vira uma verdadeira ilha tropical: ondas e espuma, pegadas na areia, uma fogueira, barcos balançando e um píer para passear.",
+    "image": "https://play-ashfall.com/media/shots/hub_1280.webp",
+    "caption": "O refúgio de Hautecrête"
+   },
+   {
+    "title": "Força, Destreza, Inteligência",
+    "text": "Cada ponto de atributo concede +0,5% de dano às habilidades que o possuem. Os atributos aparecem nos itens, nos talentos e na ficha do personagem, com cinco lendários construídos em torno deles.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Pesadelos e tela de título",
+    "text": "Quatro graus de Pesadelo mais longos, até o nível 100. Uma nova tela de título animada, em **Brasas** ou **Cinzas**, e uma nova fonte que continua nítida em qualquer resolução.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-5-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-5-0.html",
+  "title": "Ashfall 0.5.0 — A forja das cinzas",
+  "tag": "0.5.0",
+  "summary": "A forja refeita de cima a baixo, uma única habilidade inicial por classe e ícones que continuam nítidos em qualquer escala.",
+  "date": "2026-11-01",
+  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "A forja das cinzas",
+    "text": "Três qualidades de afixo — **Normal**, **Especial** e **Supremo** — cada uma com seus próprios atributos. Uma **comparação antes/depois** mostra o item transformado linha por linha, com Cancelar, Reforjar ou Confirmar. Os melhores graus são protegidos e brilham com um halo dourado.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Um começo de verdade",
+    "text": "Uma única habilidade básica por classe, as outras são conquistadas jogando; você começa sem equipamento, sem aura e sem elixir.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Interface e opções",
+    "text": "Ícones gerados para o jogo inteiro, uma dica fixada ao clicar com um botão direto para a Forja, resoluções até 4K, escala da interface de 75 a 200% e cinco volumes ajustáveis.",
+    "image": "https://play-ashfall.com/media/shots/ui_inventaire_1280.webp",
+    "caption": "Inventário e equipamento"
+   }
+  ]
+ },
+ {
+  "id": "0-4-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-4-0.html",
+  "title": "Ashfall 0.4.0 — Três atos, quinze masmorras",
+  "tag": "0.4.0",
+  "summary": "Uma campanha em três atos com quinze masmorras, ataques inimigos fáceis de ler e uma paleta para cada classe.",
+  "date": "2026-10-31",
+  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Três atos, quinze masmorras",
+    "text": "A floresta de Verdeclat, o Deserto dos Ossos e a Fenda Escarlate, cada um com seu tema, sua paleta e sua música. O refúgio vira uma ilha pousada sobre o mar.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Veja os golpes chegando",
+    "text": "Arcos, círculos e linhas no chão anunciam os ataques inimigos, na cor do seu elemento. A arena infinita ganha elites, e cada mapa de pesadelo sorteia seus modificadores.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Uma silhueta para cada classe",
+    "text": "Roupas, cabelo e o brilho dos olhos mudam com a classe: você se encontra num relance numa arena lotada.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-3-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-3-0.html",
+  "title": "Ashfall 0.3.0 — Terras, lendários e uma reformulação visual",
+  "tag": "0.3.0",
+  "summary": "Oito classes jogáveis, trinta lendários a mais, a Árvore das Terras e um novo menu principal.",
+  "date": "2026-10-30",
+  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Oito classes",
+    "text": "Guardião da Brasa, Arcanista, Patrulheiro, Invocador, Piromante, Tece-Geada, Chama-Tempestades e Porta-Peste, cada um com sua mecânica e sua árvore de classe, e personagens finalmente animados.",
+    "image": "https://play-ashfall.com/media/shots/ui_classe_1280.webp",
+    "caption": "A árvore de classe"
+   },
+   {
+    "title": "Lendários e Terras",
+    "text": "**48 lendários** em quatro graus, do comum T4 ao raríssimo T1, a **Árvore das Terras**, baús e bônus de mapa. O Feixe Elemental vira um feixe contínuo.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Menu e conforto",
+    "text": "Um novo menu principal e seleção de personagem, uma única tela de carregamento, um Códice de palavras-chave que se explicam ao passar o mouse e opções gráficas completas.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-2-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-2-0.html",
+  "title": "Ashfall 0.2.0 — Canalização, forja e conforto",
+  "tag": "0.2.0",
+  "summary": "O Invocador, canalização com acúmulos, um Redemoinho reformulado e uma forja mais clara.",
+  "date": "2026-10-26",
+  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "O Invocador",
+    "text": "Uma nova classe e seus lacaios, com a árvore Legião, Osso e Espíritos e o Golem de Osso.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Canalização",
+    "text": "Cada habilidade canalizada acumula um bônus: o **Redemoinho** reformulado ganha 10% de área por acúmulo. O suporte **Passo de Dança** permite se mover sem interromper a canalização, e o Golpe Múltiplo realmente repete o ataque.",
+    "image": "https://play-ashfall.com/media/shots/ui_competences_1280.webp",
+    "caption": "Habilidades e suportes"
+   },
+   {
+    "title": "Forja e conforto",
+    "text": "Graus de afixo estritamente crescentes, resultados possíveis exibidos, um som e um clarão a cada forja; um hub maior e um boneco de treino que você ativa quando quiser.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-1-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-1-0.html",
+  "title": "Ashfall 0.1.0 — Primeira versão jogável",
+  "tag": "0.1.0",
+  "summary": "A primeira versão jogável: uma campanha na floresta de Verdeclat, três classes, onze árvores de talentos e a forja.",
+  "date": "2026-10-23",
+  "image": "https://play-ashfall.com/media/shots/lisiere.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Primeiros passos nas cinzas",
+    "text": "Uma campanha de cinco níveis na floresta de Verdeclat, um chefe no fim de cada um, uma **arena infinita** e um nível de pesadelo que sobe quando você termina a campanha.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "A Orla da Floresta"
+   },
+   {
+    "title": "Três classes, onze deuses",
+    "text": "Guardião da Brasa, Arcanista e Patrulheiro, cada um com uma passiva e uma árvore de ascensão, e **onze árvores de talentos** com talentos principais. Habilidades, suportes e auras são liberados para a conta inteira.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "A forja",
+    "text": "Modificadores normais, especiais e supremos, reforja com um clique, nova rolagem de uma única linha ou do item inteiro, e corrupção.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ }
+]

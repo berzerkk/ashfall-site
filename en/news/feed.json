@@ -1,0 +1,746 @@
+[
+ {
+  "id": "0-14-0",
+  "url": "https://play-ashfall.com/en/news/0-14-0.html",
+  "title": "Ashfall 0.14.0 — Catacombs, arena and friends",
+  "tag": "0.14.0",
+  "summary": "The Morteval Catacombs completely remade with a new Lord of the Ossuaries, the Marsh and the Domain overhauled, an endless arena at the Refuge, and Ashfall goes social: friends, chat and private messages. Skills now unlock as your hero levels up, unique to each hero.",
+  "date": "2026-12-13",
+  "image": "https://play-ashfall.com/media/shots/cover_0_14_en.jpg",
+  "intro": "The **Morteval Catacombs** are completely remade, the **Marsh** and the **Domain** overhauled, an **endless arena** opens at the Refuge and Ashfall goes social: **friends, chat and private messages**. Skills now unlock as your hero levels up, unique to each hero. Have fun!",
+  "sections": [
+   {
+    "title": "Morteval Catacombs",
+    "text": "A **new layout** from the grand staircase to the burial chamber: galleries of femur bones in switchbacks, an ossuary hall, the **nave of a thousand skulls** locked behind portcullises where the dead rise around you, a flooded charnel house, a gallery of tomb effigies. Catacomb Archer, Ossuary Wraith and Catacomb Skeleton remade, and an entirely new **Lord of the Ossuaries**: two-handed scythe, the Great Harvest to shelter from, columns that collapse.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_14_1280.webp",
+    "caption": "The nave of a thousand skulls"
+   },
+   {
+    "title": "Endless arena",
+    "text": "The **Arena Keeper** waits on the Refuge square: nine waves of monsters then **one randomly chosen boss**. Each victory unlocks the next tier, **5 zone levels higher**, without limit. How far will you go?",
+    "image": "https://play-ashfall.com/media/shots/arene_14_1280.webp",
+    "caption": "Signing up for the arena"
+   },
+   {
+    "title": "Friends, chat and private messages",
+    "text": "An **online profile** (name, icon and frame), a **friends** list showing where everyone is playing, a **Global** chat and **private messages** between friends, with notifications. The Global channel hides with a click if you prefer to play in peace.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Skills level by level",
+    "text": "Skills **unlock by hero level**, earlier for skills of your class, and each hero has **their own gem collection**. Five new **flat damage** supports, a new spell, **Arcane Bolt**, and its first **skins** in the Cosmetics tab.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "And also",
+    "text": "**Mistfen Marsh** and **Zig-Zag** remade, the merchant to recruit at the start of the Marsh, **Crimson Castel Domain** overhauled, monsters that only spot you in line of sight and path around scenery, male hero resculpted, hovered monster outlined in red, **HDR** with Direct3D 12.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-13-0",
+  "url": "https://play-ashfall.com/en/news/0-13-0.html",
+  "title": "Ashfall 0.13.0 — The Online Refuge",
+  "tag": "0.13.0",
+  "summary": "The Forest Edge's goblins and wolves remade, a new Goblin Wolf Rider and scenery that breaks under your blows. Ashfall goes online (Steam or Discord account, player-to-player auction house), speaks six new languages, and the refuge starts its overhaul.",
+  "date": "2026-12-09",
+  "image": "https://play-ashfall.com/media/shots/cover_0_13_en.jpg",
+  "intro": "The Forest Edge's first monsters are **remade** and the scenery **breaks** under your blows. Ashfall goes **online** (Steam or Discord account, player-to-player auction house) and now speaks **six new languages**. The **refuge** starts its overhaul into a cove against the cliffs. Have fun!",
+  "sections": [
+   {
+    "title": "Forest Edge monsters",
+    "text": "The **Feisty Goblin** and the **Starving Wolf** are fully remade, and there's a newcomer: the **Goblin Wolf Rider**, riding a warg. Monsters now have a voice, and **scenery breaks** under your blows on every map.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Online",
+    "text": "At launch, **Play online** (Steam or Discord) or **offline**. Trade mode characters now have a **player-to-player auction house**: 24 h listings, payment held in escrow, delivery and collection.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Six new languages",
+    "text": "**Spanish, German, Italian, Brazilian Portuguese, Russian and Korean**, in the game, on this website and in the wiki, patch notes included.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "The refuge, overhaul in progress",
+    "text": "A first step of an overhaul **still in progress**: the refuge becomes a **crescent cove** against the cliffs — a terrace with the house and the forge, a stilt village, a pier, the Seer's hut, and a **staircase carved into the cliff** up to the lookout.",
+    "image": "https://play-ashfall.com/media/shots/refuge_13_crique_1280.webp",
+    "caption": "The cove and its stilt village"
+   }
+  ]
+ },
+ {
+  "id": "0-12-0",
+  "url": "https://play-ashfall.com/en/news/0-12-0.html",
+  "title": "Ashfall 0.12.0 — The Great Overhaul",
+  "tag": "0.12.0",
+  "summary": "A great overhaul: the scenery of all five acts and the monsters remade, and every one of the 27 legendary weapons gets its own look. A button to report a bug from anywhere, a battle pass for each hero and a display that suits laptops better.",
+  "date": "2026-12-06",
+  "image": "https://play-ashfall.com/media/shots/cover_0_12_en.jpg",
+  "intro": "Ashfall gets a **great overhaul**: the scenery of all five acts and the Wandering Lands and the monsters are remade, and every legendary weapon finally has a look of its own. A button lets you **report a bug** from anywhere, the battle pass now belongs to each hero, and the display adapts better to laptops. Have fun!",
+  "sections": [
+   {
+    "title": "A remade world",
+    "text": "No more scenery borrowed from free asset packs. **Brumevase Marsh**, the **Path of Bones**, the **Morteval Catacombs**, the **Blood Castle** and its **Grounds** are fully remade, and all other scenery gets **painted textures**: forests, coast and sea floor, volcano, snow, desert, the Ashen Spire, the refuge, the Bureau, space…",
+    "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
+    "caption": "The walkways of Brumevase Marsh"
+   },
+   {
+    "title": "The Blood Castle",
+    "text": "The halls, columns, carpets and chandeliers of the **Blood Castle** were fully remade and painted, like the rest of its rooms and its Grounds.",
+    "image": "https://play-ashfall.com/media/shots/castel_12_1280.webp",
+    "caption": "The Great Halls"
+   },
+   {
+    "title": "A remade bestiary",
+    "text": "Pirates and sea creatures, the guardians of the **Ashen Spire**, **Morgrath**, golems, the mummy, spiders, and the space invasions — the **Brood**, the **Abyssals**, the **Crystallines** and the **Star Devourer** — have new models, on their original animations.",
+    "image": "https://play-ashfall.com/media/shots/pirates_12_1280.webp",
+    "caption": "Captain Ashbeard and his crew"
+   },
+   {
+    "title": "27 legendary weapons",
+    "text": "Every legendary weapon and shield finally has **its own look** instead of its base's model: Twin Dawn and its two blades, the scythe-curved Twilight Blade, the APPROVED Stamp, the Black Marker, Phoenix Heart, Event Horizon, the Lexicon of Silence…",
+    "image": "https://play-ashfall.com/media/shots/legendaires_12_1280.webp",
+    "caption": "The 27 legendaries"
+   },
+   {
+    "title": "Report a bug",
+    "text": "**F2** or the button in the bottom right, from anywhere: the picture freezes, you describe the problem, and the report goes to the team with the screenshot and your position on the map.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-11-0",
+  "url": "https://play-ashfall.com/en/news/0-11-0.html",
+  "title": "Ashfall 0.11.0 — The Breaker",
+  "tag": "0.11.0",
+  "summary": "A new class, the Breaker, and its Burst. The Forest Edge completely remade: follow a river upstream from bridge to waterfall. The Codex shows every map from the sky, and two-handed weapons, Whirlwind and effects get sharper.",
+  "date": "2026-12-04",
+  "image": "https://play-ashfall.com/media/shots/cover_0_11_en.jpg",
+  "intro": "A new class, **the Breaker**, makes the ground shake with every hit. **The Forest Edge**, the very first map, is completely remade: you follow a river upstream from the beach, from bridge to waterfall, through an ever denser forest. The **Codex** now shows every map from the sky, and two-handed weapons, Whirlwind and skill effects all get sharper. Have fun!",
+  "sections": [
+   {
+    "title": "The Breaker and its Burst",
+    "text": "Every attack that hits triggers **Burst**, a physical area shockwave starting from the target. The Breaker starts with **Cross Slash**, with a sword, an axe or a mace, and its 13-node tree plays on Burst's **cooldown**, its **area** and **Armour Break**. The wave warps the image, with a glowing front, dust and shards.",
+    "image": "https://play-ashfall.com/media/shots/briseur_fracas_1280.webp",
+    "caption": "Burst in the middle of the forest"
+   },
+   {
+    "title": "The Forest Edge, remade",
+    "text": "The very first map gets a new face. From the shipwreck beach, you **follow a river upstream** to the north: two wooden bridges, **two waterfalls**, a rocky climb beside the falls, then a plateau where the forest grows denser and denser. Sounds are placed in the scenery: the sea fades as you walk away, the river runs, the waterfalls roar.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_cascades_1280.webp",
+    "caption": "The first waterfall and its pool"
+   },
+   {
+    "title": "A living river",
+    "text": "The water is **see-through**: you can make out its pebble bed under a blue-green filter, the current drawn in crisp strokes and now and then a **fish** swimming upstream. At its mouth, the river meets the sea. And you can now walk down to the water: no more invisible walls without an obstacle.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_riviere_1280.webp",
+    "caption": "The first bridge"
+   },
+   {
+    "title": "The Codex, from the sky",
+    "text": "New **Maps** tab: every map in the game, and the refuge, seen from high above, with a grid and a **Visit** button to roam them flying freely, without monsters. The **3D Models** tab shows every model in the game.",
+    "image": "https://play-ashfall.com/media/shots/codex_cartes_1280.webp",
+    "caption": "The Codex's Maps tab"
+   }
+  ]
+ },
+ {
+  "id": "0-10-0",
+  "url": "https://play-ashfall.com/en/news/0-10-0.html",
+  "title": "Ashfall 0.10.0 — Classified",
+  "tag": "0.10.0",
+  "summary": "The Classified league opens the Bureau and its ten anomalies. The Reliquary of Ashes for Solo heroes, the Seer's Omen Cards, achievements, an intro comic, the hero's voice and new guardians.",
+  "date": "2026-11-29",
+  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg",
+  "intro": "Ashfall's biggest update yet. A new league, **Classified**, opens the Bureau and its ten anomalies. Solo heroes get the **Reliquary of Ashes**, the Seer reads **Omen Cards**, and **Achievements** keep track of everything you accomplish. The journey now starts with an **intro comic**, the hero finds a voice, and the campaign gains real guardians, new maps and a full pass on its scenery. Have fun!",
+  "sections": [
+   {
+    "title": "Classified: ten anomalies",
+    "text": "For centuries the **Bureau** has contained things that do not follow the rules of the world. The ashes have cracked the containment: on some maps a strange **omen** waits on the path, and the anomaly **pulls** you into its own space. **The Witness** only moves when you move, **Lift Zero** goes down to −13, **the Sleeper** breathes under your feet… Ten arenas, ten rules, and every victory tears another strip of censorship from its dossier.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_temoin_1280.webp",
+    "caption": "The Witness's museum, at night"
+   },
+   {
+    "title": "The Bureau and its artefacts",
+    "text": "The Bureau has its own island at the refuge. **Agent Smith** greets you; further in lie the archives, the containment cells that fill up with your progress and the dark office where dossiers are read. A fully declassified dossier lets you **craft the anomaly's artefact**, an exclusive legendary. **Accreditation** and **classified lines** extend the league.",
+    "image": "https://play-ashfall.com/media/shots/bureau_1280.webp",
+    "caption": "The Bureau's hall and Agent Smith's front desk"
+   },
+   {
+    "title": "Lift Zero and the Sleeper",
+    "text": "Every anomaly plays differently: hold on in a falling lift car while the void pulls at the doors, destroy the organs of a buried giant without waking it, bring down a family in the order of its photo, play hide-and-seek against the One Who Counts.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_ascenseur_1280.webp",
+    "caption": "The Lift Zero car"
+   },
+   {
+    "title": "The Reliquary of Ashes",
+    "text": "**Solo** heroes get their counterpart of the auction house. **Soul Ash** earned in the Wandering Lands feeds a four-branch tree (Abundance, Radiance, Affinity, Auguries) and buys **Auguries**, contracts that pay out rares, legendaries or crystals. At the refuge, the Ash Tree grows with your points and bears one fruit per Augury.",
+    "image": "https://play-ashfall.com/media/shots/ecran_reliquaire_1280.webp",
+    "caption": "The Reliquary of Ashes"
+   },
+   {
+    "title": "The Seer and the Omen Cards",
+    "text": "**Selene, the Seer**, pitches her purple-and-gold tent at the refuge. The ten sets of **Omen Cards** drop from zone level 10; a complete set is drawn under an animated astrological sky and pays out a legendary or materials.",
+    "image": "https://play-ashfall.com/media/shots/ecran_presages_1280.webp",
+    "caption": "The Omen Table"
+   },
+   {
+    "title": "Achievements",
+    "text": "A new screen keeps track of everything you accomplish: 125 achievements, from levels to Nightmare tiers, from the Wandering Lands to the leagues, plus ten per class. Points and prestige ranks to earn.",
+    "image": "https://play-ashfall.com/media/shots/ecran_hauts_faits_1280.webp",
+    "caption": "The achievements screen"
+   },
+   {
+    "title": "A comic, a voice, a galleon",
+    "text": "A new game now opens with an **animated comic**: the shipwreck, in seven beats. The hero **speaks**, with a male or female voice depending on the body. In the campaign you board **the Black Galleon** on the open sea, Ashbeard's Lair becomes a fortified cave, and six new guardians wait from Act III to Act V.",
+    "image": "https://play-ashfall.com/media/shots/galion_1280.webp",
+    "caption": "Boarding the Black Galleon"
+   },
+   {
+    "title": "Talents, classes and filter",
+    "text": "Class and talent trees are reworked (points refunded once), Talents go full screen with a pantheon to pick your god, and the pass gives 21 talent points per hero. Ten new elite affixes, a rebuilt loot filter with highlights, a pickup feed, controller support on every new screen and much shorter loading round off the update.",
+    "image": "https://play-ashfall.com/media/shots/ecran_filtre_1280.webp",
+    "caption": "The new filter editor"
+   }
+  ]
+ },
+ {
+  "id": "0-9-0",
+  "url": "https://play-ashfall.com/en/news/0-9-0.html",
+  "title": "Ashfall 0.9.0 — The campaign in five acts",
+  "tag": "0.9.0",
+  "summary": "The campaign rewritten in five acts, sixteen maps created or remade, the Man of Ash on your trail, a relief map for every act, full-screen menus and a bigger refuge.",
+  "date": "2026-11-22",
+  "image": "https://play-ashfall.com/media/shots/falaises.jpg",
+  "intro": "The campaign is rewritten in five acts, from Verdeclat Forest to the Volcano Throne. Sixteen maps have been created or completely remade, each with its own atmosphere and sounds. At last, you follow the Man of Ash. On top of that come full-screen Skills, Class and Forge menus, and a bigger refuge. Have fun!",
+  "sections": [
+   {
+    "title": "Five acts and a common thread",
+    "text": "The campaign is rewritten in five acts, from **Verdeclat Forest** to the **Volcano Throne**. From map to map, **Sévrin the Archivist**, the Man of Ash, leaves his traces: he plunders the Bell of the Deep, steals the Heart of the Tides and breaks the chains of the Spire. At the Volcano Throne, Morgrath falls, Sévrin drinks what is left of the demon and becomes **Sévrin-Morgrath** for one last fight. Every map now has its own music, soundscape and weather.",
+    "image": "https://play-ashfall.com/media/shots/volcan_trone_1280.webp",
+    "caption": "Morgrath's throne, on the rim of the crater"
+   },
+   {
+    "title": "From the Cliffs to the pirate coast",
+    "text": "The **Castel Cliffs** close Act II: a switchback descent from the castle to the sea, a rope bridge above a waterfall, and golden weather that turns to storm, with lightning striking the sea. Act III follows the **pirate coast**: Wreckers' Beach and its false beacons, the Coral Fords, the Stranded Galleon and **Ashbeard's Lair**, with its palisade, its smokehouses and its flagship.",
+    "image": "https://play-ashfall.com/media/shots/falaises_1280.webp",
+    "caption": "The storm breaks above the cove"
+   },
+   {
+    "title": "The receding sea",
+    "text": "Act IV goes under the sea: the glowing **Turquoise Reef**, the giant carcass of the **Leviathan**, the Pale Dunes and the **Silent Trench**, pitch-black and bioluminescent. Then the sea recedes: the **Bone Pass** crosses a dried-up seabed, between salt crust, wrecks and a whale skeleton, up to a sunken necropolis rising back to the surface.",
+    "image": "https://play-ashfall.com/media/shots/col_baleine_1280.webp",
+    "caption": "The whale skeleton of the Bone Pass"
+   },
+   {
+    "title": "Frost, Spire and Rift",
+    "text": "Act V climbs into the snow, from the **Frozen Foothills** to the **Glacier of Chains**, where the giant chains of the Peak come out of the ice. The **Spire** rises above a chasm: the prismatic **Crystal Heart**, then the Twilight Passage, where the chains give way and the Rift glows red. You end on the basalt ridges of the volcano, above a sea of lava, up to Morgrath's forge.",
+    "image": "https://play-ashfall.com/media/shots/cristal_1280.webp",
+    "caption": "The Crystal Heart"
+   },
+   {
+    "title": "A relief map for every act",
+    "text": "The world map shows each act in relief: the island of Verdeclat, the Castel, the coast, the receding sea, the Peak, the Spire and the volcano. The maps stay sharp at every resolution.",
+    "image": "https://play-ashfall.com/media/shots/carte_relief3_1280.webp",
+    "caption": "Act III on the map table"
+   },
+   {
+    "title": "Full-screen Skills, Class and Forge",
+    "text": "Three menus go full screen. **Skills**: a new picker for skills and supports. **Class**: the whole class tree, Runecarver column included. **Forge**: the Anvil comes alive with every blow; you pick the item in a selector, you can **undo** the last blow or skip the animation, and auto-crafting has been reworked. The character's Upgrades tab also gives advice on what to do next.",
+    "image": "https://play-ashfall.com/media/shots/ecran_forge_1280.webp",
+    "caption": "The full-screen Forge"
+   },
+   {
+    "title": "A bigger refuge",
+    "text": "The refuge island grows: a **house** you can walk into (the chest is inside), a **farm** with twelve plots where you sow, watch your crops grow and harvest them, the merchant, and footprints in the sand and grass. **Maëlle**, the lighthouse keeper, settles on the beach, **Ondine**, the exiled siren, in her bay, and Cliquetis becomes an animated spectral skull.",
+    "image": "https://play-ashfall.com/media/shots/refuge_ferme_1280.webp",
+    "caption": "The refuge farm"
+   }
+  ]
+ },
+ {
+  "id": "createur-de-build",
+  "url": "https://play-ashfall.com/en/news/createur-de-build.html",
+  "title": "The build planner is live",
+  "tag": "Site",
+  "summary": "Plan your character on the site: gear, skills and supports, class, talents, Tree of the Lands and solar system, with the game's real rules.",
+  "date": "2026-11-17",
+  "image": "https://play-ashfall.com/media/shots/builder_en.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "The whole character, in one place",
+    "text": "The **build planner** gathers everything that makes an Ashfall character: the **gear** of the ten slots, the **skill bar** with its supports, the **auras**, the Runecarver's **runes**, the **class tree**, the **gods** and their major talents, the **Tree of the Lands** and the **solar system**. Choose a class and a level, and the rest follows: talent points, class points, slots and gem levels.",
+    "image": "https://play-ashfall.com/media/shots/builder_en_1280.webp",
+    "caption": "Gear: the Twilight Blade and its tooltip"
+   },
+   {
+    "title": "The item you are aiming for",
+    "text": "For each slot, choose the rarity, the base and the **item level**: only the **tiers** available at that level are offered, with their value ranges. Prefixes and suffixes follow the game's limits (3 and 3, at most 2 special and 2 ultimate). Add energy, a **corruption** or a **glitched affix**, or pick a **legendary** directly: the preview uses the game's own tooltip.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Skills and supports",
+    "text": "Only the **supports the game accepts** on a skill are offered, with the energy cost of each slot. **Auras** compute their **reservation** as in the game (aura supports, reduced reservation or reserved on life) and add their stats to the summary.",
+    "image": "https://play-ashfall.com/media/shots/builder_skills_en_1280.webp",
+    "caption": "The skill bar and the auras"
+   },
+   {
+    "title": "Talents, Lands and stars",
+    "text": "The god trees follow the game's rules: column thresholds, prerequisites at maximum rank, a second god opened at 10 points. The **Tree of the Lands** shows its map bonuses separately, and the **solar system** computes each orbit's bonus from the planet's stars and the families' composition.",
+    "image": "https://play-ashfall.com/media/shots/builder_talents_en_1280.webp",
+    "caption": "Two gods: God of War and Master of the Flow"
+   },
+   {
+    "title": "A summary that checks everything",
+    "text": "On the right, the summary adds up the stats from every source — hover over a line to see where it comes from — and flags what would not work in the game: too many points, not enough energy, a required level too high, a weapon required by a skill.",
+    "image": "https://play-ashfall.com/media/shots/builder_solar_en_1280.webp",
+    "caption": "The solar system and the character summary"
+   },
+   {
+    "title": "Save and share",
+    "text": "Your builds stay **in your browser**: create as many as you like, duplicate them, rename them. **Copy link** gives an address that reopens the build for anyone, ideal for the Discord; **Export code** gives the same thing as text. The data comes straight from the game, in English and French.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-8-0",
+  "url": "https://play-ashfall.com/en/news/0-8-0.html",
+  "title": "Ashfall 0.8.0 — Blades, beams, auction house and the Ink league",
+  "tag": "0.8.0",
+  "summary": "Two melee families and your shadows, channelled beams, an auction house, the Ink league and the game in English.",
+  "date": "2026-11-16",
+  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg",
+  "intro": "Two new melee families with their shadows, channelled beams, an auction house, the Ink league, the game in English and plenty of polish. Have fun!",
+  "sections": [
+   {
+    "title": "Slashes and thrusts",
+    "text": "Melee now splits into two families. **Slashes** sweep an arc in front of you: the reworked **Cleave**, **Cross Slash** and **Great Reaping**, which knocks back everything it hits. Multistrikes replay the swing, alternating direction, each blow a little wider. **Thrusts** are a thin point that goes through: **Thrust**, **Impale**, **Flurry of Thrusts**, and two elemental thrusts, **Thunder Thrust** and **Frost Pike**.",
+    "image": "https://play-ashfall.com/media/shots/lames_fauchage_1280.webp",
+    "caption": "Great Reaping on Wreckers' Beach"
+   },
+   {
+    "title": "Your shadows",
+    "text": "A new stat: **shadows**. With every thrust, each one appears around the target — a translucent copy of your hero — and lands the same blow at the same moment, for 70% of the damage. One shadow takes the opposite side, two form a triangle with you, five surround the target. They come from the **Twin Shadow** and **Pack of Shadows** supports and from the new **Master of Arms** talent tree.",
+    "image": "https://play-ashfall.com/media/shots/lames_ombres_1280.webp",
+    "caption": "Thunder Thrust carried by three shadows"
+   },
+   {
+    "title": "Channelled beams",
+    "text": "Four beams to hold down — **Ember**, **Frost**, **Lightning** and **Void** — and a reworked **Elemental Beam** that changes element with its stacks. The beam stops on the first enemy: **refraction** then splits it towards other targets. Area of effect widens the beam, beam range lengthens it.",
+    "image": "https://play-ashfall.com/media/shots/rayons_1280.webp",
+    "caption": "Refracted Elemental Beam in the Hanging Reliquary"
+   },
+   {
+    "title": "The auction house",
+    "text": "When you create a character, you choose **Trade** or **Solo**. In Trade, the auction house opens from the right-hand menu: browse gear, legendaries and materials down to the base you want, compare every listing with what you wear, and **line filters** (AND, OR, AT LEAST) find the exact piece. You can sell your items and materials there too. The market is simulated for now.",
+    "image": "https://play-ashfall.com/media/shots/hdv_filtres_1280.webp",
+    "caption": "Line filters: life and at least two resistances"
+   },
+   {
+    "title": "The Ink league",
+    "text": "The world loses its colour: **blank pages** of graph paper eat into some maps and release ink monsters. Bringing the colour back fills vials; the origami **Crane** settles at the refuge and uses them to open the **Great Notebook**, a map made entirely of paper whose origami you free with a splash of ink.",
+    "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
+    "caption": "A blank page on the Forest Edge"
+   },
+   {
+    "title": "And also",
+    "text": "The game is available **in English**. Game hints offer themselves without interrupting you, every class starts with a weapon, the icons of every item have been redone, the Codex tells you where to find each monster, and the graphics options gain SMAA, FSR 2 and a separate HUD scale.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-7-0",
+  "url": "https://play-ashfall.com/en/news/0-7-0.html",
+  "title": "Ashfall 0.7.0 — The Runecarver, leagues and the Castle",
+  "tag": "0.7.0",
+  "summary": "The Runecarver, space invasions, glitched rifts and the Blood Castle as act II.",
+  "date": "2026-11-14",
+  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg",
+  "intro": "A ninth class, two leagues (space invasions and glitched rifts), the Blood Castle as act II, a battle pass, controller support and some thirty new skills. Have fun!",
+  "sections": [
+   {
+    "title": "The Runecarver",
+    "text": "Ninth class: **Runic Carving** carves the runes of your four slots into the ground, one after another. Two overlapping glyphs of different elements **react** — Thermal Fracture, Plasma, Superconduction… — and **Word of Rupture** detonates them all.",
+    "image": "https://play-ashfall.com/media/shots/graveur_rupture_1280.webp",
+    "caption": "Word of Rupture"
+   },
+   {
+    "title": "Space league",
+    "text": "**Black holes** open on maps and spit out aliens. Closing them yields energy cells: the refuge's **astronaut** trades them for **expeditions** to ten planets to conquer, all the way to the **Star Devourer**.",
+    "image": "https://play-ashfall.com/media/shots/invasion_1280.webp",
+    "caption": "Void Invasion"
+   },
+   {
+    "title": "Glitched rifts",
+    "text": "Corrupted maps full of bugs, four kinds of rifts, **glitched items** with an exclusive affix, and the **Corrupted Core** at the bottom of the recursive rift.",
+    "image": "https://play-ashfall.com/media/shots/glitch_monde_1280.webp",
+    "caption": "A map un-rendered by a rift"
+   },
+   {
+    "title": "The Blood Castle",
+    "text": "The Castle becomes **act II**, with its four guardians: the Headsman of the Gaols, the Scarlet Countess, Sir Morvan and the Guardian of the Nave. The Castle Grounds lead the way under a blood moon.",
+    "image": "https://play-ashfall.com/media/shots/castel_1280.webp",
+    "caption": "The Great Halls"
+   }
+  ]
+ },
+ {
+  "id": "0-6-5",
+  "url": "https://play-ashfall.com/en/news/0-6-5.html",
+  "title": "Ashfall 0.6.5 — Living monsters, fearsome bosses and out into daylight",
+  "tag": "0.6.5",
+  "summary": "The monsters of the first levels move like real creatures, every boss has its own attacks and the catacombs lead out into the open.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/catacombes.jpg",
+  "intro": "The monsters of the first three levels finally move like real creatures, every boss has its own attacks and the catacombs lead out into the open. Have fun!",
+  "sections": [
+   {
+    "title": "Living monsters",
+    "text": "The wolf, the crab, the goblins, the skeletons, the wandering dead and the spectres have been **animated from scratch**: feet stay planted on the ground and every creature has its own gait. The wolf prowls at a walk, then **gallops** when it hunts, the crab **walks sideways**, the wandering dead limp with arms outstretched and the skeletons' skulls **roll on the ground** when they die.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Fearsome bosses",
+    "text": "**Grumm** tears out a boulder to throw at you, **the Gravedigger** raises skeleton hands under your feet and releases the souls of his lantern, **the Lord of the Ossuaries** spins his scythes and closes a cage of bone spikes around you. Every attack is telegraphed on the ground before it strikes.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_1280.webp",
+    "caption": "The Lord of the Ossuaries"
+   },
+   {
+    "title": "Out into daylight",
+    "text": "Past the last door of the Morteval catacombs, an earthen tunnel climbs towards the light: you glimpse the surface as if leaving a burrow, then step out into a sunlit meadow.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-4",
+  "url": "https://play-ashfall.com/en/news/0-6-4.html",
+  "title": "Ashfall 0.6.4 — Cemetery, catacombs and a new forge",
+  "tag": "0.6.4",
+  "summary": "The Verdeclat forest remade, a cemetery in the rain, bone catacombs, auto-crafting at the forge and a campaign up to level 55.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg",
+  "intro": "The Verdeclat forest has been completely remade, a cemetery in the rain and bone catacombs await you, the forge can now craft on its own and the campaign goes up to level 55. Have fun!",
+  "sections": [
+   {
+    "title": "Verdeclat remade",
+    "text": "**The Forest Edge** opens with a landing on a narrow beach, then the forest closes in up to a giant tree and its guardian. **The Path of Bones** winds past forgotten graves to the gate of the Morteval cemetery.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "The Forest Edge"
+   },
+   {
+    "title": "Cemetery and catacombs",
+    "text": "Rows of headstones, enclosures, a mourning angel, then a great staircase beneath the crypt: the **Morteval catacombs**, lined with skulls and almost pitch black. Your lantern cuts through the shadows. Skeletons, wandering dead, archers and spectres guard **the Gravedigger** and **the Lord of the Ossuaries**.",
+    "image": "https://play-ashfall.com/media/shots/cimetiere_1280.webp",
+    "caption": "The Morteval cemetery"
+   },
+   {
+    "title": "The forge works on its own",
+    "text": "**Auto-craft** targets one or more affixes with a minimum tier (“Strength T3 or better”) and runs real attempts until it gets there. The **loot filter** is remade, with a real preview of the loot on the ground and nine presets.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "A tighter campaign",
+    "text": "Level 1 at the start, **level 55** on the very last map; acts II and III gain ten new layouts and you carry on along the path rather than through a portal.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-3",
+  "url": "https://play-ashfall.com/en/news/0-6-3.html",
+  "title": "Ashfall 0.6.3 — Bestiaries and depths",
+  "tag": "0.6.3",
+  "summary": "A handmade bestiary for every act, scenery that comes alive, three acts in early access and real archery.",
+  "date": "2026-11-05",
+  "image": "https://play-ashfall.com/media/shots/desert.jpg",
+  "intro": "Every act now has its own handmade monsters, the scenery comes alive and three new acts are open in early access. Archers finally shoot like archers. Have fun!",
+  "sections": [
+   {
+    "title": "A bestiary per act",
+    "text": "No monster is reused from one act to another: six monsters per act, from the shooter to the kamikaze, and two or three bosses. Wolves and goblin shamans in the forest, **mummies** and sandstone golems in the desert, lava elementals in the rift, and three new pirates on the coast.",
+    "image": "https://play-ashfall.com/media/shots/desert_1280.webp",
+    "caption": "The King of Bones in the desert"
+   },
+   {
+    "title": "Three acts in early access",
+    "text": "Open from the start on the map: **the Ashen Spire**, a mana sanctuary hanging over a chasm, **the Sunken Depths** and their reef, and **the Blood Castle**, its halls and its dungeons.",
+    "image": "https://play-ashfall.com/media/shots/fleche_1280.webp",
+    "caption": "The Ashen Spire"
+   },
+   {
+    "title": "Living scenery and real archery",
+    "text": "Butterflies, fireflies and falling leaves in the forest, tumbleweeds in the desert, geysers in the rift. The bow is held side-on, string drawn to the cheek, and the arrow leaves on release. You can also **run while attacking**, and the **Mobile Casting** support lets you move while casting.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-2",
+  "url": "https://play-ashfall.com/en/news/0-6-2.html",
+  "title": "Ashfall 0.6.2 — Bones, storms and a big clean-up",
+  "tag": "0.6.2",
+  "summary": "The Summoner gets a real army, the world gains rain, storms and night, and the talents are rebuilt.",
+  "date": "2026-11-04",
+  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg",
+  "intro": "The Summoner finally gets a real army, the world gains rain, storms and night, the talents are rebuilt and dozens of playtest reports are fixed. Thanks to all the testers!",
+  "sections": [
+   {
+    "title": "A real army",
+    "text": "No more maximum number of skeletons: every Bone minion reserves **essence**. New skeletons, bone archers and golem; monsters attack them, and they follow you from zone to zone. The **Convocation** spell calls them back to the cursor, and eight minion supports arrive along with three Bone legendaries.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Rain, storms and night",
+    "text": "Drizzle, downpour or a thunderstorm on most maps, and sometimes **night**: a bluish moon and a lantern to light your way. The desert is redesigned with five layouts, and the **refuge chest** is shared between your characters.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Talents rebuilt",
+    "text": "Every rank adds the same value, strong effects have a single rank, and **major talents** are shown to the right of the tree. Support compatibility is redone: no more damage support on a skill that deals none.",
+    "image": "https://play-ashfall.com/media/shots/ui_talents_1280.webp",
+    "caption": "The God of War tree"
+   }
+  ]
+ },
+ {
+  "id": "0-6-1",
+  "url": "https://play-ashfall.com/en/news/0-6-1.html",
+  "title": "Ashfall 0.6.1 — Embers and sea spray",
+  "tag": "0.6.1",
+  "summary": "Fire rethought from top to bottom, real music, recorded ambiences and spells that chain freely.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cendres.jpg",
+  "intro": "Fire rethought from top to bottom, real music and recorded ambiences, spells that finally chain freely. Have fun!",
+  "sections": [
+   {
+    "title": "Fire rethought",
+    "text": "An enemy can **burn up to four times** at once, each ignite with its own damage. Hitting an ignited enemy spreads the fire to its neighbour, **Blaze** leaves burning ground and the Fireball can come back to you.",
+    "image": "https://play-ashfall.com/media/shots/cendres_1280.webp",
+    "caption": "Ignar, Blazing Salamander"
+   },
+   {
+    "title": "Spells that chain",
+    "text": "Every skill waits for its own cast time, but you can cast another spell, teleport or drink an elixir in the meantime. No more Meteor blocking your Blink.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Music and ambience",
+    "text": "A composed theme for each act, plus the refuge, the arena and the bosses. Birds in the forest, desert wind, the rumble of the volcano, waves and gulls on the coast.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-0",
+  "url": "https://play-ashfall.com/en/news/0-6-0.html",
+  "title": "Ashfall 0.6.0 — The Wreckers' Coast",
+  "tag": "0.6.0",
+  "summary": "A fourth act by the sea, a remade island, attributes, rethought talent trees and a new title screen.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cote.jpg",
+  "intro": "A fourth act by the sea, an island remade from top to bottom, rethought talent trees and a brand new title screen. Safe crossing!",
+  "sections": [
+   {
+    "title": "The Wreckers' Coast",
+    "text": "Five zones of beaches, fords and lagoons, finally with **terrain height**, up to the wreck of a **stranded galleon** you explore from bow to stern. Three bosses, including the fearsome **Captain Ashbeard**.",
+    "image": "https://play-ashfall.com/media/shots/cote_1280.webp",
+    "caption": "The Wreckers' Coast"
+   },
+   {
+    "title": "The island of Hautecrête",
+    "text": "The refuge becomes a real tropical island: waves and foam, footprints in the sand, a campfire, rocking boats and a pier to stroll along.",
+    "image": "https://play-ashfall.com/media/shots/hub_1280.webp",
+    "caption": "The Hautecrête refuge"
+   },
+   {
+    "title": "Strength, Dexterity, Intelligence",
+    "text": "Each attribute point grants +0.5% damage to the skills that carry it. Attributes appear on items, in talents and on the character sheet, with five legendaries built around them.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Nightmares and title screen",
+    "text": "Four longer Nightmare tiers, up to level 100. A new animated title screen, in **Embers** or **Ashes**, and a new font that stays sharp at every resolution.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-5-0",
+  "url": "https://play-ashfall.com/en/news/0-5-0.html",
+  "title": "Ashfall 0.5.0 — The ash forge",
+  "tag": "0.5.0",
+  "summary": "The forge remade from top to bottom, a single starting skill per class and icons that stay sharp at every scale.",
+  "date": "2026-11-01",
+  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "The ash forge",
+    "text": "Three affix qualities — **Normal**, **Special** and **Ultimate** — each with its own stats. A **before/after comparison** shows the transformed item line by line, with Cancel, Reforge or Confirm. The best tiers are protected and shine with a golden halo.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "A real start",
+    "text": "A single basic skill per class, the others are earned in play; you start with no gear, no aura and no elixir.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Interface and options",
+    "text": "Generated icons for the whole game, a tooltip pinned on click with a direct Forge button, resolutions up to 4K, an interface scale from 75 to 200% and five adjustable volumes.",
+    "image": "https://play-ashfall.com/media/shots/ui_inventaire_1280.webp",
+    "caption": "Inventory and equipment"
+   }
+  ]
+ },
+ {
+  "id": "0-4-0",
+  "url": "https://play-ashfall.com/en/news/0-4-0.html",
+  "title": "Ashfall 0.4.0 — Three acts, fifteen dungeons",
+  "tag": "0.4.0",
+  "summary": "A three-act campaign with fifteen dungeons, readable enemy attacks and a palette for each class.",
+  "date": "2026-10-31",
+  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Three acts, fifteen dungeons",
+    "text": "The Verdeclat forest, the Desert of Bones and the Scarlet Rift, each with its own theme, palette and music. The refuge becomes an island resting on the sea.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "See the blows coming",
+    "text": "Arcs, circles and lines on the ground announce enemy attacks, in the colour of their element. The endless arena gains elites, and every nightmare map rolls its modifiers.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "A silhouette for every class",
+    "text": "Cloth, hair and the glow of the eyes change with the class: you can spot yourself at a glance in a crowded arena.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-3-0",
+  "url": "https://play-ashfall.com/en/news/0-3-0.html",
+  "title": "Ashfall 0.3.0 — Lands, legendaries and a visual overhaul",
+  "tag": "0.3.0",
+  "summary": "Eight playable classes, thirty more legendaries, the Tree of the Lands and a new main menu.",
+  "date": "2026-10-30",
+  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Eight classes",
+    "text": "Ember Guardian, Arcanist, Ranger, Summoner, Pyromancer, Frostweaver, Stormcaller and Plaguebearer, each with its mechanic and class tree, and characters that are finally animated.",
+    "image": "https://play-ashfall.com/media/shots/ui_classe_1280.webp",
+    "caption": "The class tree"
+   },
+   {
+    "title": "Legendaries and Lands",
+    "text": "**48 legendaries** across four tiers, from the common T4 to the extremely rare T1, the **Tree of the Lands**, chests and map bonuses. The Elemental Beam becomes a persistent beam.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Menu and comfort",
+    "text": "A new main menu and character selection, a single loading screen, a Codex of hoverable keywords and full graphics options.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-2-0",
+  "url": "https://play-ashfall.com/en/news/0-2-0.html",
+  "title": "Ashfall 0.2.0 — Channelling, forge and comfort",
+  "tag": "0.2.0",
+  "summary": "The Summoner, stacking channelling, a reworked Whirlwind and a clearer forge.",
+  "date": "2026-10-26",
+  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "The Summoner",
+    "text": "A new class and its minions, with the Legion, Bone and Spirits tree and the Bone Golem.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Channelling",
+    "text": "Every channelled skill builds up a buff: the reworked **Whirlwind** gains 10% area per stack. The **Dance Step** support lets you move without breaking the channel, and Multistrike really repeats the attack.",
+    "image": "https://play-ashfall.com/media/shots/ui_competences_1280.webp",
+    "caption": "Skills and supports"
+   },
+   {
+    "title": "Forge and comfort",
+    "text": "Strictly increasing affix tiers, possible results shown, a sound and a flash with every forge; a bigger hub and a training dummy you start on demand.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-1-0",
+  "url": "https://play-ashfall.com/en/news/0-1-0.html",
+  "title": "Ashfall 0.1.0 — First playable version",
+  "tag": "0.1.0",
+  "summary": "The first playable version: a campaign in the Verdeclat forest, three classes, eleven talent trees and the forge.",
+  "date": "2026-10-23",
+  "image": "https://play-ashfall.com/media/shots/lisiere.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "First steps in the ashes",
+    "text": "A five-level campaign in the Verdeclat forest, a boss at the end of each, an **endless arena** and a nightmare level that rises when you finish the campaign.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "The Forest Edge"
+   },
+   {
+    "title": "Three classes, eleven gods",
+    "text": "Ember Guardian, Arcanist and Ranger, each with a passive and an ascension tree, and **eleven talent trees** with major talents. Skills, supports and auras unlock for the whole account.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "The forge",
+    "text": "Normal, special and ultimate modifiers, one-click reforging, rerolling a single line or the whole item, and corruption.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ }
+]

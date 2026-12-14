@@ -1,0 +1,746 @@
+[
+ {
+  "id": "0-14-0",
+  "url": "https://play-ashfall.com/de/news/0-14-0.html",
+  "title": "Ashfall 0.14.0 — Katakomben, Arena und Freunde",
+  "tag": "0.14.0",
+  "summary": "Die Katakomben von Morteval komplett neu gestaltet mit einem neuen Herrn der Beinhäuser, Sumpf und Domäne überarbeitet, eine endlose Arena in der Zuflucht, und Ashfall wird sozial: Freunde, Chat und Privatnachrichten. Fähigkeiten werden nun beim Levelaufstieg freigeschaltet, individuell für jeden Helden.",
+  "date": "2026-12-13",
+  "image": "https://play-ashfall.com/media/shots/cover_0_14_de.jpg",
+  "intro": "Die **Katakomben von Morteval** wurden komplett neu gestaltet, **Sumpf** und **Domäne** überarbeitet, eine **endlose Arena** öffnet sich in der Zuflucht und Ashfall wird sozial: **Freunde, Chat und Privatnachrichten**. Fähigkeiten werden nun beim Levelaufstieg freigeschaltet, individuell für jeden Helden. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Katakomben von Morteval",
+    "text": "Ein **neues Layout** von der großen Treppe bis zur Grabkammer: Galerien aus Oberschenkelknochen in Serpentinen, ein Beinhaus-Saal, das **Schiff der tausend Schädel** hinter Fallgittern, wo die Toten um dich herum auferstehen, ein überflutetes Massengrab, eine Galerie der Grabmäler. Katakombenschütze, Beinhausgespenst und Katakombenskelett neu gestaltet, und ein völlig neuer **Herr der Beinhäuser**: Zweihandsense, die Große Ernte, vor der man sich schützen muss, einstürzende Säulen.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_14_1280.webp",
+    "caption": "Das Schiff der tausend Schädel"
+   },
+   {
+    "title": "Endlose Arena",
+    "text": "Der **Arenawächter** wartet auf dem Platz der Zuflucht: neun Wellen Monster und dann **ein zufällig gezogener Boss**. Jeder Sieg schaltet die nächste Stufe frei, **5 Zonenebenen höher**, ohne Limit. Wie weit kommst du?",
+    "image": "https://play-ashfall.com/media/shots/arene_14_1280.webp",
+    "caption": "Anmeldung zur Arena"
+   },
+   {
+    "title": "Freunde, Chat und Privatnachrichten",
+    "text": "Ein **Online-Profil** (Name, Symbol und Rahmen), eine **Freundesliste** mit dem aktuellen Spielbereich jedes Freundes, ein **Global**-Chat und **Privatnachrichten** zwischen Freunden, mit Benachrichtigungen. Der Global-Kanal lässt sich per Klick ausblenden, wenn du lieber ungestört spielst.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Fähigkeiten Stufe für Stufe",
+    "text": "Fähigkeiten werden **nach Heldenstufe freigeschaltet**, früher für Fähigkeiten deiner Klasse, und jeder Held hat **seine eigene Edelsteinsammlung**. Fünf neue **Bonusschaden**-Unterstützungen, ein neuer Zauber, **Arkanbolzen**, und seine ersten **Erscheinungen** in den Kosmetika.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Außerdem",
+    "text": "**Nebeltrüb-Sumpf** und **Zig-Zag** neu gestaltet, der Händler zu Beginn des Sumpfes zu rekrutieren, **Domäne des Blutcastels** überarbeitet, Monster bemerken dich nur in Sichtweite und umgehen Dekoration, männlicher Held neu modelliert, Monster unter dem Cursor rot umrandet, **HDR** mit Direct3D 12.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-13-0",
+  "url": "https://play-ashfall.com/de/news/0-13-0.html",
+  "title": "Ashfall 0.13.0 — Die Zuflucht geht online",
+  "tag": "0.13.0",
+  "summary": "Goblins und Wölfe des Waldrands neu gestaltet, ein neuer Goblin-Wolfsreiter und eine Kulisse, die unter deinen Schlägen zerbricht. Ashfall geht online (Steam- oder Discord-Konto, Auktionshaus zwischen Spielern), spricht sechs neue Sprachen, und die Zuflucht beginnt ihre Umgestaltung.",
+  "date": "2026-12-09",
+  "image": "https://play-ashfall.com/media/shots/cover_0_13_de.jpg",
+  "intro": "Die ersten Monster des Waldrands sind **neu gestaltet** und die Kulisse **zerbricht** unter deinen Schlägen. Ashfall geht **online** (Steam- oder Discord-Konto, Auktionshaus zwischen Spielern) und spricht jetzt **sechs neue Sprachen**. Die **Zuflucht** beginnt ihre Umgestaltung zu einer Bucht an den Klippen. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Monster des Waldrands",
+    "text": "Der **Streitlustige Goblin** und der **Ausgehungerte Wolf** sind komplett neu gestaltet, und es gibt einen Neuzugang: den **Goblin-Wolfsreiter** auf einem Warg. Monster haben jetzt eine Stimme, und die **Kulisse zerbricht** auf allen Karten unter deinen Schlägen.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Online",
+    "text": "Beim Start **Online spielen** (Steam oder Discord) oder **offline**. Charaktere im Handelsmodus haben jetzt ein **Auktionshaus zwischen Spielern**: Angebote für 24 Std., Zahlung als Treuhand, Lieferung und Auszahlung.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Sechs neue Sprachen",
+    "text": "**Spanisch, Deutsch, Italienisch, brasilianisches Portugiesisch, Russisch und Koreanisch** im Spiel, auf dieser Website und im Wiki, inklusive Versionshinweisen.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Die Zuflucht, Umgestaltung läuft",
+    "text": "Ein erster Schritt einer Umgestaltung, die **noch läuft**: Die Zuflucht wird zu einer **halbmondförmigen Bucht** an den Klippen — eine Terrasse mit Haus und Schmiede, ein Pfahldorf, ein Steg, die Hütte der Seherin und eine **in die Klippe gehauene Treppe** bis zum Aussichtspunkt.",
+    "image": "https://play-ashfall.com/media/shots/refuge_13_crique_1280.webp",
+    "caption": "Die Bucht und ihr Pfahldorf"
+   }
+  ]
+ },
+ {
+  "id": "0-12-0",
+  "url": "https://play-ashfall.com/de/news/0-12-0.html",
+  "title": "Ashfall 0.12.0 — Die große Überarbeitung",
+  "tag": "0.12.0",
+  "summary": "Eine große Überarbeitung: Die Kulissen aller fünf Akte und die Monster wurden neu gestaltet, und jede der 27 legendären Waffen hat ihr eigenes Aussehen. Ein Knopf, um überall einen Fehler zu melden, ein Battle-Pass für jeden Helden und eine Darstellung, die besser zu Laptops passt.",
+  "date": "2026-12-06",
+  "image": "https://play-ashfall.com/media/shots/cover_0_12_en.jpg",
+  "intro": "Ashfall erhält eine **große Überarbeitung**: Die Kulissen aller fünf Akte und der Wandernden Lande sowie die Monster werden neu gestaltet, und jede legendäre Waffe hat endlich ein eigenes Aussehen. Über eine Schaltfläche kannst du von überall aus **einen Bug melden**, der Battle-Pass gehört jetzt jedem einzelnen Helden, und die Anzeige passt sich besser an Laptops an. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Eine neu gestaltete Welt",
+    "text": "Schluss mit Kulissen aus kostenlosen Asset-Paketen. Das **Nebelmoor**, der **Pfad der Knochen**, die **Katakomben von Morteval**, die **Blutburg** und ihre **Ländereien** wurden komplett neu gestaltet, und alle anderen Kulissen erhalten **gemalte Texturen**: Wälder, Küste und Meeresgrund, Vulkan, Schnee, Wüste, der Aschene Nadelturm, die Zuflucht, das Büro, der Weltraum…",
+    "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
+    "caption": "Die Holzstege des Nebelmoors"
+   },
+   {
+    "title": "Die Blutburg",
+    "text": "Die Hallen, Säulen, Teppiche und Kronleuchter der **Blutburg** wurden komplett neu gestaltet und bemalt, ebenso wie ihre übrigen Räume und ihre Ländereien.",
+    "image": "https://play-ashfall.com/media/shots/castel_12_1280.webp",
+    "caption": "Die Großen Hallen"
+   },
+   {
+    "title": "Ein neu gestaltetes Bestiarium",
+    "text": "Piraten und Meereskreaturen, die Wächter des **Aschenen Nadelturms**, **Morgrath**, Golems, die Mumie, Spinnen und die Weltrauminvasionen — der **Schwarm**, die **Abyssalen**, die **Kristallinen** und der **Sternenfresser** — haben neue Modelle, mit ihren ursprünglichen Animationen.",
+    "image": "https://play-ashfall.com/media/shots/pirates_12_1280.webp",
+    "caption": "Kapitän Aschebart und seine Mannschaft"
+   },
+   {
+    "title": "27 legendäre Waffen",
+    "text": "Jede legendäre Waffe und jeder legendäre Schild hat endlich **ein eigenes Aussehen** statt des Modells seiner Basis: Zwillingsmorgen mit seinen zwei Klingen, die sensenartig gebogene Zwielichtklinge, der Stempel GENEHMIGT, der Schwarze Filzstift, Phönixherz, Ereignishorizont, das Lexikon des Schweigens…",
+    "image": "https://play-ashfall.com/media/shots/legendaires_12_1280.webp",
+    "caption": "Die 27 Legendären"
+   },
+   {
+    "title": "Einen Fehler melden",
+    "text": "**F2** oder der Knopf unten rechts, von überall aus: Das Bild friert ein, du beschreibst das Problem, und die Meldung geht mit dem Screenshot und deiner Position auf der Karte an das Team.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-11-0",
+  "url": "https://play-ashfall.com/de/news/0-11-0.html",
+  "title": "Ashfall 0.11.0 — Der Brecher",
+  "tag": "0.11.0",
+  "summary": "Eine neue Klasse, der Brecher, und seine Wucht. Der Waldrand komplett neu gestaltet: Folge einem Fluss flussaufwärts, von der Brücke bis zum Wasserfall. Der Kodex zeigt jede Karte von oben, und Zweihandwaffen, Wirbelwind und Effekte werden schärfer.",
+  "date": "2026-12-04",
+  "image": "https://play-ashfall.com/media/shots/cover_0_11_en.jpg",
+  "intro": "Eine neue Klasse, **der Brecher**, lässt den Boden bei jedem Treffer beben. **Der Waldrand**, die allererste Karte, ist komplett neu gestaltet: Vom Strand aus folgst du einem Fluss stromaufwärts, von Brücke zu Wasserfall, durch einen immer dichteren Wald. Der **Kodex** zeigt jetzt jede Karte aus der Luft, und zweihändige Waffen, Wirbelwind und Fertigkeitseffekte werden allesamt schärfer. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Der Brecher und seine Wucht",
+    "text": "Jeder Angriff, der trifft, löst **Wucht** aus, eine physische Flächen-Schockwelle, die vom Ziel ausgeht. Der Brecher beginnt mit **Kreuzhieb**, mit einem Schwert, einer Axt oder einem Streitkolben, und sein Baum mit 13 Knoten spielt mit der **Abklingzeit** der Wucht, ihrer **Fläche** und **Rüstungsbruch**. Die Welle verzerrt das Bild, mit einer leuchtenden Front, Staub und Splittern.",
+    "image": "https://play-ashfall.com/media/shots/briseur_fracas_1280.webp",
+    "caption": "Wucht mitten im Wald"
+   },
+   {
+    "title": "Der Waldrand, neu gestaltet",
+    "text": "Die allererste Karte bekommt ein neues Gesicht. Vom Strand des Schiffbruchs aus **folgst du einem Fluss flussaufwärts** nach Norden: zwei Holzbrücken, **zwei Wasserfälle**, ein felsiger Aufstieg neben den Fällen, dann ein Plateau, auf dem der Wald immer dichter wird. Die Geräusche sind in der Kulisse platziert: Das Meer verklingt, während du dich entfernst, der Fluss rauscht, die Wasserfälle tosen.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_cascades_1280.webp",
+    "caption": "Der erste Wasserfall und sein Becken"
+   },
+   {
+    "title": "Ein lebendiger Fluss",
+    "text": "Das Wasser ist **durchsichtig**: Du erkennst sein Kiesbett unter einem blaugrünen Filter, die Strömung in klaren Strichen gezeichnet und ab und zu einen **Fisch**, der flussaufwärts schwimmt. An seiner Mündung trifft der Fluss auf das Meer. Und du kannst jetzt bis ans Wasser hinuntergehen: keine unsichtbaren Wände mehr ohne Hindernis.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_riviere_1280.webp",
+    "caption": "Die erste Brücke"
+   },
+   {
+    "title": "Der Kodex, von oben",
+    "text": "Neuer Tab **Karten**: Jede Karte des Spiels und die Zuflucht, von hoch oben gesehen, mit einem Raster und einem Knopf **Besuchen**, um sie im freien Flug ohne Monster zu erkunden. Der Tab **3D-Modelle** zeigt jedes Modell des Spiels.",
+    "image": "https://play-ashfall.com/media/shots/codex_cartes_1280.webp",
+    "caption": "Der Tab Karten des Kodex"
+   }
+  ]
+ },
+ {
+  "id": "0-10-0",
+  "url": "https://play-ashfall.com/de/news/0-10-0.html",
+  "title": "Ashfall 0.10.0 — Geheimsache",
+  "tag": "0.10.0",
+  "summary": "Die Liga Geheimsache öffnet das Büro und seine zehn Anomalien. Das Reliquiar der Asche für Solo-Helden, die Omenkarten der Seherin, Erfolge, ein Intro-Comic, die Stimme des Helden und neue Wächter.",
+  "date": "2026-11-29",
+  "image": "https://play-ashfall.com/media/shots/anomalie_temoin.jpg",
+  "intro": "Ashfalls bisher größtes Update. Eine neue Liga, **Geheimsache**, öffnet das Büro und seine zehn Anomalien. Solo-Helden erhalten das **Reliquiar der Asche**, die Seherin liest **Omenkarten**, und **Erfolge** halten alles fest, was du erreichst. Die Reise beginnt jetzt mit einem **Intro-Comic**, der Held bekommt eine Stimme, und die Kampagne erhält echte Wächter, neue Karten und eine komplette Überarbeitung ihrer Kulissen. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Geheimsache: zehn Anomalien",
+    "text": "Seit Jahrhunderten verwahrt das **Büro** Dinge, die den Regeln der Welt nicht gehorchen. Die Asche hat die Eindämmung aufgebrochen: Auf manchen Karten wartet ein seltsames **Omen** am Weg, und die Anomalie **zieht** dich in ihren eigenen Raum. **Der Zeuge** bewegt sich nur, wenn du dich bewegst, **Aufzug Null** fährt bis −13 hinunter, **der Schläfer** atmet unter deinen Füßen… Zehn Arenen, zehn Regeln, und jeder Sieg reißt einen weiteren Streifen Zensur aus seiner Akte.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_temoin_1280.webp",
+    "caption": "Das Museum des Zeugen, bei Nacht"
+   },
+   {
+    "title": "Das Büro und seine Artefakte",
+    "text": "Das Büro hat seine eigene Insel in der Zuflucht. **Agent Smith** empfängt dich; weiter drinnen liegen die Archive, die Eindämmungszellen, die sich mit deinem Fortschritt füllen, und das dunkle Büro, in dem die Akten gelesen werden. Eine vollständig freigegebene Akte erlaubt dir, **das Artefakt der Anomalie herzustellen**, einen exklusiven legendären Gegenstand. **Akkreditierung** und **geheime Zeilen** erweitern die Liga.",
+    "image": "https://play-ashfall.com/media/shots/bureau_1280.webp",
+    "caption": "Die Halle des Büros und der Empfang von Agent Smith"
+   },
+   {
+    "title": "Aufzug Null und der Schläfer",
+    "text": "Jede Anomalie spielt sich anders: Halte in einer abstürzenden Aufzugskabine durch, während die Leere an den Türen zerrt, zerstöre die Organe eines begrabenen Riesen, ohne ihn zu wecken, bring eine Familie in der Reihenfolge ihres Fotos zu Fall, spiel Verstecken gegen Den, der zählt.",
+    "image": "https://play-ashfall.com/media/shots/anomalie_ascenseur_1280.webp",
+    "caption": "Die Kabine von Aufzug Null"
+   },
+   {
+    "title": "Das Reliquiar der Asche",
+    "text": "**Solo**-Helden bekommen ihr Gegenstück zum Auktionshaus. **Seelenasche**, die du in den Wandernden Landen verdienst, speist einen Baum mit vier Zweigen (Überfluss, Strahlkraft, Affinität, Vorzeichen) und kauft **Vorzeichen**, Verträge, die seltene Gegenstände, Legendäre oder Kristalle auszahlen. In der Zuflucht wächst der Aschenbaum mit deinen Punkten und trägt eine Frucht pro Vorzeichen.",
+    "image": "https://play-ashfall.com/media/shots/ecran_reliquaire_1280.webp",
+    "caption": "Das Reliquiar der Asche"
+   },
+   {
+    "title": "Die Seherin und die Omenkarten",
+    "text": "**Selene, die Seherin**, schlägt ihr purpur-goldenes Zelt in der Zuflucht auf. Die zehn Sätze **Omenkarten** fallen ab Gebietsstufe 10; ein vollständiger Satz wird unter einem animierten Sternenhimmel gezogen und zahlt ein Legendäres oder Materialien aus.",
+    "image": "https://play-ashfall.com/media/shots/ecran_presages_1280.webp",
+    "caption": "Der Omentisch"
+   },
+   {
+    "title": "Erfolge",
+    "text": "Ein neuer Bildschirm hält alles fest, was du erreichst: 125 Erfolge, von den Stufen bis zu den Albtraumstufen, von den Wandernden Landen bis zu den Ligen, plus zehn pro Klasse. Punkte und Prestigeränge zu verdienen.",
+    "image": "https://play-ashfall.com/media/shots/ecran_hauts_faits_1280.webp",
+    "caption": "Der Erfolgsbildschirm"
+   },
+   {
+    "title": "Ein Comic, eine Stimme, eine Galeone",
+    "text": "Ein neues Spiel beginnt jetzt mit einem **animierten Comic**: der Schiffbruch, in sieben Szenen. Der Held **spricht**, mit männlicher oder weiblicher Stimme je nach Körper. In der Kampagne enterst du **die Schwarze Galeone** auf hoher See, Aschebarts Versteck wird zu einer befestigten Höhle, und sechs neue Wächter warten von Akt III bis Akt V.",
+    "image": "https://play-ashfall.com/media/shots/galion_1280.webp",
+    "caption": "Entern der Schwarzen Galeone"
+   },
+   {
+    "title": "Talente, Klassen und Filter",
+    "text": "Klassen- und Talentbäume wurden überarbeitet (Punkte einmalig erstattet), die Talente gehen in den Vollbildmodus, mit einem Pantheon zur Wahl deines Gottes, und der Pass gibt 21 Talentpunkte pro Held. Zehn neue Elite-Affixe, ein neu aufgebauter Beutefilter mit Hervorhebungen, eine Aufhebe-Anzeige, Controller-Unterstützung auf jedem neuen Bildschirm und viel kürzere Ladezeiten runden das Update ab.",
+    "image": "https://play-ashfall.com/media/shots/ecran_filtre_1280.webp",
+    "caption": "Der neue Filtereditor"
+   }
+  ]
+ },
+ {
+  "id": "0-9-0",
+  "url": "https://play-ashfall.com/de/news/0-9-0.html",
+  "title": "Ashfall 0.9.0 — Die Kampagne in fünf Akten",
+  "tag": "0.9.0",
+  "summary": "Die Kampagne in fünf Akten neu geschrieben, sechzehn Karten neu erschaffen oder überarbeitet, der Aschemann auf deiner Spur, eine Reliefkarte für jeden Akt, Vollbildmenüs und eine größere Zuflucht.",
+  "date": "2026-11-22",
+  "image": "https://play-ashfall.com/media/shots/falaises.jpg",
+  "intro": "Die Kampagne wurde in fünf Akten neu geschrieben, vom Wald von Verdeclat bis zum Vulkanthron. Sechzehn Karten wurden neu erschaffen oder komplett überarbeitet, jede mit eigener Atmosphäre und eigenen Klängen. Endlich folgst du dem Aschemann. Dazu kommen Vollbildmenüs für Fertigkeiten, Klasse und Schmiede sowie eine größere Zuflucht. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Fünf Akte und ein roter Faden",
+    "text": "Die Kampagne ist in fünf Akten neu geschrieben, vom **Wald von Verdeclat** bis zum **Vulkanthron**. Von Karte zu Karte hinterlässt **Sévrin der Archivar**, der Aschemann, seine Spuren: Er plündert die Glocke der Tiefe, stiehlt das Herz der Gezeiten und sprengt die Ketten des Nadelturms. Am Vulkanthron fällt Morgrath, Sévrin trinkt, was vom Dämon übrig ist, und wird zu **Sévrin-Morgrath** für einen letzten Kampf. Jede Karte hat jetzt ihre eigene Musik, Klangkulisse und ihr eigenes Wetter.",
+    "image": "https://play-ashfall.com/media/shots/volcan_trone_1280.webp",
+    "caption": "Morgraths Thron, am Rand des Kraters"
+   },
+   {
+    "title": "Von den Klippen zur Piratenküste",
+    "text": "Die **Burgklippen** schließen Akt II ab: ein Serpentinenabstieg von der Burg zum Meer, eine Hängebrücke über einem Wasserfall und goldenes Wetter, das in einen Sturm umschlägt, mit Blitzen, die ins Meer schlagen. Akt III folgt der **Piratenküste**: der Strand der Strandräuber und seine falschen Leuchtfeuer, die Korallenfurten, die Gestrandete Galeone und **Aschebarts Versteck** mit seiner Palisade, seinen Räucherhütten und seinem Flaggschiff.",
+    "image": "https://play-ashfall.com/media/shots/falaises_1280.webp",
+    "caption": "Der Sturm bricht über der Bucht los"
+   },
+   {
+    "title": "Das weichende Meer",
+    "text": "Akt IV führt unter das Meer: das leuchtende **Türkisriff**, der riesige Kadaver des **Leviathans**, die Bleichen Dünen und der **Stille Graben**, stockfinster und biolumineszent. Dann weicht das Meer zurück: Der **Knochenpass** durchquert einen ausgetrockneten Meeresgrund, zwischen Salzkruste, Wracks und einem Walskelett, bis zu einer versunkenen Nekropole, die wieder an die Oberfläche steigt.",
+    "image": "https://play-ashfall.com/media/shots/col_baleine_1280.webp",
+    "caption": "Das Walskelett des Knochenpasses"
+   },
+   {
+    "title": "Frost, Nadelturm und Riss",
+    "text": "Akt V steigt in den Schnee hinauf, von den **Gefrorenen Ausläufern** bis zum **Gletscher der Ketten**, wo die riesigen Ketten des Gipfels aus dem Eis ragen. Der **Nadelturm** erhebt sich über einem Abgrund: das prismatische **Kristallherz**, dann der Zwielichtgang, wo die Ketten nachgeben und der Riss rot glüht. Du endest auf den Basaltgraten des Vulkans, über einem Lavameer, bis hin zu Morgraths Schmiede.",
+    "image": "https://play-ashfall.com/media/shots/cristal_1280.webp",
+    "caption": "Das Kristallherz"
+   },
+   {
+    "title": "Eine Reliefkarte für jeden Akt",
+    "text": "Die Weltkarte zeigt jeden Akt im Relief: die Insel Verdeclat, das Castel, die Küste, das weichende Meer, den Gipfel, den Nadelturm und den Vulkan. Die Karten bleiben bei jeder Auflösung scharf.",
+    "image": "https://play-ashfall.com/media/shots/carte_relief3_1280.webp",
+    "caption": "Akt III auf dem Kartentisch"
+   },
+   {
+    "title": "Fertigkeiten, Klasse und Schmiede im Vollbild",
+    "text": "Drei Menüs gehen in den Vollbildmodus. **Fertigkeiten**: eine neue Auswahl für Fertigkeiten und Unterstützungen. **Klasse**: der gesamte Klassenbaum, einschließlich der Spalte des Runenritzers. **Schmiede**: Der Amboss erwacht mit jedem Schlag zum Leben; du wählst den Gegenstand in einer Auswahl, kannst den letzten Schlag **rückgängig machen** oder die Animation überspringen, und das Auto-Schmieden wurde überarbeitet. Der Tab Verbesserungen des Charakters gibt außerdem Tipps, was als Nächstes zu tun ist.",
+    "image": "https://play-ashfall.com/media/shots/ecran_forge_1280.webp",
+    "caption": "Die Schmiede im Vollbild"
+   },
+   {
+    "title": "Eine größere Zuflucht",
+    "text": "Die Zufluchtsinsel wächst: ein **Haus**, das du betreten kannst (die Truhe steht drinnen), ein **Hof** mit zwölf Beeten, auf dem du säst, deine Pflanzen wachsen siehst und sie erntest, der Händler und Fußspuren in Sand und Gras. **Maëlle**, die Leuchtturmwärterin, lässt sich am Strand nieder, **Ondine**, die verbannte Sirene, in ihrer Bucht, und Cliquetis wird zu einem animierten Geisterschädel.",
+    "image": "https://play-ashfall.com/media/shots/refuge_ferme_1280.webp",
+    "caption": "Der Hof der Zuflucht"
+   }
+  ]
+ },
+ {
+  "id": "createur-de-build",
+  "url": "https://play-ashfall.com/de/news/createur-de-build.html",
+  "title": "Der Build-Planer ist online",
+  "tag": "Website",
+  "summary": "Plane deinen Charakter auf der Website: Ausrüstung, Fertigkeiten und Unterstützungen, Klasse, Talente, Baum der Lande und Sonnensystem, mit den echten Regeln des Spiels.",
+  "date": "2026-11-17",
+  "image": "https://play-ashfall.com/media/shots/builder_en.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Der ganze Charakter an einem Ort",
+    "text": "Der **Build-Planer** vereint alles, was einen Ashfall-Charakter ausmacht: die **Ausrüstung** der zehn Plätze, die **Fertigkeitsleiste** mit ihren Unterstützungen, die **Auren**, die **Runen** des Runenritzers, den **Klassenbaum**, die **Götter** und ihre Haupttalente, den **Baum der Lande** und das **Sonnensystem**. Wähle eine Klasse und eine Stufe, und der Rest ergibt sich: Talentpunkte, Klassenpunkte, Plätze und Gemmenstufen.",
+    "image": "https://play-ashfall.com/media/shots/builder_en_1280.webp",
+    "caption": "Ausrüstung: die Zwielichtklinge und ihr Tooltip"
+   },
+   {
+    "title": "Der Gegenstand, den du anstrebst",
+    "text": "Wähle für jeden Platz die Seltenheit, die Basis und die **Gegenstandsstufe**: Nur die auf dieser Stufe verfügbaren **Tiers** werden angeboten, mit ihren Wertebereichen. Präfixe und Suffixe folgen den Grenzen des Spiels (3 und 3, höchstens 2 spezielle und 2 ultimative). Füge Energie, eine **Verderbnis** oder ein **geglitchtes Affix** hinzu oder wähle direkt ein **Legendäres**: Die Vorschau nutzt das Tooltip des Spiels selbst.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Fertigkeiten und Unterstützungen",
+    "text": "Für eine Fertigkeit werden nur die **Unterstützungen angeboten, die das Spiel akzeptiert**, mit den Energiekosten jedes Platzes. **Auren** berechnen ihre **Reservierung** wie im Spiel (Aura-Unterstützungen, verringerte Reservierung oder auf Leben reserviert) und fügen ihre Werte der Übersicht hinzu.",
+    "image": "https://play-ashfall.com/media/shots/builder_skills_en_1280.webp",
+    "caption": "Die Fertigkeitsleiste und die Auren"
+   },
+   {
+    "title": "Talente, Lande und Sterne",
+    "text": "Die Götterbäume folgen den Regeln des Spiels: Spaltenschwellen, Voraussetzungen auf maximalem Rang, ein zweiter Gott ab 10 Punkten. Der **Baum der Lande** zeigt seine Kartenboni getrennt an, und das **Sonnensystem** berechnet den Bonus jeder Umlaufbahn aus den Sternen des Planeten und der Zusammensetzung der Familien.",
+    "image": "https://play-ashfall.com/media/shots/builder_talents_en_1280.webp",
+    "caption": "Zwei Götter: Gott des Krieges und Meister des Flusses"
+   },
+   {
+    "title": "Eine Übersicht, die alles prüft",
+    "text": "Rechts summiert die Übersicht die Werte aus allen Quellen — fahre mit der Maus über eine Zeile, um zu sehen, woher sie stammt — und markiert, was im Spiel nicht funktionieren würde: zu viele Punkte, nicht genug Energie, eine zu hohe erforderliche Stufe, eine von einer Fertigkeit benötigte Waffe.",
+    "image": "https://play-ashfall.com/media/shots/builder_solar_en_1280.webp",
+    "caption": "Das Sonnensystem und die Charakterübersicht"
+   },
+   {
+    "title": "Speichern und teilen",
+    "text": "Deine Builds bleiben **in deinem Browser**: Erstelle so viele du willst, dupliziere sie, benenne sie um. **Link kopieren** liefert eine Adresse, die den Build für jeden wieder öffnet, ideal für den Discord; **Code exportieren** liefert dasselbe als Text. Die Daten stammen direkt aus dem Spiel, auf Englisch und Französisch.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-8-0",
+  "url": "https://play-ashfall.com/de/news/0-8-0.html",
+  "title": "Ashfall 0.8.0 — Klingen, Strahlen, Auktionshaus und die Tinte-Liga",
+  "tag": "0.8.0",
+  "summary": "Zwei Nahkampffamilien und deine Schatten, kanalisierte Strahlen, ein Auktionshaus, die Liga Tinte und das Spiel auf Englisch.",
+  "date": "2026-11-16",
+  "image": "https://play-ashfall.com/media/shots/lames_ombres.jpg",
+  "intro": "Zwei neue Nahkampffamilien mit ihren Schatten, kanalisierte Strahlen, ein Auktionshaus, die Tinte-Liga, das Spiel auf Englisch und jede Menge Feinschliff. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Hiebe und Stöße",
+    "text": "Der Nahkampf teilt sich jetzt in zwei Familien. **Hiebe** fegen einen Bogen vor dir: das überarbeitete **Spalten**, **Kreuzhieb** und **Große Mahd**, die alles zurückstößt, was sie trifft. Mehrfachschläge wiederholen den Schwung in abwechselnder Richtung, jeder Schlag etwas breiter. **Stöße** sind eine schmale Spitze, die durchdringt: **Stoß**, **Pfählen**, **Stoßhagel** und zwei elementare Stöße, **Donnerstoß** und **Frostpike**.",
+    "image": "https://play-ashfall.com/media/shots/lames_fauchage_1280.webp",
+    "caption": "Große Mahd am Strand der Strandräuber"
+   },
+   {
+    "title": "Deine Schatten",
+    "text": "Ein neuer Wert: **Schatten**. Bei jedem Stoß erscheint jeder von ihnen rund um das Ziel — eine durchscheinende Kopie deines Helden — und führt im selben Moment denselben Schlag aus, mit 70% des Schadens. Ein Schatten nimmt die gegenüberliegende Seite ein, zwei bilden mit dir ein Dreieck, fünf umzingeln das Ziel. Sie stammen aus den Unterstützungen **Zwillingsschatten** und **Schattenrudel** und aus dem neuen Talentbaum **Meister der Waffen**.",
+    "image": "https://play-ashfall.com/media/shots/lames_ombres_1280.webp",
+    "caption": "Donnerstoß, getragen von drei Schatten"
+   },
+   {
+    "title": "Kanalisierte Strahlen",
+    "text": "Vier Strahlen zum Gedrückthalten — **Glut**, **Frost**, **Blitz** und **Leere** — und ein überarbeiteter **Elementarstrahl**, der mit seinen Stapeln das Element wechselt. Der Strahl stoppt beim ersten Gegner: Die **Brechung** teilt ihn dann auf weitere Ziele auf. Der Wirkungsbereich verbreitert den Strahl, die Strahlreichweite verlängert ihn.",
+    "image": "https://play-ashfall.com/media/shots/rayons_1280.webp",
+    "caption": "Gebrochener Elementarstrahl im Schwebenden Reliquiar"
+   },
+   {
+    "title": "Das Auktionshaus",
+    "text": "Beim Erstellen eines Charakters wählst du **Handel** oder **Solo**. Im Handel öffnet sich das Auktionshaus über das rechte Menü: Durchsuche Ausrüstung, Legendäre und Materialien bis hin zur gewünschten Basis, vergleiche jedes Angebot mit dem, was du trägst, und **Zeilenfilter** (UND, ODER, MINDESTENS) finden genau das richtige Stück. Du kannst dort auch deine Gegenstände und Materialien verkaufen. Der Markt ist vorerst simuliert.",
+    "image": "https://play-ashfall.com/media/shots/hdv_filtres_1280.webp",
+    "caption": "Zeilenfilter: Leben und mindestens zwei Widerstände"
+   },
+   {
+    "title": "Die Liga Tinte",
+    "text": "Die Welt verliert ihre Farbe: **leere Seiten** aus Millimeterpapier fressen sich in manche Karten und setzen Tintenmonster frei. Das Zurückbringen der Farbe füllt Fläschchen; der Origami-**Kranich** lässt sich in der Zuflucht nieder und nutzt sie, um das **Große Notizbuch** zu öffnen, eine Karte ganz aus Papier, deren Origami du mit einem Tintenspritzer befreist.",
+    "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
+    "caption": "Eine leere Seite am Waldrand"
+   },
+   {
+    "title": "Und außerdem",
+    "text": "Das Spiel ist **auf Englisch** verfügbar. Spielhinweise bieten sich an, ohne dich zu unterbrechen, jede Klasse startet mit einer Waffe, die Icons aller Gegenstände wurden neu gemacht, der Kodex sagt dir, wo du jedes Monster findest, und die Grafikoptionen erhalten SMAA, FSR 2 und eine separate HUD-Skalierung.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-7-0",
+  "url": "https://play-ashfall.com/de/news/0-7-0.html",
+  "title": "Ashfall 0.7.0 — Der Runenritzer, Ligen und die Burg",
+  "tag": "0.7.0",
+  "summary": "Der Runenritzer, Weltrauminvasionen, geglitchte Risse und die Blutburg als Akt II.",
+  "date": "2026-11-14",
+  "image": "https://play-ashfall.com/media/shots/graveur_rupture.jpg",
+  "intro": "Eine neunte Klasse, zwei Ligen (Weltrauminvasionen und geglitchte Risse), die Blutburg als Akt II, ein Battle-Pass, Controller-Unterstützung und rund dreißig neue Fertigkeiten. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Der Runenritzer",
+    "text": "Neunte Klasse: Die **Runengravur** ritzt die Runen deiner vier Plätze nacheinander in den Boden. Zwei sich überlappende Glyphen verschiedener Elemente **reagieren** — Thermischer Bruch, Plasma, Supraleitung… — und **Wort des Bruchs** bringt sie alle zur Explosion.",
+    "image": "https://play-ashfall.com/media/shots/graveur_rupture_1280.webp",
+    "caption": "Wort des Bruchs"
+   },
+   {
+    "title": "Liga Weltraum",
+    "text": "**Schwarze Löcher** öffnen sich auf den Karten und spucken Außerirdische aus. Sie zu schließen bringt Energiezellen: Der **Astronaut** der Zuflucht tauscht sie gegen **Expeditionen** zu zehn Planeten, die es zu erobern gilt, bis hin zum **Sternenfresser**.",
+    "image": "https://play-ashfall.com/media/shots/invasion_1280.webp",
+    "caption": "Invasion der Leere"
+   },
+   {
+    "title": "Geglitchte Risse",
+    "text": "Verderbte Karten voller Bugs, vier Arten von Rissen, **geglitchte Gegenstände** mit einem exklusiven Affix und der **Verderbte Kernel** am Grund des rekursiven Risses.",
+    "image": "https://play-ashfall.com/media/shots/glitch_monde_1280.webp",
+    "caption": "Eine von einem Riss ent-renderte Karte"
+   },
+   {
+    "title": "Die Blutburg",
+    "text": "Die Burg wird zu **Akt II**, mit ihren vier Wächtern: dem Henker der Kerker, der Scharlachgräfin, Sir Morvan und dem Wächter des Kirchenschiffs. Die Ländereien der Blutburg führen unter einem Blutmond dorthin.",
+    "image": "https://play-ashfall.com/media/shots/castel_1280.webp",
+    "caption": "Die Großen Hallen"
+   }
+  ]
+ },
+ {
+  "id": "0-6-5",
+  "url": "https://play-ashfall.com/de/news/0-6-5.html",
+  "title": "Ashfall 0.6.5 — Lebendige Monster, furchterregende Bosse und hinaus ins Tageslicht",
+  "tag": "0.6.5",
+  "summary": "Die Monster der ersten Gebiete bewegen sich wie echte Kreaturen, jeder Boss hat seine eigenen Angriffe, und die Katakomben führen ins Freie.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/catacombes.jpg",
+  "intro": "Die Monster der ersten drei Gebiete bewegen sich endlich wie echte Kreaturen, jeder Boss hat eigene Angriffe und die Katakomben führen hinaus ins Freie. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Lebendige Monster",
+    "text": "Der Wolf, die Krabbe, die Goblins, die Skelette, die wandelnden Toten und die Gespenster wurden **von Grund auf neu animiert**: Die Füße bleiben fest auf dem Boden, und jede Kreatur hat ihren eigenen Gang. Der Wolf schleicht im Schritt umher und **galoppiert** dann, wenn er jagt, die Krabbe **läuft seitwärts**, die wandelnden Toten hinken mit ausgestreckten Armen, und die Schädel der Skelette **rollen über den Boden**, wenn sie sterben.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Furchterregende Bosse",
+    "text": "**Grumm** reißt einen Felsbrocken heraus, um ihn nach dir zu werfen, **der Totengräber** lässt Skeletthände unter deinen Füßen hervorwachsen und setzt die Seelen seiner Laterne frei, **der Herr der Beinhäuser** wirbelt seine Sensen und schließt einen Käfig aus Knochenstacheln um dich. Jeder Angriff wird auf dem Boden angekündigt, bevor er zuschlägt.",
+    "image": "https://play-ashfall.com/media/shots/catacombes_1280.webp",
+    "caption": "Der Herr der Beinhäuser"
+   },
+   {
+    "title": "Hinaus ans Tageslicht",
+    "text": "Hinter der letzten Tür der Katakomben von Morteval steigt ein Erdtunnel zum Licht hinauf: Du erahnst die Oberfläche, als würdest du einen Bau verlassen, und trittst dann auf eine sonnige Wiese hinaus.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-4",
+  "url": "https://play-ashfall.com/de/news/0-6-4.html",
+  "title": "Ashfall 0.6.4 — Friedhof, Katakomben und eine neue Schmiede",
+  "tag": "0.6.4",
+  "summary": "Der Wald von Verdeclat neu gestaltet, ein Friedhof im Regen, Knochenkatakomben, Auto-Schmieden in der Schmiede und eine Kampagne bis Stufe 55.",
+  "date": "2026-11-08",
+  "image": "https://play-ashfall.com/media/shots/cimetiere.jpg",
+  "intro": "Der Wald von Verdeclat wurde komplett neu gemacht, ein Friedhof im Regen und Knochenkatakomben erwarten dich, die Schmiede kann jetzt selbstständig herstellen und die Kampagne reicht bis Stufe 55. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Verdeclat neu gestaltet",
+    "text": "**Der Waldrand** beginnt mit einer Landung an einem schmalen Strand, dann schließt sich der Wald bis zu einem riesigen Baum und seinem Wächter. **Der Pfad der Knochen** schlängelt sich an vergessenen Gräbern vorbei bis zum Tor des Friedhofs von Morteval.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "Der Waldrand"
+   },
+   {
+    "title": "Friedhof und Katakomben",
+    "text": "Reihen von Grabsteinen, Umfriedungen, ein trauernder Engel, dann eine große Treppe unter der Krypta: die **Katakomben von Morteval**, mit Schädeln ausgekleidet und fast stockfinster. Deine Laterne durchschneidet die Schatten. Skelette, wandelnde Tote, Bogenschützen und Gespenster bewachen **den Totengräber** und **den Herrn der Beinhäuser**.",
+    "image": "https://play-ashfall.com/media/shots/cimetiere_1280.webp",
+    "caption": "Der Friedhof von Morteval"
+   },
+   {
+    "title": "Die Schmiede arbeitet von selbst",
+    "text": "Das **Auto-Schmieden** zielt auf ein oder mehrere Affixe mit einem Mindest-Tier („Stärke T3 oder besser“) und führt echte Versuche durch, bis es so weit ist. Der **Beutefilter** wurde neu gemacht, mit einer echten Vorschau der Beute am Boden und neun Vorlagen.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Eine straffere Kampagne",
+    "text": "Stufe 1 zu Beginn, **Stufe 55** auf der allerletzten Karte; die Akte II und III erhalten zehn neue Layouts, und du gehst den Weg weiter, statt durch ein Portal zu reisen.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-3",
+  "url": "https://play-ashfall.com/de/news/0-6-3.html",
+  "title": "Ashfall 0.6.3 — Bestiarien und Tiefen",
+  "tag": "0.6.3",
+  "summary": "Ein handgemachtes Bestiarium für jeden Akt, Kulissen, die zum Leben erwachen, drei Akte im Early Access und echtes Bogenschießen.",
+  "date": "2026-11-05",
+  "image": "https://play-ashfall.com/media/shots/desert.jpg",
+  "intro": "Jeder Akt hat jetzt seine eigenen handgemachten Monster, die Kulissen erwachen zum Leben und drei neue Akte sind im Early Access geöffnet. Bogenschützen schießen endlich wie Bogenschützen. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Ein Bestiarium pro Akt",
+    "text": "Kein Monster wird von einem Akt zum anderen wiederverwendet: sechs Monster pro Akt, vom Schützen bis zum Kamikaze, und zwei oder drei Bosse. Wölfe und Goblin-Schamanen im Wald, **Mumien** und Sandsteingolems in der Wüste, Lavaelementare im Riss und drei neue Piraten an der Küste.",
+    "image": "https://play-ashfall.com/media/shots/desert_1280.webp",
+    "caption": "Der König der Knochen in der Wüste"
+   },
+   {
+    "title": "Drei Akte im Early Access",
+    "text": "Von Anfang an auf der Karte offen: **der Aschene Nadelturm**, ein Manaheiligtum, das über einem Abgrund schwebt, **die Versunkenen Tiefen** und ihr Riff sowie **die Blutburg**, ihre Hallen und ihre Kerker.",
+    "image": "https://play-ashfall.com/media/shots/fleche_1280.webp",
+    "caption": "Der Aschene Nadelturm"
+   },
+   {
+    "title": "Lebendige Kulissen und echtes Bogenschießen",
+    "text": "Schmetterlinge, Glühwürmchen und fallende Blätter im Wald, Steppenläufer in der Wüste, Geysire im Riss. Der Bogen wird seitlich gehalten, die Sehne bis zur Wange gezogen, und der Pfeil fliegt beim Loslassen. Du kannst außerdem **beim Angreifen laufen**, und die Unterstützung **Bewegliches Wirken** lässt dich beim Zaubern laufen.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-2",
+  "url": "https://play-ashfall.com/de/news/0-6-2.html",
+  "title": "Ashfall 0.6.2 — Knochen, Stürme und ein großes Aufräumen",
+  "tag": "0.6.2",
+  "summary": "Der Beschwörer bekommt eine echte Armee, die Welt erhält Regen, Gewitter und Nacht, und die Talente werden neu aufgebaut.",
+  "date": "2026-11-04",
+  "image": "https://play-ashfall.com/media/shots/ui_talents.jpg",
+  "intro": "Der Beschwörer bekommt endlich eine echte Armee, die Welt bekommt Regen, Gewitter und Nacht, die Talente werden neu aufgebaut und Dutzende Playtest-Meldungen behoben. Danke an alle Tester!",
+  "sections": [
+   {
+    "title": "Eine echte Armee",
+    "text": "Keine Höchstzahl an Skeletten mehr: Jeder Knochendiener reserviert **Essenz**. Neue Skelette, Knochenschützen und ein Golem; Monster greifen sie an, und sie folgen dir von Zone zu Zone. Der Zauber **Einberufung** ruft sie zum Cursor zurück, und acht Diener-Unterstützungen kommen zusammen mit drei Knochen-Legendären hinzu.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Regen, Gewitter und Nacht",
+    "text": "Nieselregen, Platzregen oder ein Gewitter auf den meisten Karten und manchmal **Nacht**: ein bläulicher Mond und eine Laterne, die dir den Weg leuchtet. Die Wüste wurde mit fünf Layouts neu gestaltet, und die **Truhe der Zuflucht** wird zwischen deinen Charakteren geteilt.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Talente neu aufgebaut",
+    "text": "Jeder Rang fügt denselben Wert hinzu, starke Effekte haben nur einen einzigen Rang, und **Haupttalente** werden rechts vom Baum angezeigt. Die Kompatibilität der Unterstützungen wurde neu gemacht: keine Schadensunterstützung mehr auf einer Fertigkeit, die keinen Schaden verursacht.",
+    "image": "https://play-ashfall.com/media/shots/ui_talents_1280.webp",
+    "caption": "Der Baum des Gottes des Krieges"
+   }
+  ]
+ },
+ {
+  "id": "0-6-1",
+  "url": "https://play-ashfall.com/de/news/0-6-1.html",
+  "title": "Ashfall 0.6.1 — Glut und Gischt",
+  "tag": "0.6.1",
+  "summary": "Feuer von Grund auf neu gedacht, echte Musik, aufgenommene Klangkulissen und Zauber, die sich frei aneinanderreihen.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cendres.jpg",
+  "intro": "Feuer von Grund auf neu gedacht, echte Musik und aufgenommene Umgebungsgeräusche, Zauber, die sich endlich frei verketten lassen. Viel Spaß!",
+  "sections": [
+   {
+    "title": "Feuer neu gedacht",
+    "text": "Ein Gegner kann **bis zu viermal gleichzeitig brennen**, jede Entzündung mit eigenem Schaden. Ein Treffer gegen einen entzündeten Gegner überträgt das Feuer auf seinen Nachbarn, **Feuersbrunst** hinterlässt brennenden Boden, und der Feuerball kann zu dir zurückkehren.",
+    "image": "https://play-ashfall.com/media/shots/cendres_1280.webp",
+    "caption": "Ignar, Lodernder Salamander"
+   },
+   {
+    "title": "Zauber, die sich aneinanderreihen",
+    "text": "Jede Fertigkeit wartet auf ihre eigene Zauberzeit, aber du kannst in der Zwischenzeit einen anderen Zauber wirken, dich teleportieren oder ein Elixier trinken. Kein Meteor blockiert mehr dein Blinzeln.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Musik und Klangkulisse",
+    "text": "Ein komponiertes Thema für jeden Akt, dazu die Zuflucht, die Arena und die Bosse. Vögel im Wald, Wüstenwind, das Grollen des Vulkans, Wellen und Möwen an der Küste.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-6-0",
+  "url": "https://play-ashfall.com/de/news/0-6-0.html",
+  "title": "Ashfall 0.6.0 — Die Küste der Strandräuber",
+  "tag": "0.6.0",
+  "summary": "Ein vierter Akt am Meer, eine neu gestaltete Insel, Attribute, neu gedachte Talentbäume und ein neuer Titelbildschirm.",
+  "date": "2026-11-02",
+  "image": "https://play-ashfall.com/media/shots/cote.jpg",
+  "intro": "Ein vierter Akt am Meer, eine von Grund auf neu gemachte Insel, neu gedachte Talentbäume und ein brandneuer Titelbildschirm. Gute Überfahrt!",
+  "sections": [
+   {
+    "title": "Die Küste der Strandräuber",
+    "text": "Fünf Zonen mit Stränden, Furten und Lagunen, endlich mit **Geländehöhe**, bis zum Wrack einer **gestrandeten Galeone**, die du vom Bug bis zum Heck erkundest. Drei Bosse, darunter der gefürchtete **Kapitän Aschebart**.",
+    "image": "https://play-ashfall.com/media/shots/cote_1280.webp",
+    "caption": "Die Küste der Strandräuber"
+   },
+   {
+    "title": "Die Insel Hautecrête",
+    "text": "Die Zuflucht wird zu einer echten tropischen Insel: Wellen und Schaum, Fußspuren im Sand, ein Lagerfeuer, schaukelnde Boote und ein Steg zum Spazierengehen.",
+    "image": "https://play-ashfall.com/media/shots/hub_1280.webp",
+    "caption": "Die Zuflucht von Hautecrête"
+   },
+   {
+    "title": "Stärke, Geschick, Intelligenz",
+    "text": "Jeder Attributpunkt gewährt +0,5% Schaden für die Fertigkeiten, die das Attribut tragen. Attribute erscheinen auf Gegenständen, in Talenten und auf dem Charakterbogen, mit fünf Legendären, die um sie herum aufgebaut sind.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Albträume und Titelbildschirm",
+    "text": "Vier längere Albtraumstufen, bis Stufe 100. Ein neuer animierter Titelbildschirm, in **Glut** oder **Asche**, und eine neue Schriftart, die bei jeder Auflösung scharf bleibt.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-5-0",
+  "url": "https://play-ashfall.com/de/news/0-5-0.html",
+  "title": "Ashfall 0.5.0 — Die Ascheschmiede",
+  "tag": "0.5.0",
+  "summary": "Die Schmiede von Grund auf neu gemacht, eine einzige Startfertigkeit pro Klasse und Icons, die in jeder Größe scharf bleiben.",
+  "date": "2026-11-01",
+  "image": "https://play-ashfall.com/media/shots/ui_inventaire.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Die Aschenschmiede",
+    "text": "Drei Affix-Qualitäten — **Normal**, **Speziell** und **Ultimativ** — jede mit eigenen Werten. Ein **Vorher-Nachher-Vergleich** zeigt den verwandelten Gegenstand Zeile für Zeile, mit Abbrechen, Neu schmieden oder Bestätigen. Die besten Tiers sind geschützt und leuchten mit einem goldenen Schein.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Ein echter Start",
+    "text": "Eine einzige Grundfertigkeit pro Klasse, die anderen verdienst du im Spiel; du startest ohne Ausrüstung, ohne Aura und ohne Elixier.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Oberfläche und Optionen",
+    "text": "Generierte Icons für das ganze Spiel, ein per Klick angeheftetes Tooltip mit einem direkten Schmiede-Knopf, Auflösungen bis 4K, eine Oberflächenskalierung von 75 bis 200% und fünf einstellbare Lautstärken.",
+    "image": "https://play-ashfall.com/media/shots/ui_inventaire_1280.webp",
+    "caption": "Inventar und Ausrüstung"
+   }
+  ]
+ },
+ {
+  "id": "0-4-0",
+  "url": "https://play-ashfall.com/de/news/0-4-0.html",
+  "title": "Ashfall 0.4.0 — Drei Akte, fünfzehn Dungeons",
+  "tag": "0.4.0",
+  "summary": "Eine Kampagne in drei Akten mit fünfzehn Dungeons, gut lesbare gegnerische Angriffe und eine Farbpalette für jede Klasse.",
+  "date": "2026-10-31",
+  "image": "https://play-ashfall.com/media/shots/ui_carte.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Drei Akte, fünfzehn Dungeons",
+    "text": "Der Wald von Verdeclat, die Wüste der Knochen und der Scharlachriss, jeder mit eigenem Thema, eigener Palette und eigener Musik. Die Zuflucht wird zu einer Insel, die auf dem Meer ruht.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Die Schläge kommen sehen",
+    "text": "Bögen, Kreise und Linien am Boden kündigen gegnerische Angriffe an, in der Farbe ihres Elements. Die Endlose Arena erhält Eliten, und jede Albtraumkarte würfelt ihre Modifikatoren aus.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Eine Silhouette für jede Klasse",
+    "text": "Stoff, Haare und das Leuchten der Augen ändern sich mit der Klasse: Du erkennst dich in einer vollen Arena auf einen Blick.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-3-0",
+  "url": "https://play-ashfall.com/de/news/0-3-0.html",
+  "title": "Ashfall 0.3.0 — Lande, legendäre Gegenstände und eine optische Generalüberholung",
+  "tag": "0.3.0",
+  "summary": "Acht spielbare Klassen, dreißig weitere Legendäre, der Baum der Lande und ein neues Hauptmenü.",
+  "date": "2026-10-30",
+  "image": "https://play-ashfall.com/media/shots/ui_classe.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Acht Klassen",
+    "text": "Glutwächter, Arkanist, Waldläufer, Beschwörer, Pyromant, Frostweber, Sturmrufer und Seuchenträger, jede mit ihrer Mechanik und ihrem Klassenbaum, und Charaktere, die endlich animiert sind.",
+    "image": "https://play-ashfall.com/media/shots/ui_classe_1280.webp",
+    "caption": "Der Klassenbaum"
+   },
+   {
+    "title": "Legendäre und Lande",
+    "text": "**48 Legendäre** in vier Stufen, vom gewöhnlichen T4 bis zum extrem seltenen T1, der **Baum der Lande**, Truhen und Kartenboni. Der Elementarstrahl wird zu einem dauerhaften Strahl.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Menü und Komfort",
+    "text": "Ein neues Hauptmenü und eine neue Charakterauswahl, ein einziger Ladebildschirm, ein Kodex mit Schlüsselwörtern zum Überfahren mit der Maus und vollständige Grafikoptionen.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-2-0",
+  "url": "https://play-ashfall.com/de/news/0-2-0.html",
+  "title": "Ashfall 0.2.0 — Kanalisieren, Schmiede und Komfort",
+  "tag": "0.2.0",
+  "summary": "Der Beschwörer, stapelndes Kanalisieren, ein überarbeiteter Wirbelwind und eine übersichtlichere Schmiede.",
+  "date": "2026-10-26",
+  "image": "https://play-ashfall.com/media/shots/ui_competences.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Der Beschwörer",
+    "text": "Eine neue Klasse und ihre Diener, mit dem Baum Legion, Knochen und Geister und dem Knochengolem.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Kanalisieren",
+    "text": "Jede kanalisierte Fertigkeit baut einen Buff auf: Der überarbeitete **Wirbelwind** erhält 10% Fläche pro Stapel. Die Unterstützung **Tanzschritt** lässt dich laufen, ohne das Kanalisieren abzubrechen, und Mehrfachschlag wiederholt den Angriff wirklich.",
+    "image": "https://play-ashfall.com/media/shots/ui_competences_1280.webp",
+    "caption": "Fertigkeiten und Unterstützungen"
+   },
+   {
+    "title": "Schmiede und Komfort",
+    "text": "Streng aufsteigende Affix-Tiers, Anzeige der möglichen Ergebnisse, ein Klang und ein Aufblitzen bei jedem Schmieden; ein größerer Hub und eine Trainingspuppe, die du bei Bedarf startest.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
+  "id": "0-1-0",
+  "url": "https://play-ashfall.com/de/news/0-1-0.html",
+  "title": "Ashfall 0.1.0 — Erste spielbare Version",
+  "tag": "0.1.0",
+  "summary": "Die erste spielbare Version: eine Kampagne im Wald von Verdeclat, drei Klassen, elf Talentbäume und die Schmiede.",
+  "date": "2026-10-23",
+  "image": "https://play-ashfall.com/media/shots/lisiere.jpg",
+  "intro": "",
+  "sections": [
+   {
+    "title": "Erste Schritte in der Asche",
+    "text": "Eine Kampagne mit fünf Gebieten im Wald von Verdeclat, ein Boss am Ende jedes Gebiets, eine **Endlose Arena** und eine Albtraumstufe, die steigt, wenn du die Kampagne abschließt.",
+    "image": "https://play-ashfall.com/media/shots/lisiere_1280.webp",
+    "caption": "Der Waldrand"
+   },
+   {
+    "title": "Drei Klassen, elf Götter",
+    "text": "Glutwächter, Arkanist und Waldläufer, jede mit einer Passive und einem Aufstiegsbaum, und **elf Talentbäume** mit Haupttalenten. Fertigkeiten, Unterstützungen und Auren werden für den ganzen Account freigeschaltet.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Die Schmiede",
+    "text": "Normale, spezielle und ultimative Modifikatoren, Neuschmieden mit einem Klick, Neuwürfeln einer einzelnen Zeile oder des ganzen Gegenstands und Verderbnis.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ }
+]
