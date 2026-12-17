@@ -402,3 +402,15 @@ td.deb-non { color: var(--w-faible); }
 .zone-unused { color: #e88; }
 .zone-vue { display: block; max-width: 520px; }
 .zone-vue img { display: block; max-width: 100%; max-height: 720px; width: auto; height: auto; border: 1px solid var(--trait, #3a3326); border-radius: 6px; }
+
+/* progression : graphiques SVG (comme la page Progression du wiki local) */
+.graphes { display: grid; gap: 18px; margin-top: 8px; }
+.graphe { margin: 0; padding: 14px 16px 10px; background: var(--w-pan); border: 1px solid var(--w-trait); border-radius: 8px; }
+.graphe figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 14px; color: var(--w-txt); }
+.graphe .g-leg { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; }
+.graphe .note { margin: 4px 0 0; }
+.graphe svg { display: block; width: 100%; height: auto; margin-top: 6px; }
+.graphe .g-grille { stroke: rgba(255, 255, 255, 0.09); }
+.graphe .g-txt { fill: var(--w-faible); font-size: 10px; font-family: inherit; }
+.graphe .g-survol { fill: #000; fill-opacity: 0; pointer-events: all; }
+.graphe .g-survol:hover { fill: #fff; fill-opacity: 0.05; }

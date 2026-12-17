@@ -8,7 +8,7 @@
   R.racine = RACINE;
   var $ = function (s) { return document.querySelector(s); };
   var app = $("#wk-app"), side = $("#wk-side"), nav = $("#nav"), tt = $("#wk-tt");
-  var DB = null, retro = null, cheminPrec = null, courant = { k: null, q: {} };
+  var DB = null, PROG = null, retro = null, cheminPrec = null, courant = { k: null, q: {} };
 
   /* ── En-tête du site : burger (mêmes classes que js/main.js) ── */
   var burger = $("#burger");
@@ -77,7 +77,8 @@
       return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + DB.visibles(g.id).map(function (s) {
         // pages des déblocages, sous Compétences et Supports (comme le wiki)
         var plus = s.k === "competences" ? '<a href="#/deblocages" data-k="deblocages" class="side-sous"><span>' + esc(T("deblocagesTitre")) + "</span></a>" :
-          s.k === "supports" ? '<a href="#/deblocage-supports" data-k="deblocage-supports" class="side-sous"><span>' + esc(T("debSupportsTitre")) + "</span></a>" : "";
+          s.k === "supports" ? '<a href="#/deblocage-supports" data-k="deblocage-supports" class="side-sous"><span>' + esc(T("debSupportsTitre")) + "</span></a>" :
+          s.k === "zones" ? '<a href="#/progression" data-k="progression" class="side-sous"><span>' + esc(T("progTitre")) + "</span></a>" : "";
         return '<a href="#/' + s.k + '" data-k="' + s.k + '"><span>' + esc(s.nom) + "</span><b>" + DB.sec[s.k].list.length + "</b></a>" + plus;
       }).join("") + "</div>";
     }).join("");
@@ -129,6 +130,12 @@
     else if (p[0] === "recherche") { html = R.pageRecherche(a.q.q || ""); titre = T("recherche"); }
     else if (p[0] === "deblocages") { html = R.pageDeblocages(a.q); titre = T("deblocagesTitre"); k = "deblocages"; }
     else if (p[0] === "deblocage-supports") { html = R.pageDeblocageSupports(); titre = T("debSupportsTitre"); k = "deblocage-supports"; }
+    else if (p[0] === "progression") {
+      // courbes de progression : données chargées à la première visite (communes aux langues)
+      html = R.pageProgression(PROG); titre = T("progTitre"); k = "progression";
+      if (!PROG) charger(RACINE + "donnees/progression.json").then(function (d) { PROG = d; if (lireAncre().parts[0] === "progression") router(); })
+        .catch(function (err) { var n = app.querySelector(".wl-progression .note"); if (n) n.textContent = T("erreurTexte") + " (" + err.message + ")."; });
+    }
     else if (DB.sec[p[0]]) {
       k = p[0];
       if (p[1]) {

@@ -1234,6 +1234,121 @@
     return h + "</article>";
   };
 
+  /* ── Progression (comme la page Progression du wiki local) : graphiques SVG d'après donnees/progression.json,
+     calculé par outils/wiki/progression.mjs (simulation de la campagne puis des paliers Cauchemar, formules du jeu) ── */
+  var ACTES_C = { act1: "#7fd44a", act2: "#c0485a", act3: "#5ac8e8", act4: "#e8c46a", act5: "#ff7a5a", terres: "#b48cff" };
+  var ROM = ["", "I", "II", "III", "IV", "V", "VI", "VII"];
+  function kfmt(v) { return v >= 1e6 ? nb(v / 1e6, 1) + "M" : v >= 1000 ? nb(v / 1000, v >= 10000 ? 0 : 1) + "k" : nb(v, v < 10 ? 1 : 0); }
+  function figure(titre, note, svg, leg) {
+    return '<figure class="graphe"><figcaption><b>' + esc(titre) + "</b>" + (leg || "") + "</figcaption>" + (note ? '<p class="note">' + esc(note) + "</p>" : "") + svg + "</figure>";
+  }
+  function deuxPoints() { return /^fr/.test(WK.locale) ? " : " : ": "; }
+  // courbes : series = [{ nom, c (couleur), tirets, points: [{ x, y, tip, nom (titre de l'infobulle), tick (repère sous l'axe) }] }]
+  // o : titre, note, fmt, log (échelle logarithmique), fonds (couleur de fond par point), sansX (pas de repères)
+  function courbes(series, o) {
+    o = Object.assign({ w: 780, h: 260, pad: 46, fmt: kfmt, log: false }, o);
+    var all = [];
+    series.forEach(function (s) { s.points.forEach(function (p) { if (isFinite(p.y)) all.push(p.y); }); });
+    var n = Math.max.apply(null, series.map(function (s) { return s.points.length; }));
+    var minPos = Math.max(1e-6, Math.min.apply(null, all.filter(function (v) { return v > 0; })));
+    var maxY = (Math.max.apply(null, all) || 1) * 1.06, iw = o.w - o.pad * 2, ih = o.h - o.pad * 2;
+    var x = function (i) { return o.pad + (n === 1 ? iw / 2 : i / (n - 1) * iw); };
+    var ly = function (v) { return Math.log10(Math.max(minPos, v)); };
+    var y = o.log ? function (v) { return o.pad + ih - (ly(v) - ly(minPos)) / Math.max(1e-6, ly(maxY) - ly(minPos)) * ih; } : function (v) { return o.pad + ih - v / maxY * ih; };
+    var grille = [0, 0.25, 0.5, 0.75, 1].map(function (f) {
+      var v = o.log ? Math.pow(10, ly(minPos) + (ly(maxY) - ly(minPos)) * f) : maxY * f, yy = y(v);
+      return '<line class="g-grille" x1="' + o.pad + '" y1="' + yy.toFixed(1) + '" x2="' + (o.w - o.pad) + '" y2="' + yy.toFixed(1) + '"/><text class="g-txt" x="' + (o.pad - 6) + '" y="' + (yy + 4).toFixed(1) + '" text-anchor="end">' + esc(o.fmt(v)) + "</text>";
+    }).join("");
+    var src = series[0].points, bw = iw / Math.max(1, n - 1), pas = Math.max(1, Math.round(n / 12));
+    var reperes = src.some(function (p) { return p.tick != null; });
+    var ticks = o.sansX ? "" : src.map(function (p, i) {
+      var lab = reperes ? p.tick : (i % pas === 0 || i === n - 1) ? p.x : null;
+      return lab == null ? "" : '<text class="g-txt" x="' + x(i).toFixed(1) + '" y="' + (o.h - o.pad + 16) + '" text-anchor="middle">' + esc(String(lab)) + "</text>";
+    }).join("");
+    var bande = function (i) { return 'x="' + Math.max(o.pad, x(i) - bw / 2).toFixed(1) + '" y="' + o.pad + '" width="' + Math.min(bw, o.w - o.pad - Math.max(o.pad, x(i) - bw / 2)).toFixed(1) + '" height="' + ih + '"'; };
+    var fonds = o.fonds ? src.map(function (p, i) { return "<rect " + bande(i) + ' fill="' + o.fonds[i] + '" fill-opacity="0.08"/>'; }).join("") : "";
+    var lignes = series.map(function (s) {
+      return '<polyline fill="none" stroke="' + s.c + '" stroke-width="2.2"' + (s.tirets ? ' stroke-dasharray="6 4"' : "") + ' points="' + s.points.map(function (p, i) { return x(i).toFixed(1) + "," + y(p.y).toFixed(1); }).join(" ") + '"/>';
+    }).join("");
+    var dp = deuxPoints(), survol = src.map(function (p, i) {
+      return "<rect " + bande(i) + ' class="g-survol"><title>' + esc((p.nom || String(p.x)) + "\n" + series.map(function (s) { var q = s.points[i]; return s.nom + dp + (q ? (q.tip || o.fmt(q.y)) : "—"); }).join("\n")) + "</title></rect>";
+    }).join("");
+    var leg = series.length > 1 ? ' <span class="g-leg">' + series.map(function (s) { return '<span style="color:' + s.c + '">■ ' + esc(s.nom) + "</span>"; }).join(" ") + "</span>" : "";
+    return figure(o.titre, o.note, '<svg viewBox="0 0 ' + o.w + " " + o.h + '" role="img" aria-label="' + esc(o.titre) + '">' + fonds + grille + lignes + ticks + survol + "</svg>", leg);
+  }
+  // barres : items = [{ y, c, tip, tick }]
+  function barres(items, o) {
+    o = Object.assign({ w: 780, h: 230, pad: 40 }, o);
+    var maxY = Math.max.apply(null, items.map(function (i) { return i.y; })) * 1.12 || 1, iw = o.w - o.pad * 2, ih = o.h - o.pad * 2, bw = iw / items.length;
+    var corps = items.map(function (it, i) {
+      var h = it.y / maxY * ih, g = o.pad + i * bw;
+      return '<g><title>' + esc(it.tip) + '</title><rect class="g-survol" x="' + g.toFixed(1) + '" y="' + o.pad + '" width="' + bw.toFixed(1) + '" height="' + ih + '"/>' +
+        '<rect x="' + (g + bw * 0.15).toFixed(1) + '" y="' + (o.pad + ih - h).toFixed(1) + '" width="' + (bw * 0.7).toFixed(1) + '" height="' + h.toFixed(1) + '" fill="' + it.c + '" rx="' + Math.min(3, bw * 0.2).toFixed(1) + '"/></g>' +
+        (it.tick != null ? '<text class="g-txt" x="' + (g + bw / 2).toFixed(1) + '" y="' + (o.h - o.pad + 15) + '" text-anchor="middle">' + esc(it.tick) + "</text>" : "");
+    }).join("");
+    return figure(o.titre, o.note, '<svg viewBox="0 0 ' + o.w + " " + o.h + '" role="img" aria-label="' + esc(o.titre) + '">' + corps + "</svg>");
+  }
+  R.pageProgression = function (P) {
+    var h = '<article class="wl-page wl-progression">' + enTete(T("progTitre"), T("progIntro"));
+    if (!P) return h + '<p class="note">' + esc(T("progChargement")) + "</p></article>";
+    var pct = function (v, d) { return T("pct", { n: nb(v, d == null ? 1 : d) }); };
+    var palier = function (t) { return t ? T("pCauchemar", { n: ROM[t] || t }) : T("pNormal"); };
+    var sim = P.sim, vu = {};
+    var zp = sim.map(function (s) {
+      var z = DB.sec.zones.byId[s.z], k = s.t ? "t" + s.t : s.a, tick = null;
+      // repères : numéro de l'acte à sa première zone de campagne, puis C1… au début de chaque palier Cauchemar
+      if (!vu[k]) { vu[k] = 1; tick = s.t ? T("pCourt", { n: s.t }) : (ROM[+String(s.a).replace(/\D/g, "")] || s.a); }
+      return { nom: (z ? z.nom : s.z) + " · " + T("nivAbr", { n: s.zl }) + (s.t ? " · " + palier(s.t) : ""), tick: tick };
+    });
+    var serie = function (nom, c, f, tip) { return { nom: nom, c: c, points: sim.map(function (s, i) { var v = f(s); return { x: i, y: v, nom: zp[i].nom, tick: zp[i].tick, tip: tip ? tip(v, s) : null }; }) }; };
+    var fonds = sim.map(function (s) { return ACTES_C[s.a] || "#888"; });
+    var out = [];
+    // 1. Niveau du héros et des zones
+    out.push(courbes([
+      serie(T("sNivZones"), "#ff7a7a", function (s) { return s.zl; }, function (v) { return nb(v, 0); }),
+      serie(T("sNivHeros"), "#e8c46a", function (s) { return s.f; }, function (v, s) { return nb(s.b, 0) + " → " + nb(Math.floor(v), 0); })
+    ], { titre: T("gZones"), note: T("gZonesNote"), fmt: function (v) { return nb(v, 0); }, fonds: fonds }));
+    // 2. Niveaux gagnés par zone
+    out.push(barres(sim.map(function (s, i) {
+      var g = s.f - (i ? sim[i - 1].f : 1);
+      return { y: Math.max(0.01, g), c: ACTES_C[s.a] || "#888", tick: zp[i].tick, tip: zp[i].nom + "\n" + T("pGagnes", { n: nb(g, 2), xp: kfmt(s.xp) }) };
+    }), { titre: T("gGagnes"), note: T("gGagnesNote") }));
+    // 3. XP requise par niveau (log)
+    out.push(courbes([{ nom: T("sXp"), c: "#e8c46a", points: P.xp.map(function (v, i) { return { x: i + 1, y: v, nom: T("niveauN", { n: i + 1 }), tip: nb(v, 0) }; }) }],
+      { titre: T("gXp"), note: T("gXpNote"), log: true }));
+    // 4. PV, dégâts par seconde, vitesse moyens des monstres par zone
+    out.push(courbes([serie(T("sPv"), "#ff7a7a", function (s) { return s.pv; }, kfmt)], { titre: T("gPv"), log: true, fonds: fonds }));
+    out.push(courbes([serie(T("sDps"), "#7f9cff", function (s) { return s.dps; }, function (v) { return nb(v, 1); })], { titre: T("gDps"), log: true, fonds: fonds }));
+    out.push(courbes([serie(T("sVit"), "#7fd44a", function (s) { return s.v; }, function (v) { return nb(v, 0); })], { titre: T("gVit"), fonds: fonds, fmt: function (v) { return nb(v, 0); } }));
+    // 5. Taille des groupes et chance de groupe d'élite selon le niveau de zone
+    var niv = function (f, tip) { return P.niveaux.map(function (l) { return { x: l.n, y: f(l), nom: T("niveauN", { n: l.n }), tip: tip(f(l)) }; }); };
+    out.push(courbes([{ nom: T("sGroupes"), c: "#e8c46a", points: niv(function (l) { return l.dens; }, function (v) { return nb(v, 2); }) }],
+      { titre: T("gGroupes"), fmt: function (v) { return nb(v, 1); } }));
+    out.push(courbes([
+      { nom: T("sMagique"), c: "#6aa8ff", points: niv(function (l) { return l.magic; }, function (v) { return pct(v); }) },
+      { nom: T("sRare"), c: "#ffd84a", points: niv(function (l) { return l.rare; }, function (v) { return pct(v); }) }
+    ], { titre: T("gElite"), fmt: function (v) { return pct(v, 0); } }));
+    // 6. PV de base des monstres : données brutes et PV resserrés
+    var mn = function (id) { var m = DB.sec.monstres.byId[id]; return m ? m.nom : id; };
+    out.push(courbes([
+      { nom: T("sPvDonnees"), c: "#ffffff80", tirets: true, points: P.pv.map(function (m) { return { x: m[0], y: m[1], nom: mn(m[0]), tip: nb(m[1], 0) }; }) },
+      { nom: T("sPvEffectifs"), c: "#ff7a7a", points: P.pv.map(function (m) { return { x: m[0], y: m[2], tip: nb(m[2], 1) }; }) }
+    ], { titre: T("gPvBase"), note: T("gPvBaseNote"), fmt: function (v) { return nb(v, 0); }, sansX: true }));
+    // 7. Paliers de difficulté : butin et monstres
+    var pal = function (f) { return P.paliers.map(function (t) { return { x: palier(t.id), y: f(t) }; }); };
+    out.push(courbes([
+      { nom: T("sQuantite"), c: "#7fd44a", points: pal(function (t) { return t.qty; }) },
+      { nom: T("sRarete"), c: "#ffd84a", points: pal(function (t) { return t.mf; }) },
+      { nom: T("sPv100"), c: "#ff7a7a", tirets: true, points: pal(function (t) { return t.hp * 100; }) },
+      { nom: T("sDeg100"), c: "#7f9cff", tirets: true, points: pal(function (t) { return t.dmg * 100; }) }
+    ], { titre: T("gPaliers"), fmt: function (v) { return nb(v, 0); } }));
+    // 8. Répétitions (Écho Arcanique, Frappe Multiple)
+    var sn = function (id, d) { var s = DB.sec.supports.byId[id]; return s ? s.nom : d; };
+    out.push(courbes([{ nom: T("sRep"), c: "#c58aff", points: P.rep.map(function (r) { return { x: pct(r[0], 0), y: r[1], tip: T("pRep", { n: nb(r[1], 2) }) }; }) }],
+      { titre: T("gRep", { a: sn("echo", "Echo"), b: sn("multiStrike", "Multistrike") }), note: T("gRepNote"), fmt: function (v) { return "×" + nb(v, 1); } }));
+    return h + '<div class="graphes">' + out.join("") + "</div></article>";
+  };
+
   /* ── Résultats de recherche (page) ───────────────────────────────────── */
   R.pageRecherche = function (q) {
     var res = WK.chercher(DB, q || "", 300);

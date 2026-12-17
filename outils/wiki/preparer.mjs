@@ -6,6 +6,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 import { RACINE, SITE as DST, OFFICIEL as SRC, verifierOfficiel } from '../chemins.mjs';
+import { progression } from './progression.mjs';
 
 verifierOfficiel();
 const LANGUES = ['fr', 'en', 'es', 'de', 'it', 'pt-BR', 'ru', 'ko'];
@@ -132,4 +133,14 @@ console.log(`${copiees} icônes copiées, ${manquantes.length} manquantes`, manq
   }
   js = js.replace(m[0], () => 'var TRADUCTIONS = ' + JSON.stringify(TR) + ';\n');
   fs.writeFileSync(f, js);
+}
+
+// Page Progression du wiki : courbes calculées d'après les données exportées par le wiki (wiki/progression.json).
+{
+  const src = path.join(SRC, 'wiki/progression.json');
+  if (fs.existsSync(src)) {
+    const P = progression(JSON.parse(fs.readFileSync(src, 'utf8')));
+    fs.writeFileSync(path.join(DST, 'donnees/progression.json'), JSON.stringify(P));
+    console.log(`progression : ${P.sim.length} passes de zone simulées`);
+  } else console.log('progression : ' + src + ' absent (refaire l\'export du wiki), page Progression inchangée');
 }

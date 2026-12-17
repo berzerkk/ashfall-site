@@ -53,7 +53,8 @@ Repris de l'ancien site pour ne rien casser :
 `npm run tout`. Il lit l'état actuel du jeu, modifications non commitées comprises. Ce qui en dépend : fiches du wiki,
 créateur de build, textes et icônes des classes de l'accueil (bloc `CLASSES` de `js/main.js`, réécrit à chaque fois).
 Rubriques vides (retirées du wiki) masquées ; pages « Déblocages par classe » et « Déblocage des supports » ; zones :
-présence en campagne, plans utilisés et vue du Codex.
+présence en campagne, plans utilisés et vue du Codex ; page « Progression » (courbes du wiki local, calculées par
+`outils/wiki/progression.mjs` d’après `wiki/progression.json` exporté par le wiki).
 
 ## Mettre à jour pour une nouvelle version du jeu
 
