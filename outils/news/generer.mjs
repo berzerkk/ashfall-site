@@ -73,7 +73,9 @@ function page(L, { titre, description, page: nomPage, corps, h }) {
 <link rel="stylesheet" href="${racine}css/style.css">
 <link rel="stylesheet" href="${racine}css/entete-pied.css">
 ${h.polices ? `<link rel="stylesheet" href="${racine}css/polices.css">\n` : ''}<link rel="stylesheet" href="${racine}css/news.css">
-<link rel="icon" href="${racine}media/logo/ashfall-logo-dore.svg" type="image/svg+xml">
+<link rel="icon" href="${racine}media/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${racine}media/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${racine}media/apple-touch-icon.png">
 </head>
 <body${h.maquette ? ' data-maquette' : ''} class="page-news">
 ${h.entete}

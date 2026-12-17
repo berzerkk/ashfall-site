@@ -47,6 +47,13 @@ Repris de l'ancien site pour ne rien casser :
 - Lien de téléchargement (`data-dl="exe"`) relu dans `latest.json` par `js/main.js` ; le lien écrit reste en repli.
 - `confidentialite.html` (français + anglais).
 
+## Icônes (favicon, Discord)
+
+`node outils/icones.mjs` : tire du A du logo (`media/logo/ashfall-logo-dore.svg`) le favicon (`media/favicon.svg`,
+`favicon.ico`, `media/favicon-32.png`, `media/apple-touch-icon.png`, `media/icone-512.png`) et l'icône du serveur
+Discord (`../ashfall-discord/assets/icon.png`). Rendu des PNG par Playwright (`PLAYWRIGHT_DIR`, sinon
+`../market-panic/node_modules`).
+
 ## Mettre le wiki à jour avec le jeu (sans nouvelle version)
 
 `bash outils/donnees-du-jeu.sh` : exporte le wiki (`ashfall-wiki`), les données du créateur (Godot, 8 langues), puis
