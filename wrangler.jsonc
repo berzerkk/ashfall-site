@@ -1,7 +1,8 @@
 {
   "name": "ashfall-site",
   "compatibility_date": "2026-12-03",
+  // Le site publié est le dossier site/ (outils/ et le reste du dépôt ne sont pas en ligne).
   "assets": {
-    "directory": "."
+    "directory": "./site"
   }
 }

@@ -1,0 +1,274 @@
+/* Bandeau, navigation et pied de page repris de la version 2 (façon Last Epoch).
+   Toutes les règles sont limitées à .le pour ne pas toucher au contenu repris de la version 1. */
+:root {
+  --fond: #07090d;
+  --trait: rgba(232, 176, 74, 0.28);
+  --trait2: rgba(232, 176, 74, 0.55);
+  --pale: #9aa3b3;
+  --or: #e8b04a;
+  --or2: #ffd27a;
+  --braise: #ff7a3a;
+  --titre: "Cinzel", "Trajan Pro", Georgia, serif;
+}
+html { scroll-padding-top: 80px; }
+.le h1, .le h4 { font-family: var(--titre); font-weight: 700; margin: 0; letter-spacing: 0.04em; }
+.le .cadre { width: min(1240px, 92vw); margin: 0 auto; position: relative; z-index: 2; }
+
+/* ── Bandeau d'annonce ── */
+.le .annonce {
+  position: relative; z-index: 60; display: flex; gap: 14px; align-items: center; justify-content: center;
+  padding: 7px 16px; font-size: 13px; background: linear-gradient(90deg, #1a0f08, #2a1609 50%, #1a0f08);
+  border-bottom: 1px solid var(--trait); color: #f2e3c8;
+}
+.le .annonce strong { color: var(--or2); font-weight: 600; }
+.le .annonce a { color: var(--braise); font-weight: 600; }
+.le .pastille {
+  font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700;
+  padding: 2px 8px; border: 1px solid var(--braise); color: var(--braise); border-radius: 2px;
+}
+
+/* ── Navigation : logo centré, liens de chaque côté ── */
+.le .nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 30px;
+  padding: 16px 4vw; transition: background .35s, top .35s, padding .35s, border-color .35s;
+  border-bottom: 1px solid transparent;
+}
+.le .nav.colle { top: 0; padding: 10px 4vw; background: rgba(6, 8, 12, 0.92); backdrop-filter: blur(8px); border-color: var(--trait); }
+.le .nav nav { display: flex; gap: 28px; align-items: center; }
+.le .nav-g { justify-content: flex-end; }
+.le .nav-d { justify-content: flex-start; }
+.le .nav nav a {
+  font-family: var(--titre); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: #e9e2d2; position: relative; padding: 4px 0; white-space: nowrap;
+}
+.le .nav nav a:not(.btn)::after {
+  content: ""; position: absolute; left: 50%; right: 50%; bottom: -2px; height: 1px; background: var(--or);
+  transition: left .25s, right .25s;
+}
+.le .nav nav a:not(.btn):hover::after { left: 0; right: 0; }
+.le .nav-logo {
+  font-family: var(--titre); font-weight: 800; font-size: 30px; letter-spacing: 0.2em; color: #fff3dc;
+  text-shadow: 0 0 22px rgba(255, 150, 60, 0.35); white-space: nowrap;
+}
+.le .a-mark { display: inline-block; width: 0.444em; height: 0.74em; margin-right: 0.14em; fill: var(--or); vertical-align: baseline; overflow: visible; }
+.le .burger { display: none; }
+
+/* ── Boutons, ornements ── */
+.le .btn {
+  display: inline-block; font-family: var(--titre); font-weight: 700; font-size: 14px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: #1b0d04; padding: 15px 34px; white-space: nowrap;
+  background: linear-gradient(180deg, #ffd98a, #e8a03c 55%, #c9782a);
+  border: 1px solid #ffe2a3; clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+  box-shadow: 0 0 26px rgba(255, 140, 50, 0.35); transition: filter .2s, transform .2s;
+}
+.le .btn:hover { filter: brightness(1.12); transform: translateY(-1px); }
+.le .btn-creux { background: rgba(10, 12, 16, 0.55); color: var(--or2); border-color: var(--or); box-shadow: none; }
+.le .nav nav a.btn { color: #1b0d04; letter-spacing: 0.12em; padding: 9px 26px; font-size: 12px; }
+.le .surtitre { margin: 0 0 10px; color: var(--braise); font-size: 12px; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; }
+.le .ornement { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 18px auto 24px; max-width: 360px; }
+.le .ornement span { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--or)); }
+.le .ornement span:last-child { background: linear-gradient(90deg, var(--or), transparent); }
+.le .ornement i { width: 9px; height: 9px; border: 1px solid var(--or); transform: rotate(45deg); box-shadow: 0 0 10px rgba(255, 170, 80, 0.6); }
+
+/* ── Pied de page ── */
+.le .pied { background: #050608; border-top: 1px solid var(--trait); padding: 60px 0 24px; }
+.le .pied-cols { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 30px; }
+.le .pied h4 { font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--or); margin-bottom: 14px; }
+.le .pied a { display: block; color: #aeb5c2; font-size: 14px; padding: 3px 0; }
+.le .pied a:hover { color: var(--or2); }
+.le .pied-marque .nav-logo { font-size: 24px; display: inline-block; }
+.le .pied-marque p { color: var(--pale); font-size: 14px; }
+.le .pied-bas { text-align: center; color: #5e6676; font-size: 12px; margin: 40px 0 0; letter-spacing: 0.1em; }
+
+/* ── Petits écrans ── */
+@media (max-width: 1480px) {
+  .le .nav { gap: 22px; }
+  .le .nav nav { gap: 18px; }
+  .le .nav nav a { font-size: 12px; letter-spacing: 0.12em; }
+  .le .nav-logo { font-size: 26px; }
+}
+@media (max-width: 1100px) {
+  .le .nav { grid-template-columns: auto 1fr auto; }
+  .le .nav nav { display: none; }
+  .le .nav.ouvert nav { display: flex; flex-direction: column; position: fixed; left: 0; right: 0; top: 64px; background: rgba(6, 8, 12, .97); padding: 20px; gap: 14px; }
+  .le .nav.ouvert .nav-d { top: 260px; }
+  .le .nav-logo { grid-column: 1; font-size: 24px; }
+  .le .burger { display: grid; gap: 5px; grid-column: 3; background: none; border: 0; cursor: pointer; padding: 6px; }
+  .le .burger span { width: 24px; height: 2px; background: var(--or); }
+  .le .pied-cols { grid-template-columns: 1fr 1fr; }
+  .le .annonce { font-size: 12px; gap: 10px; white-space: nowrap; }
+  .le .annonce a { display: none; }
+}
+/* Police des titres : Ashfall Hache (police maison, une seule graisse : pas de faux gras). Cinzel prend le relais
+   pour les caractères pas encore dessinés (accents, chiffres, ponctuation). */
+@font-face { font-family: "Ashfall Hache"; src: url("../media/police/Ashfall-essai.otf?v=9") format("opentype"); font-display: block; }
+:root { --display: "Ashfall Hache", "Cinzel", Georgia, serif; --titre: "Ashfall Hache", "Cinzel", Georgia, serif; }
+html, html * { font-synthesis: none; }
+
+
+
+/* Logo ASHFALL de la navigation et du pied : même or dégradé que le grand logo du contenu (.logo de la version 1). */
+.le .nav-logo {
+  background: linear-gradient(180deg, #fff1c9 0%, #e8b04a 45%, #8a4a17 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  text-shadow: none; filter: drop-shadow(0 0 10px rgba(255, 120, 40, 0.4)) drop-shadow(0 3px 8px rgba(0, 0, 0, 0.9));
+}
+.le .nav-logo .a-mark { fill: #ffcf7a; filter: drop-shadow(0 0 8px rgba(255, 140, 50, 0.8)); }
+
+/* Logo à l'épée (remplace l'ancienne marque en pointe de flèche) : il tient la place du A devant « SHFALL ».
+   Sa base repose sur la ligne de base ; la garde et le pommeau dépassent au-dessus des capitales. */
+.a-logo { display: inline-block; height: .94em; width: auto; vertical-align: baseline; margin-right: .13em; }
+/* l'image ne reçoit pas l'espacement des lettres du titre : on le lui donne en marge, un peu moins large que l'espacement */
+.le .nav-logo .a-logo { margin-right: .17em; }
+.le .nav-logo .a-logo { filter: drop-shadow(0 0 6px rgba(255, 140, 50, 0.55)); }
+
+/* Logo animé dans le grand ASHFALL de l'accueil.
+   Le A est le logo vectoriel (même dégradé et même netteté que les lettres) ; seul le feu vient des vidéos :
+   lave, étincelles et braises isolées sur fond noir, posées en fusion « écran » (le noir disparaît, le feu s'ajoute
+   comme de la lumière, sur le A comme sur le décor). Le cadre des vidéos est calé sur la pierre mesurée dans l'image :
+   pierre de 716 x 779 px à partir de (81, 90) dans un cadre de 880 x 940, soit les décalages ci-dessous.
+   À l'intro, l'épée tombe et se plante à 1,30 s, l'instant exact de la gerbe d'étincelles. */
+.a-anime { position: relative; display: inline-block; vertical-align: baseline; margin-right: .13em; }
+.a-anime .a-svg { display: block; height: .94em; width: auto; aspect-ratio: 823 / 894; overflow: visible; }
+.a-anime .a-feu { position: absolute; left: -11.31%; top: -11.55%; width: 122.9%; height: 120.67%; max-width: none;
+  mix-blend-mode: screen; opacity: 0; pointer-events: none; transition: opacity .35s; }
+/* l'épée est cachée dès le chargement (classe dans la page, pas ajoutée par le script) : pas d'épée qui apparaît
+   puis disparaît avant de tomber. Si le script ne démarre jamais, elle réapparaît seule au bout de 4 s. */
+.a-anime.attente .a-epee { opacity: 0; animation: a-secours .4s 4s forwards; }
+@keyframes a-secours { to { opacity: 1; } }
+.a-anime .a-epee { transform-box: fill-box; }
+.a-anime.intro-on .a-epee { animation: a-chute 1.3s both; }
+/* morceau de lame ajouté pour que l'épée tombe entière (dans le logo, ce morceau est fondu dans la barre) :
+   il disparaît à l'impact, ce qui fait apparaître les trous du logo ; le logo planté est alors exactement celui du header */
+.a-anime .a-milieu { opacity: 0; }
+.a-anime.intro-on .a-milieu { animation: a-milieu 1.3s both; }
+@keyframes a-milieu { 0%, 99.9% { opacity: 1; } 100% { opacity: 0; } }
+.a-anime.intro-on .a-svg { animation: a-choc .4s 1.3s ease-out both; }
+.a-anime.intro-on .a-intro { opacity: 1; }
+.a-anime.boucle-on .a-intro { opacity: 0; }
+.a-anime.boucle-on .a-boucle { opacity: 1; }
+@keyframes a-chute {
+  0%, 80% { transform: translateY(-115%); opacity: 0; }
+  80.1% { transform: translateY(-115%); opacity: 1; animation-timing-function: cubic-bezier(.55, 0, 1, .45); }
+  100% { transform: translateY(0); opacity: 1; }
+}
+@keyframes a-choc { 0% { transform: none; } 25% { transform: translateY(2.5%); } 55% { transform: translateY(-1%); } 100% { transform: none; } }
+/* la lueur dorée est posée sur le A et sur « SHFALL » séparément (et non sur tout le titre) : un filtre sur le titre
+   isolerait le feu, qui ne pourrait plus se mélanger au décor ; pour la même raison l'en-tête ne crée pas de pile à part */
+.hero .hero-inner { z-index: auto; }
+.hero .logo { filter: none; }
+.hero .logo > span:last-child, .hero .a-anime .a-svg { filter: drop-shadow(0 0 22px rgba(255, 120, 40, 0.45)) drop-shadow(0 8px 24px rgba(0, 0, 0, 0.9)); }
+.hero .logo > span:last-child { background: inherit; -webkit-background-clip: text; background-clip: text; }
+
+/* Grand mot ASHFALL en filigrane au bas du pied : dégradé blanc très discret, contour or qui respire (calculé sur la
+   silhouette des lettres par un filtre SVG, sans les traits croisés de -webkit-text-stroke), reflet qui balaie le
+   contour, et boule de braise floue qui respire derrière le mot. Purement décoratif (aria-hidden). */
+.le .pied { position: relative; overflow: hidden; }
+.le .pied-bas { position: relative; z-index: 2; }
+.le .pied-lueur {
+  position: absolute; left: 50%; bottom: -230px; width: 900px; max-width: 160vw; height: 500px; transform: translateX(-50%);
+  border-radius: 50%; pointer-events: none; z-index: 0;
+  background: radial-gradient(circle, rgba(255, 210, 122, 0.42), rgba(255, 122, 58, 0.16) 40%, transparent 68%);
+  filter: blur(30px); will-change: transform, opacity;
+  animation: pied-respire 6s ease-in-out infinite;
+}
+@keyframes pied-respire {
+  0%, 100% { opacity: 0.3; transform: translateX(-50%) scale(0.85); }
+  50% { opacity: 1; transform: translateX(-50%) scale(1.1); }
+}
+/* Le mot est fait de trois calques identiques superposés (le A à l'épée, en image blanche, puis « SHFALL ») :
+   le fond en dégradé, le contour qui respire, le reflet qui balaie. Comme le A est une image, les effets sont posés
+   sur chaque calque entier (masque et filtre), pour traiter le logo et les lettres exactement de la même façon. */
+.le .pied-mot {
+  position: relative; z-index: 1; margin-top: 56px;
+  font-family: var(--titre); font-weight: 600; white-space: nowrap;
+  font-size: clamp(3.2rem, 20vw, 19rem); line-height: 0.78; letter-spacing: -0.02em;
+  text-align: center; user-select: none; -webkit-user-select: none; pointer-events: none;
+}
+.le .pm-calque { color: #fff; padding-top: 0.04em; } /* marge au-dessus du pommeau : sinon le contour du haut de l'épée est rogné au bord du calque */
+.le .pm-calque + .pm-calque { position: absolute; inset: 0; }
+/* posé sur la ligne de base comme dans la navigation ; l'écart avec le S est réglé à l'œil sur celui des autres lettres du mot (serrées ici) */
+.le .pm-a { display: inline-block; height: 0.94em; width: auto; max-width: none; vertical-align: baseline; margin-right: 0.02em; }
+/* fond : blanc à 12 % en haut, transparent vers le bas */
+.le .pm-fond {
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.12), transparent 85%);
+          mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.12), transparent 85%);
+}
+.le .pied-filtres { position: absolute; width: 0; height: 0; overflow: hidden; }
+.le .pm-contour { filter: url(#pied-contour-lettres); opacity: 0.12; animation: pied-contour 3.5s ease-in-out infinite alternate; }
+@keyframes pied-contour { from { opacity: 0.06; } to { opacity: 0.26; } }
+.le .pm-reflet {
+  filter: url(#pied-contour-lettres) drop-shadow(0 0 6px rgba(255, 122, 58, 0.7));
+  -webkit-mask-image: linear-gradient(90deg, transparent 38%, #000 47%, #000 53%, transparent 62%);
+          mask-image: linear-gradient(90deg, transparent 38%, #000 47%, #000 53%, transparent 62%);
+  -webkit-mask-size: 300% 100%; mask-size: 300% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  animation: pied-scintille 7s ease-in-out infinite;
+}
+@keyframes pied-scintille {
+  0% { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+  55%, 100% { -webkit-mask-position: 0% 0; mask-position: 0% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .le .pied-lueur, .le .pm-contour, .le .pm-reflet { animation: none !important; }
+  .le .pm-reflet { display: none; }
+}
+
+
+/* Menu des langues (js/langue.js) : petit globe + code de langue dans la navigation, liste déroulante. */
+.langue { position: relative; }
+.langue-bouton {
+  display: inline-flex; align-items: center; gap: 6px; background: none; border: 1px solid transparent; border-radius: 3px;
+  color: #e9e2d2; cursor: pointer; padding: 4px 6px; font: 600 12px/1 var(--titre); letter-spacing: 0.12em;
+}
+.langue-bouton:hover, .langue-bouton[aria-expanded="true"] { border-color: var(--trait); color: var(--or2); }
+.langue-bouton svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.langue-liste {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 190px; margin: 0; padding: 6px; list-style: none;
+  background: rgba(8, 9, 13, 0.97); border: 1px solid var(--trait); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+}
+.langue-liste[hidden] { display: none; }
+.le .nav .langue-liste a, .langue-liste a {
+  display: block; padding: 7px 12px; color: #d9d1c2; font: 14px/1.3 "Segoe UI", system-ui, sans-serif; letter-spacing: 0; text-transform: none; white-space: nowrap;
+}
+.le .nav .langue-liste a::after { display: none; }
+.langue-liste a:hover { background: rgba(232, 176, 74, 0.1); color: var(--or2); }
+.langue-liste a[aria-current] { color: var(--or); }
+@media (max-width: 1100px) {
+  .langue-liste { position: static; margin-top: 6px; box-shadow: none; }
+}
+
+/* Titres en russe et en coréen : « Ashfall Hache » et Cinzel n'ont que l'alphabet latin, on ajoute des polices
+   système qui ont le cyrillique (Georgia, Times New Roman) ou le hangeul (Noto Serif KR, Batang, AppleMyungjo).
+   !important : js/polices.js pose --titre et --display en style en ligne sur <html>, qui l'emporterait sinon. */
+html:lang(ru) {
+  --titre: "Ashfall Hache", "Cinzel", Georgia, "Times New Roman", serif !important;
+  --display: "Ashfall Hache", "Cinzel", Georgia, "Times New Roman", serif !important;
+}
+html:lang(ko) {
+  --titre: "Ashfall Hache", "Cinzel", "Noto Serif KR", Batang, AppleMyungjo, serif !important;
+  --display: "Ashfall Hache", "Cinzel", "Noto Serif KR", Batang, AppleMyungjo, serif !important;
+}
+/* Le logo de la navigation ne se laisse jamais compresser (langues aux mots longs : sinon la dernière lettre,
+   hors de la boîte, perd son dégradé et disparaît). */
+.le .nav .nav-logo { min-width: max-content; }
+/* Navigation « serrée » : même rendu que sur petit écran (menu burger), posé par js/langue.js quand les liens ne
+   tiennent pas de part et d'autre du logo (langues aux mots longs, entre 1100 et ~1400 px de large). */
+.le .nav.serree { grid-template-columns: auto 1fr auto; }
+.le .nav.serree nav { display: none; }
+.le .nav.serree.ouvert nav { display: flex; flex-direction: column; position: fixed; left: 0; right: 0; top: 64px; background: rgba(6, 8, 12, .97); padding: 20px; gap: 14px; }
+.le .nav.serree.ouvert .nav-d { top: 260px; }
+.le .nav.serree .nav-logo { grid-column: 1; font-size: 24px; }
+.le .nav.serree .burger { display: grid; gap: 5px; grid-column: 3; background: none; border: 0; cursor: pointer; padding: 6px; }
+.le .nav.serree .burger span { width: 24px; height: 2px; background: var(--or); }
+.le .nav.serree .langue-liste { position: static; margin-top: 6px; box-shadow: none; }
+/* Coréen : police maison (outils/police/coreen-site.mjs) pour les grands titres seulement, 20 px et plus. Le menu, les
+   boutons, les onglets et les étiquettes gardent la police coréenne classique, plus lisible en petit. Le fichier n'est
+   téléchargé que si la page contient du coréen ; une syllabe absente retombe sur la police classique. */
+@font-face { font-family: "Ashfall Hache Coreen"; src: url("../media/police/Ashfall-coreen.otf?v=2") format("opentype"); font-display: swap; unicode-range: U+AC00-D7A3; }
+html:lang(ko) :is(h1, .wrap > h2, .duo-text h2, .classes-left h2, .ps-text h2, .post-notes h2, .class-info h3, .fnews h3, .tcard h3, .nc-body h3, .ncard b) {
+  --titre: "Ashfall Hache", "Cinzel", "Ashfall Hache Coreen", "Noto Serif KR", Batang, AppleMyungjo, serif;
+  --display: "Ashfall Hache", "Cinzel", "Ashfall Hache Coreen", "Noto Serif KR", Batang, AppleMyungjo, serif;
+  font-synthesis: none; word-break: keep-all; overflow-wrap: anywhere; /* on ne coupe pas un mot coréen en deux */
+}

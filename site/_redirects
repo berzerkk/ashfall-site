@@ -1,0 +1,10 @@
+# Anciennes adresses du site (avant la refonte) -> nouvelles pages. Lu par Cloudflare (Workers Static Assets).
+# Pas de règle pour « /wiki » ni « /createur » : Cloudflare y sert déjà wiki.html / createur.html (boucle sinon).
+# Le fragment (#b=... du créateur, #skills/... du wiki) est conservé par le navigateur ; wiki.js convertit les anciens liens du wiki.
+/builder.html /createur.html 301
+/builder /createur.html 301
+/:lang/builder.html /:lang/createur.html 301
+/:lang/builder /:lang/createur.html 301
+/wiki/ /wiki.html 301
+/wiki/index.html /wiki.html 301
+/:lang/wiki/ /:lang/wiki.html 301

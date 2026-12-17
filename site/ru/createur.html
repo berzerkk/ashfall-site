@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru" data-root="../" data-page="createur.html">
+<head>
+<meta charset="utf-8">
+<script src="../js/langue.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Планировщик билдов — Ashfall</title>
+<meta name="description" content="Спланируйте персонажа Ashfall: снаряжение, умения и поддержка, древо класса, таланты богов, Древо земель и солнечная система.">
+<!--partage-->
+<meta property="og:title" content="Планировщик билдов — Ashfall">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Спланируйте персонажа Ashfall: снаряжение, умения и поддержка, древо класса, таланты богов, Древо земель и солнечная система.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://play-ashfall.com/ru/createur.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/createur.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/createur.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/createur.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/createur.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/createur.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/createur.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/createur.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/createur.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/createur.html">
+<!--/partage-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/entete-pied.css">
+<link rel="stylesheet" href="../css/createur.css">
+<link rel="icon" href="../media/logo/ashfall-logo-dore.svg" type="image/svg+xml">
+</head>
+<body class="cr-page">
+
+<!-- ═══ Navigation : même bandeau que l'accueil ═══ -->
+<div class="le">
+<header class="nav colle" id="nav">
+  <nav class="nav-g">
+    <a href="index.html#actus">Новости</a>
+    <a href="index.html#classes">Классы</a>
+    <a href="index.html#monde">Мир</a>
+    <a href="index.html#mecaniques">Механики</a>
+    <a href="index.html#route">План развития</a>
+  </nav>
+  <a class="nav-logo" href="index.html" aria-label="Ashfall — accueil"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+  <nav class="nav-d">
+    <a href="wiki.html">Wiki</a>
+    <a href="createur.html" title="Планировщик билдов" aria-current="page" class="actif">Билды</a>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+    <div data-langue></div>
+    <a class="btn btn-petit" href="index.html#telecharger">Играть бесплатно</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+</div>
+
+<main class="cr" id="cr">
+  <div class="wrap cr-chargement"><p>Загрузка данных игры…</p><noscript><p>Для планировщика билдов нужен JavaScript.</p></noscript></div>
+</main>
+
+<!-- ═══ Pied de page ═══ -->
+<div class="le">
+<footer class="pied cr-pied">
+  <div class="cadre pied-cols">
+    <div class="pied-marque">
+      <a class="nav-logo" href="index.html"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+      <p>Бесплатная фэнтезийная hack'n'slash для Windows.</p>
+    </div>
+    <div><h4>Играть</h4><a href="index.html#telecharger">Скачать</a><a href="index.html#route">План развития</a></div>
+    <div><h4>Изучить</h4><a href="index.html#classes">Классы</a><a href="createur.html">Планировщик билдов</a><a href="wiki.html">Wiki</a></div>
+    <div><h4>Сообщество</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
+  </div>
+  <p class="pied-bas">Правила и данные взяты из игры</p>
+</footer>
+</div>
+
+<div class="cr-infobulle" id="crTip" role="tooltip" hidden></div>
+
+<script src="../js/createur-i18n.js"></script>
+<script src="../js/createur-outils.js"></script>
+<script src="../js/createur-logique.js"></script>
+<script src="../js/createur-arbres.js"></script>
+<script src="../js/createur.js"></script>
+</body>
+</html>

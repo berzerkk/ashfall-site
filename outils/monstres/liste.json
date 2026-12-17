@@ -1,0 +1,775 @@
+[
+ {
+  "slug": "diablotin",
+  "id": "imp",
+  "nom": "Diablotin",
+  "boss": false,
+  "glb": "assets/creatures/monsters/imp/imp.glb"
+ },
+ {
+  "slug": "champignard",
+  "id": "goblin",
+  "nom": "Champignard",
+  "boss": false,
+  "glb": "assets/creatures/monsters/goblin/goblin.glb"
+ },
+ {
+  "slug": "araignee-des-bois",
+  "id": "spider",
+  "nom": "Araignée des bois",
+  "boss": false,
+  "glb": "assets/creatures/monsters/spider/spider.glb"
+ },
+ {
+  "slug": "archer-squelette",
+  "id": "archer",
+  "nom": "Archer squelette",
+  "boss": false,
+  "glb": "assets/creatures/monsters/archer/archer.glb"
+ },
+ {
+  "slug": "chaman-gobelin",
+  "id": "shaman",
+  "nom": "Chaman gobelin",
+  "boss": false,
+  "glb": "assets/creatures/monsters/shaman/shaman.glb"
+ },
+ {
+  "slug": "feu-follet",
+  "id": "wisp",
+  "nom": "Feu follet",
+  "boss": false,
+  "glb": ""
+ },
+ {
+  "slug": "troll-des-collines",
+  "id": "brute",
+  "nom": "Troll des collines",
+  "boss": false,
+  "glb": "assets/creatures/monsters/brute/brute.glb"
+ },
+ {
+  "slug": "mannequin-dentrainement",
+  "id": "dummy",
+  "nom": "Mannequin d'entraînement",
+  "boss": false,
+  "glb": "assets/fx/combat/training_dummy/training_dummy.glb"
+ },
+ {
+  "slug": "grumm-roi-des-trolls",
+  "id": "forest_troll",
+  "nom": "Grumm, Roi des Trolls",
+  "boss": true,
+  "glb": "assets/creatures/monsters/forest_troll/forest_troll.glb"
+ },
+ {
+  "slug": "reine-tisse-lune",
+  "id": "matriarch",
+  "nom": "Reine Tisse-Lune",
+  "boss": true,
+  "glb": "assets/creatures/monsters/matriarch/matriarch.glb"
+ },
+ {
+  "slug": "zig-zag-grand-oracle-gobelin",
+  "id": "hexer",
+  "nom": "Zig-Zag, Grand Oracle Gobelin",
+  "boss": true,
+  "glb": "assets/creatures/monsters/hexer/hexer.glb"
+ },
+ {
+  "slug": "morgrath-demon-de-la-forge",
+  "id": "morgrath",
+  "nom": "Morgrath, Démon de la Forge",
+  "boss": true,
+  "glb": "assets/creatures/monsters/morgrath/morgrath.glb"
+ },
+ {
+  "slug": "loup-affame",
+  "id": "wolf",
+  "nom": "Loup affamé",
+  "boss": false,
+  "glb": "assets/creatures/monsters/wolf/wolf.glb"
+ },
+ {
+  "slug": "chevaucheur-gobelin",
+  "id": "wolf_rider",
+  "nom": "Chevaucheur gobelin",
+  "boss": false,
+  "glb": "assets/creatures/monsters/goblin/goblin.glb",
+  "note": "modèle approché"
+ },
+ {
+  "slug": "sanglier-enrage",
+  "id": "boar",
+  "nom": "Sanglier enragé",
+  "boss": false,
+  "glb": "assets/creatures/monsters/boar/boar.glb"
+ },
+ {
+  "slug": "chien-des-os",
+  "id": "bone_dog",
+  "nom": "Chien des Os",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bone_dog/bone_dog.glb"
+ },
+ {
+  "slug": "vautour-charognard",
+  "id": "vulture",
+  "nom": "Vautour charognard",
+  "boss": false,
+  "glb": "assets/creatures/monsters/vulture/vulture.glb"
+ },
+ {
+  "slug": "golem-de-pierre",
+  "id": "stone_golem",
+  "nom": "Golem de pierre",
+  "boss": false,
+  "glb": "assets/creatures/monsters/stone_golem/stone_golem.glb"
+ },
+ {
+  "slug": "scarabee-de-feu",
+  "id": "fire_beetle",
+  "nom": "Scarabée de feu",
+  "boss": false,
+  "glb": "assets/creatures/monsters/fire_beetle/fire_beetle.glb"
+ },
+ {
+  "slug": "elementaire-de-lave",
+  "id": "lava_elemental",
+  "nom": "Élémentaire de lave",
+  "boss": false,
+  "glb": "assets/creatures/monsters/lava_elemental/lava_elemental.glb"
+ },
+ {
+  "slug": "matelot-requin",
+  "id": "deckhand",
+  "nom": "Matelot requin",
+  "boss": false,
+  "glb": "assets/creatures/monsters/deckhand/deckhand.glb"
+ },
+ {
+  "slug": "crabe-des-recifs",
+  "id": "crab",
+  "nom": "Crabe des récifs",
+  "boss": false,
+  "glb": "assets/creatures/monsters/crab/crab.glb"
+ },
+ {
+  "slug": "flibustier",
+  "id": "buccaneer",
+  "nom": "Flibustier",
+  "boss": false,
+  "glb": "assets/creatures/monsters/buccaneer/buccaneer.glb"
+ },
+ {
+  "slug": "machoire-maitre-dequipage",
+  "id": "quartermaster",
+  "nom": "Mâchoire, maître d'équipage",
+  "boss": true,
+  "glb": "assets/creatures/monsters/quartermaster/quartermaster.glb"
+ },
+ {
+  "slug": "roi-pince-decume",
+  "id": "crab_king",
+  "nom": "Roi Pince-d'Écume",
+  "boss": true,
+  "glb": "assets/creatures/monsters/crab_king/crab_king.glb"
+ },
+ {
+  "slug": "capitaine-barbe-cendre",
+  "id": "captain",
+  "nom": "Capitaine Barbe-Cendre",
+  "boss": true,
+  "glb": "assets/creatures/monsters/captain/captain.glb"
+ },
+ {
+  "slug": "archer-gobelin",
+  "id": "gob_archer",
+  "nom": "Archer gobelin",
+  "boss": false,
+  "glb": "assets/creatures/monsters/gob_archer/gob_archer.glb"
+ },
+ {
+  "slug": "roi-des-os",
+  "id": "bone_king",
+  "nom": "Roi des Os",
+  "boss": true,
+  "glb": "assets/creatures/monsters/bone_king/bone_king.glb"
+ },
+ {
+  "slug": "necromancien-des-sables",
+  "id": "bone_hexer",
+  "nom": "Nécromancien des sables",
+  "boss": true,
+  "glb": "assets/creatures/monsters/bone_hexer/bone_hexer.glb"
+ },
+ {
+  "slug": "momie-des-sables",
+  "id": "mummy",
+  "nom": "Momie des sables",
+  "boss": false,
+  "glb": "assets/creatures/monsters/mummy/mummy.glb"
+ },
+ {
+  "slug": "molosse-de-cendre",
+  "id": "ash_hound",
+  "nom": "Molosse de cendre",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ash_hound/ash_hound.glb"
+ },
+ {
+  "slug": "invocateur-de-flammes",
+  "id": "flame_caller",
+  "nom": "Invocateur de flammes",
+  "boss": false,
+  "glb": "assets/creatures/monsters/flame_caller/flame_caller.glb"
+ },
+ {
+  "slug": "cracheur-de-magma",
+  "id": "magma_spitter",
+  "nom": "Cracheur de magma",
+  "boss": false,
+  "glb": "assets/creatures/monsters/magma_spitter/magma_spitter.glb"
+ },
+ {
+  "slug": "ignar-salamandre-ardente",
+  "id": "ignar",
+  "nom": "Ignar, Salamandre ardente",
+  "boss": true,
+  "glb": "assets/creatures/monsters/ignar/ignar.glb"
+ },
+ {
+  "slug": "canonnier",
+  "id": "pirate_gunner",
+  "nom": "Canonnier",
+  "boss": false,
+  "glb": "assets/creatures/monsters/pirate_gunner/pirate_gunner.glb"
+ },
+ {
+  "slug": "sorciere-des-marees",
+  "id": "sea_witch",
+  "nom": "Sorcière des marées",
+  "boss": false,
+  "glb": "assets/creatures/monsters/sea_witch/sea_witch.glb"
+ },
+ {
+  "slug": "mousse-a-poudre",
+  "id": "powder_monkey",
+  "nom": "Mousse à poudre",
+  "boss": false,
+  "glb": "assets/creatures/monsters/powder_monkey/powder_monkey.glb"
+ },
+ {
+  "slug": "feu-de-mana",
+  "id": "mana_wisp",
+  "nom": "Feu de mana",
+  "boss": false,
+  "glb": "assets/creatures/monsters/mana_wisp/mana_wisp.glb"
+ },
+ {
+  "slug": "il-arcanique",
+  "id": "arcane_eye",
+  "nom": "Œil arcanique",
+  "boss": false,
+  "glb": "assets/creatures/monsters/arcane_eye/arcane_eye.glb"
+ },
+ {
+  "slug": "golem-de-cristal",
+  "id": "crystal_golem",
+  "nom": "Golem de cristal",
+  "boss": false,
+  "glb": "assets/creatures/monsters/crystal_golem/crystal_golem.glb"
+ },
+ {
+  "slug": "chevalier-spectral",
+  "id": "spectral_knight",
+  "nom": "Chevalier spectral",
+  "boss": false,
+  "glb": "assets/creatures/monsters/spectral_knight/spectral_knight.glb"
+ },
+ {
+  "slug": "rodeur-de-cristal",
+  "id": "crystal_stalker",
+  "nom": "Rôdeur de cristal",
+  "boss": false,
+  "glb": "assets/creatures/monsters/crystal_stalker/crystal_stalker.glb"
+ },
+ {
+  "slug": "acolyte-arcanique",
+  "id": "arcane_acolyte",
+  "nom": "Acolyte arcanique",
+  "boss": false,
+  "glb": "assets/creatures/monsters/arcane_acolyte/arcane_acolyte.glb"
+ },
+ {
+  "slug": "archonte-du-reliquaire",
+  "id": "archon",
+  "nom": "Archonte du Reliquaire",
+  "boss": true,
+  "glb": "assets/creatures/monsters/archon/archon.glb"
+ },
+ {
+  "slug": "colosse-de-cristal",
+  "id": "crystal_colossus",
+  "nom": "Colosse de cristal",
+  "boss": true,
+  "glb": "assets/creatures/monsters/crystal_colossus/crystal_colossus.glb"
+ },
+ {
+  "slug": "homme-poisson",
+  "id": "merfolk",
+  "nom": "Homme-poisson",
+  "boss": false,
+  "glb": "assets/creatures/monsters/merfolk/merfolk.glb"
+ },
+ {
+  "slug": "harponneur-des-abysses",
+  "id": "harpooner",
+  "nom": "Harponneur des abysses",
+  "boss": false,
+  "glb": "assets/creatures/monsters/harpooner/harpooner.glb"
+ },
+ {
+  "slug": "poisson-ballon",
+  "id": "puffer",
+  "nom": "Poisson-ballon",
+  "boss": false,
+  "glb": "assets/creatures/monsters/puffer/puffer.glb"
+ },
+ {
+  "slug": "meduse-oracle",
+  "id": "jelly_oracle",
+  "nom": "Méduse oracle",
+  "boss": false,
+  "glb": "assets/creatures/monsters/jelly_oracle/jelly_oracle.glb"
+ },
+ {
+  "slug": "golem-de-corail",
+  "id": "coral_golem",
+  "nom": "Golem de corail",
+  "boss": false,
+  "glb": "assets/creatures/monsters/coral_golem/coral_golem.glb"
+ },
+ {
+  "slug": "piranha-des-fonds",
+  "id": "piranha",
+  "nom": "Piranha des fonds",
+  "boss": false,
+  "glb": "assets/creatures/monsters/piranha/piranha.glb"
+ },
+ {
+  "slug": "kraken-des-profondeurs",
+  "id": "kraken",
+  "nom": "Kraken des profondeurs",
+  "boss": true,
+  "glb": "assets/creatures/monsters/kraken/kraken.glb"
+ },
+ {
+  "slug": "sirene-des-bancs",
+  "id": "bank_siren",
+  "nom": "Sirène des bancs",
+  "boss": true,
+  "glb": "assets/creatures/monsters/siren_queen/siren_queen.glb"
+ },
+ {
+  "slug": "reine-des-sirenes",
+  "id": "siren_queen",
+  "nom": "Reine des sirènes",
+  "boss": true,
+  "glb": "assets/creatures/monsters/siren_queen/siren_queen.glb"
+ },
+ {
+  "slug": "chauve-souris-vampire",
+  "id": "vampire_bat",
+  "nom": "Chauve-souris vampire",
+  "boss": false,
+  "glb": "assets/creatures/monsters/vampire_bat/vampire_bat.glb"
+ },
+ {
+  "slug": "goule-sanguinaire",
+  "id": "blood_ghoul",
+  "nom": "Goule sanguinaire",
+  "boss": false,
+  "glb": "assets/creatures/monsters/blood_ghoul/blood_ghoul.glb"
+ },
+ {
+  "slug": "chevalier-de-sang",
+  "id": "blood_knight",
+  "nom": "Chevalier de sang",
+  "boss": false,
+  "glb": "assets/creatures/monsters/blood_knight/blood_knight.glb"
+ },
+ {
+  "slug": "gargouille",
+  "id": "gargoyle_mon",
+  "nom": "Gargouille",
+  "boss": false,
+  "glb": "assets/creatures/monsters/gargoyle_mon/gargoyle_mon.glb"
+ },
+ {
+  "slug": "noble-vampire",
+  "id": "vampire_noble",
+  "nom": "Noble vampire",
+  "boss": false,
+  "glb": "assets/creatures/monsters/vampire_noble/vampire_noble.glb"
+ },
+ {
+  "slug": "rat-pestifere",
+  "id": "plague_rat",
+  "nom": "Rat pestiféré",
+  "boss": false,
+  "glb": "assets/creatures/monsters/plague_rat/plague_rat.glb"
+ },
+ {
+  "slug": "le-comte-sanguin",
+  "id": "vampire_lord",
+  "nom": "Le Comte Sanguin",
+  "boss": true,
+  "glb": "assets/creatures/monsters/vampire_lord/vampire_lord.glb"
+ },
+ {
+  "slug": "bete-de-la-crypte",
+  "id": "crypt_beast",
+  "nom": "Bête de la crypte",
+  "boss": true,
+  "glb": "assets/creatures/monsters/crypt_beast/crypt_beast.glb"
+ },
+ {
+  "slug": "le-bourreau-des-geoles",
+  "id": "castle_headsman",
+  "nom": "Le Bourreau des Geôles",
+  "boss": true,
+  "glb": "assets/creatures/monsters/castle_headsman/castle_headsman.glb"
+ },
+ {
+  "slug": "la-comtesse-ecarlate",
+  "id": "blood_countess",
+  "nom": "La Comtesse Écarlate",
+  "boss": true,
+  "glb": "assets/creatures/monsters/blood_countess/blood_countess.glb"
+ },
+ {
+  "slug": "sire-morvan-champion-du-sang",
+  "id": "blood_champion",
+  "nom": "Sire Morvan, Champion du Sang",
+  "boss": true,
+  "glb": "assets/creatures/monsters/blood_champion/blood_champion.glb"
+ },
+ {
+  "slug": "le-gardien-de-la-nef",
+  "id": "gargoyle_lord",
+  "nom": "Le Gardien de la Nef",
+  "boss": true,
+  "glb": "assets/creatures/monsters/gargoyle_lord/gargoyle_lord.glb"
+ },
+ {
+  "slug": "squelette-du-cimetiere",
+  "id": "grave_skeleton",
+  "nom": "Squelette du cimetière",
+  "boss": false,
+  "glb": "assets/creatures/monsters/grave_skeleton/grave_skeleton.glb"
+ },
+ {
+  "slug": "mort-errant",
+  "id": "zombie",
+  "nom": "Mort errant",
+  "boss": false,
+  "glb": "assets/creatures/monsters/zombie/zombie.glb"
+ },
+ {
+  "slug": "archer-du-cimetiere",
+  "id": "grave_archer",
+  "nom": "Archer du cimetière",
+  "boss": false,
+  "glb": "assets/creatures/monsters/grave_skeleton/grave_skeleton.glb",
+  "note": "modèle approché"
+ },
+ {
+  "slug": "le-fossoyeur-de-morteval",
+  "id": "gravekeeper",
+  "nom": "Le Fossoyeur de Morteval",
+  "boss": true,
+  "glb": "assets/creatures/monsters/gravekeeper/gravekeeper.glb"
+ },
+ {
+  "slug": "archer-des-catacombes",
+  "id": "crypt_archer",
+  "nom": "Archer des catacombes",
+  "boss": false,
+  "glb": "assets/creatures/monsters/crypt_archer/crypt_archer.glb"
+ },
+ {
+  "slug": "spectre-des-ossuaires",
+  "id": "crypt_wraith",
+  "nom": "Spectre des ossuaires",
+  "boss": false,
+  "glb": "assets/creatures/monsters/crypt_wraith/crypt_wraith.glb"
+ },
+ {
+  "slug": "squelette-des-catacombes",
+  "id": "crypt_skeleton",
+  "nom": "Squelette des catacombes",
+  "boss": false,
+  "glb": "assets/creatures/monsters/grave_skeleton/grave_skeleton.glb",
+  "note": "modèle approché"
+ },
+ {
+  "slug": "le-seigneur-des-ossuaires",
+  "id": "ossuary_lord",
+  "nom": "Le Seigneur des Ossuaires",
+  "boss": true,
+  "glb": "assets/creatures/monsters/ossuary_lord/ossuary_lord.glb"
+ },
+ {
+  "slug": "vorace",
+  "id": "swarmling",
+  "nom": "Vorace",
+  "boss": false,
+  "glb": "assets/creatures/monsters/swarmling/swarmling.glb"
+ },
+ {
+  "slug": "cracheur-depines",
+  "id": "spineling",
+  "nom": "Cracheur d'épines",
+  "boss": false,
+  "glb": "assets/creatures/monsters/spineling/spineling.glb"
+ },
+ {
+  "slug": "broyeur-de-couvee",
+  "id": "broodcrusher",
+  "nom": "Broyeur de couvée",
+  "boss": false,
+  "glb": "assets/creatures/monsters/broodcrusher/broodcrusher.glb"
+ },
+ {
+  "slug": "la-reine-de-la-couvee",
+  "id": "brood_queen",
+  "nom": "La Reine de la Couvée",
+  "boss": true,
+  "glb": "assets/creatures/monsters/brood_queen/brood_queen.glb"
+ },
+ {
+  "slug": "acarien-de-quartz",
+  "id": "shardmite",
+  "nom": "Acarien de quartz",
+  "boss": false,
+  "glb": "assets/creatures/monsters/shardmite/shardmite.glb"
+ },
+ {
+  "slug": "mante-prismatique",
+  "id": "prism_mantis",
+  "nom": "Mante prismatique",
+  "boss": false,
+  "glb": "assets/creatures/monsters/prism_mantis/prism_mantis.glb"
+ },
+ {
+  "slug": "lanceur-de-lumen",
+  "id": "lumen_spitter",
+  "nom": "Lanceur de lumen",
+  "boss": false,
+  "glb": "assets/creatures/monsters/lumen_spitter/lumen_spitter.glb"
+ },
+ {
+  "slug": "sevrin-larchiviste",
+  "id": "sevrin",
+  "nom": "Sévrin l'Archiviste",
+  "boss": true,
+  "glb": "assets/characters/npc/sevrin/sevrin.glb"
+ },
+ {
+  "slug": "gardien-des-chaines",
+  "id": "chain_warden",
+  "nom": "Gardien des chaînes",
+  "boss": true,
+  "glb": "assets/creatures/monsters/chain_warden/chain_warden.glb"
+ },
+ {
+  "slug": "wyrm-de-givre",
+  "id": "frost_wyrm",
+  "nom": "Wyrm de givre",
+  "boss": true,
+  "glb": "assets/creatures/monsters/frost_wyrm/frost_wyrm.glb"
+ },
+ {
+  "slug": "le-quartier-maitre-cendre",
+  "id": "ash_quartermaster",
+  "nom": "Le Quartier-maître cendré",
+  "boss": true,
+  "glb": "assets/creatures/monsters/ash_quartermaster/ash_quartermaster.glb"
+ },
+ {
+  "slug": "le-gardien-du-recif",
+  "id": "reef_guardian",
+  "nom": "Le Gardien du récif",
+  "boss": true,
+  "glb": "assets/creatures/monsters/reef_guardian/reef_guardian.glb"
+ },
+ {
+  "slug": "la-baleine-revenante",
+  "id": "whale_revenant",
+  "nom": "La Baleine revenante",
+  "boss": true,
+  "glb": "assets/creatures/monsters/whale_revenant/whale_revenant.glb"
+ },
+ {
+  "slug": "le-sorcier-dos",
+  "id": "bone_sorcerer",
+  "nom": "Le Sorcier d'os",
+  "boss": true,
+  "glb": "assets/creatures/monsters/bone_sorcerer/bone_sorcerer.glb"
+ },
+ {
+  "slug": "geant-du-givre",
+  "id": "frost_giant",
+  "nom": "Géant du givre",
+  "boss": true,
+  "glb": "assets/creatures/monsters/crystal_tyrant/crystal_tyrant.glb"
+ },
+ {
+  "slug": "le-tyran-de-quartz",
+  "id": "crystal_tyrant",
+  "nom": "Le Tyran de Quartz",
+  "boss": true,
+  "glb": "assets/creatures/monsters/crystal_tyrant/crystal_tyrant.glb"
+ },
+ {
+  "slug": "rampant-du-vide",
+  "id": "void_crawler",
+  "nom": "Rampant du Vide",
+  "boss": false,
+  "glb": "assets/creatures/monsters/void_crawler/void_crawler.glb"
+ },
+ {
+  "slug": "il-errant",
+  "id": "void_eye",
+  "nom": "Œil errant",
+  "boss": false,
+  "glb": "assets/creatures/monsters/void_eye/void_eye.glb"
+ },
+ {
+  "slug": "gueule-abyssale",
+  "id": "void_maw",
+  "nom": "Gueule abyssale",
+  "boss": false,
+  "glb": "assets/creatures/monsters/void_maw/void_maw.glb"
+ },
+ {
+  "slug": "le-heraut-du-neant",
+  "id": "void_herald",
+  "nom": "Le Héraut du Néant",
+  "boss": true,
+  "glb": "assets/creatures/monsters/void_herald/void_herald.glb"
+ },
+ {
+  "slug": "le-devoreur-detoiles",
+  "id": "star_devourer",
+  "nom": "Le Dévoreur d'Étoiles",
+  "boss": true,
+  "glb": "assets/creatures/monsters/star_devourer/star_devourer.glb"
+ },
+ {
+  "slug": "tache-vive",
+  "id": "ink_blot",
+  "nom": "Tache vive",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ink_blot/ink_blot.glb"
+ },
+ {
+  "slug": "gribouillis",
+  "id": "ink_scribble",
+  "nom": "Gribouillis",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ink_scribble/ink_scribble.glb"
+ },
+ {
+  "slug": "plumitif",
+  "id": "ink_quill",
+  "nom": "Plumitif",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ink_quill/ink_quill.glb"
+ },
+ {
+  "slug": "pate-dencre",
+  "id": "ink_stain",
+  "nom": "Pâté d'encre",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ink_stain/ink_stain.glb"
+ },
+ {
+  "slug": "renard-plie",
+  "id": "ori_fox",
+  "nom": "Renard plié",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ori_fox/ori_fox.glb"
+ },
+ {
+  "slug": "grenouille-pliee",
+  "id": "ori_frog",
+  "nom": "Grenouille pliée",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ori_frog/ori_frog.glb"
+ },
+ {
+  "slug": "grue-de-combat",
+  "id": "ori_crane",
+  "nom": "Grue de combat",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ori_crane/ori_crane.glb"
+ },
+ {
+  "slug": "sanglier-plie",
+  "id": "ori_boar",
+  "nom": "Sanglier plié",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ori_boar/ori_boar.glb"
+ },
+ {
+  "slug": "grand-cerf-plie",
+  "id": "ori_stag",
+  "nom": "Grand cerf plié",
+  "boss": false,
+  "glb": "assets/creatures/monsters/ori_stag/ori_stag.glb"
+ },
+ {
+  "slug": "octet-errant",
+  "id": "bug_byte",
+  "nom": "Octet errant",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bug_byte/bug_byte.glb"
+ },
+ {
+  "slug": "ver-de-pile",
+  "id": "bug_worm",
+  "nom": "Ver de pile",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bug_worm/bug_worm.glb"
+ },
+ {
+  "slug": "corrupteur",
+  "id": "bug_glitcher",
+  "nom": "Corrupteur",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bug_glitcher/bug_glitcher.glb"
+ },
+ {
+  "slug": "cheval-de-troie",
+  "id": "bug_trojan",
+  "nom": "Cheval de Troie",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bug_trojan/bug_trojan.glb"
+ },
+ {
+  "slug": "fuite-de-memoire",
+  "id": "bug_leak",
+  "nom": "Fuite de mémoire",
+  "boss": false,
+  "glb": "assets/creatures/monsters/bug_leak/bug_leak.glb"
+ },
+ {
+  "slug": "le-noyau-corrompu",
+  "id": "kernel_panic",
+  "nom": "Le Noyau Corrompu",
+  "boss": true,
+  "glb": "assets/creatures/monsters/kernel_panic/kernel_panic.glb"
+ }
+]

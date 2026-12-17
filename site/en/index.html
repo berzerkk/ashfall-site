@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<script src="../js/langue.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall — Free fantasy hack'n'slash for Windows</title>
+<meta name="description" content="Ashfall: a free fantasy hack'n'slash for Windows. Ten classes, spells reshaped by supports, leagues and a campaign you replay in Nightmare.">
+<!--partage-->
+<meta property="og:title" content="Ashfall — Free fantasy hack'n'slash for Windows">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Ashfall: a free fantasy hack'n'slash for Windows. Ten classes, spells reshaped by supports, leagues and a campaign you replay in Nightmare.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://play-ashfall.com/en/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html">
+<!--/partage-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/entete-pied.css">
+<link rel="icon" href="../media/logo/ashfall-logo-dore.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- ═══ Navigation : reprise de la version 2 (Last Epoch) ═══ -->
+<div class="le">
+<!-- Navigation : liens de part et d'autre du logo centré -->
+<header class="nav" id="nav">
+  <nav class="nav-g">
+    <a href="#actus">News</a>
+    <a href="#classes">Classes</a>
+    <a href="#monde">World</a>
+    <a href="#mecaniques">Mechanics</a>
+    <a href="#route">Roadmap</a>
+  </nav>
+  <a class="nav-logo" href="#" aria-label="Ashfall"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+  <nav class="nav-d">
+    <a href="wiki.html">Wiki</a>
+    <a href="createur.html" title="Build planner">Builds</a>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+    <div data-langue></div>
+    <a class="btn btn-petit" href="#telecharger">Play for free</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+</div>
+
+<!-- ═══ Contenu : repris de la version 1 (Diablo IV), vidéo d'accueil comprise ═══ -->
+<!-- ═══ En-tête plein écran : montage de gameplay ═══ -->
+<section class="hero" id="haut">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../media/montage.jpg">
+    <source src="../media/montage.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-inner">
+    <div class="logo" aria-label="Ashfall">
+      <span class="a-anime attente"><svg class="a-svg" viewBox="40 40 823 894" aria-hidden="true"><defs><linearGradient id="a-or" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="934"><stop offset="0" stop-color="#fff1c9"/><stop offset=".45" stop-color="#e8b04a"/><stop offset="1" stop-color="#8a4a17"/></linearGradient><clipPath id="a-pointe" clipPathUnits="userSpaceOnUse"><polygon points="392,752 404,752 501,731 512,729 512,945 392,945"/></clipPath><mask id="a-sans-pointe" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect x="0" y="0" width="1000" height="1000" fill="#fff"/><polygon points="392,752 404,752 501,731 512,729 512,945 392,945" fill="#000"/></mask></defs><g class="a-epee"><path class="a-milieu" fill="url(#a-or)" d="M401 600L449 600L450 760L404 760ZM455 600L502 600L501 760L454 760Z"/><path fill="url(#a-or)" d="M432 40L472 40L492 56L492 78L476 95L481 212L490 214L497 231L564 245L592 239L616 282L599 307L567 285L507 277L500 278L453 309L402 277L339 285L307 307L289 285L288 281L311 239L340 245L407 231L414 214L423 212L428 95L412 78L412 56ZM401 291L442 317L444 325L448 624L414 634L401 633L399 540L409 528L399 518L397 384L384 352L385 348L401 326ZM503 291L504 326L520 350L507 384L507 416L499 428L507 444L503 614L481 615L456 622L461 319Z"/><path fill="url(#a-or)" clip-path="url(#a-pointe)" d="M383 301L384 322L366 348L381 388L383 492L365 541L345 562L345 594L325 650L378 643L410 651L483 631L525 629L568 621L522 492L523 386L538 347L520 322L520 302L552 306L585 330L611 394L611 434L618 429L628 435L662 514L648 598L664 645L656 594L670 553L674 554L698 576L750 710L744 787L755 759L782 780L823 885L850 901L863 934L641 934L648 908L663 890L648 846L643 808L670 822L623 774L602 715L547 731L523 726L501 731L499 851L453 934L406 851L404 752L450 741L453 829L454 740L395 736L363 751L285 763L241 885L256 906L262 934L185 934L168 924L155 934L40 934L57 893L90 870L144 732L160 718L163 718L172 734L183 775L182 723L167 670L203 576L206 572L237 549L249 574L250 609L257 571L248 536L248 486L271 451L319 330L354 305Z"/></g><path class="a-roche" fill="url(#a-or)" mask="url(#a-sans-pointe)" d="M383 301L384 322L366 348L381 388L383 492L365 541L345 562L345 594L325 650L378 643L410 651L483 631L525 629L568 621L522 492L523 386L538 347L520 322L520 302L552 306L585 330L611 394L611 434L618 429L628 435L662 514L648 598L664 645L656 594L670 553L674 554L698 576L750 710L744 787L755 759L782 780L823 885L850 901L863 934L641 934L648 908L663 890L648 846L643 808L670 822L623 774L602 715L547 731L523 726L501 731L499 851L453 934L406 851L404 752L450 741L453 829L454 740L395 736L363 751L285 763L241 885L256 906L262 934L185 934L168 924L155 934L40 934L57 893L90 870L144 732L160 718L163 718L172 734L183 775L182 723L167 670L203 576L206 572L237 549L249 574L250 609L257 571L248 536L248 486L271 451L319 330L354 305Z"/></svg><video class="a-feu a-intro" src="../media/logo/feu-intro.mp4" muted playsinline preload="auto" aria-hidden="true"></video><video class="a-feu a-boucle" src="../media/logo/feu-boucle.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video></span><span>SHFALL</span>
+    </div>
+    <p class="hero-kicker">Version 0.14.1</p>
+    <h1>Catacombs, arena and friends</h1>
+    <p class="hero-genre">Hack'n'slash · Free · Offline</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://dl.play-ashfall.com/v0.14.1/Ashfall.exe" data-dl="exe">Download for Windows</a>
+      <a class="btn btn-dark" href="#actus">What's new in 0.14 <span class="arr">↗</span></a>
+    </div>
+    <a class="hero-scroll" href="#jeu">New to Ashfall? <span>↓</span></a>
+  </div>
+  <div class="hero-cut" aria-hidden="true"><span class="cut-bar"><i id="cutProgress"></i></span><span id="cutLabel">Volcano Throne</span></div>
+</section>
+
+<!-- ═══ Bienvenue ═══ -->
+<section class="sec sec-stone" id="jeu">
+  <div class="wrap duo">
+    <figure class="frame reveal">
+      <video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_tourbillon.mp4" poster="../media/clips/horde_tourbillon.jpg"></video>
+    </figure>
+    <div class="duo-text reveal">
+      <h2>Welcome to<br>the Ashes</h2>
+      <p>Ashfall is a free fantasy hack'n'slash for Windows. A five-act campaign up to the Volcano Throne, spells you reshape with supports, and leagues that open rifts, black holes and anomalies in the middle of the maps.</p>
+      <p>Finishing the campaign opens the Wandering Lands: the pieces of the world scattered by the explosion of the Throne, five Nightmares from level 60 to level 100.</p>
+      <ul class="counts">
+        <li><b>10</b> classes</li>
+        <li><b>90</b> skills</li>
+        <li><b>102</b> supports</li>
+        <li><b>27</b> campaign maps</li>
+      </ul>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Actualités ═══ -->
+<section class="sec sec-blood" id="actus">
+  <div class="wrap">
+    <p class="eyebrow center">What's new in the Ashes?</p>
+    <h2 class="center">Latest updates</h2>
+    <div class="feature-news">
+      <article class="fnews reveal">
+        <div class="fnews-img"><img src="../media/img/cover_0_14_en_1280.webp" alt="Version 0.14.0 — Catacombs, arena and friends" loading="lazy"></div>
+        <p class="fnews-tag">Version 0.14.0 · December 13, 2026</p>
+        <h3>Catacombs, arena and friends</h3>
+        <p>The Morteval Catacombs completely remade with a new Lord of the Ossuaries, the Marsh and the Domain overhauled, an endless arena at the Refuge, and Ashfall goes social: friends, chat and private messages. Skills now unlock as your hero levels up, unique to each hero.</p>
+        <a class="btn btn-red" href="news/0-14-0.html">Read the patch notes</a>
+      </article>
+      <article class="fnews reveal">
+        <div class="fnews-img"><img src="../media/img/cover_0_13_en_1280.webp" alt="Version 0.13.0 — The Online Refuge" loading="lazy"></div>
+        <p class="fnews-tag">Version 0.13.0 · December 9, 2026</p>
+        <h3>The Online Refuge</h3>
+        <p>The Forest Edge's goblins and wolves remade, a new Goblin Wolf Rider and scenery that breaks under your blows. Ashfall goes online (Steam or Discord account, player-to-player auction house), speaks six new languages, and the refuge starts its overhaul.</p>
+        <a class="btn btn-red" href="news/0-13-0.html">Read the patch notes</a>
+      </article>
+    </div>
+    <div class="news-row">
+      <a class="ncard reveal" href="news/0-12-0.html">
+        <img src="../media/img/cover_0_12_en_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.12.0 · December 6, 2026</span>
+        <b>The Great Overhaul</b>
+        <span class="ncard-text">The scenery of all five acts and the monsters remade, 27 legendary weapons with their own look, a button to report a bug.</span>
+      </a>
+      <a class="ncard reveal" href="news/0-11-0.html">
+        <img src="../media/img/cover_0_11_en_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.11.0 · December 4, 2026</span>
+        <b>The Breaker</b>
+        <span class="ncard-text">A new class and its Burst, the Forest Edge remade from bridge to waterfall, the Codex from the sky.</span>
+      </a>
+      <a class="ncard reveal" href="news/0-10-0.html">
+        <img src="../media/img/anomalie_temoin_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.10.0 · November 29, 2026</span>
+        <b>Classified</b>
+        <span class="ncard-text">The Bureau and its ten anomalies, the Ash Reliquary, Omens, achievements and the intro comic.</span>
+      </a>
+    </div>
+    <div class="row-cta">
+      <a class="btn btn-dark" href="news/index.html">See all <span class="arr">↗</span></a>
+      <a class="btn btn-dark" href="news/index.html">Changelog <span class="arr">↗</span></a>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Ce qui vous attend ═══ -->
+<section class="sec sec-stone" id="monde">
+  <div class="wrap">
+    <h2 class="center">What awaits you</h2>
+    <div class="trio">
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_meteore.mp4" poster="../media/clips/horde_meteore.jpg"></video></div>
+        <h3>Hordes to sweep away</h3>
+        <p>Ten classes, 90 skills and 102 supports that transform every spell. Level your hero up to 100 and rain meteors down on tides of enemies.</p>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/volcan_grue.mp4" poster="../media/clips/volcan_grue.jpg"></video></div>
+        <h3>Five acts to the Throne</h3>
+        <p>From the Forest Edge to the Volcano Throne: marshes, the Glacier of Chains, the Black Galleon, the Castle and its guardians. A relief map for every act, and the Man of Ash on your trail.</p>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/duel_comtesse.mp4" poster="../media/clips/duel_comtesse.jpg"></video></div>
+        <h3>Guardians and legendary loot</h3>
+        <p>27 legendary weapons with their own model, affixes rolled on every map, and guardians that each telegraph their own attacks.</p>
+      </article>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Classes ═══ -->
+<section class="sec sec-classes" id="classes">
+  <div class="wrap classes">
+    <div class="classes-left">
+      <h2>Classes</h2>
+      <div class="class-tabs" id="classTabs" role="tablist"></div>
+      <div class="class-info" id="classInfo">
+        <h3 id="className"></h3>
+        <p class="class-role" id="classRole"></p>
+        <p id="classDesc"></p>
+        <p class="class-passive"><b id="classPassiveName"></b> <span id="classPassiveDesc"></span></p>
+      </div>
+    </div>
+    <div class="classes-right">
+      <div class="class-stage frame">
+        <video id="classVideo" muted loop playsinline preload="none"></video>
+        <div class="class-stage-tag" id="classStageTag"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Mécaniques (reprend la section du site officiel) ═══ -->
+<section class="sec sec-stone" id="mecaniques">
+  <div class="wrap">
+    <p class="eyebrow center">What changes every run</p>
+    <h2 class="center">Mechanics</h2>
+    <div class="meca-tabs" role="tablist">
+      <button class="meca-tab on" data-tab="runes" role="tab" aria-selected="true">Runes and glyphs</button>
+      <button class="meca-tab" data-tab="espace" role="tab" aria-selected="false">Space exploration</button>
+      <button class="meca-tab" data-tab="glitch" role="tab" aria-selected="false">Glitched rifts</button>
+      <button class="meca-tab" data-tab="terres" role="tab" aria-selected="false">Wandering Lands</button>
+      <button class="meca-tab" data-tab="classifie" role="tab" aria-selected="false">Classified</button>
+    </div>
+    <div class="meca-panel on" data-panel="runes" role="tabpanel">
+      <div class="meca">
+        <div class="meca-text">
+          <p>Runic Carving carves the runes of your four slots into the ground, one per cast: fire, cold, lightning, erosion.</p>
+          <p>Two overlapping glyphs of different elements <strong>react</strong>:</p>
+          <ul class="ticks">
+            <li><span class="c-feu">Fire</span> + <span class="c-froid">cold</span>: Thermal Fracture</li>
+            <li><span class="c-feu">Fire</span> + <span class="c-foudre">lightning</span>: Plasma</li>
+            <li><span class="c-froid">Cold</span> + <span class="c-foudre">lightning</span>: Superconduction</li>
+            <li><span class="c-feu">Fire</span> + <span class="c-erosion">erosion</span>: Black Flame</li>
+            <li><span class="c-froid">Cold</span> + <span class="c-erosion">erosion</span>: Frozen Necrosis</li>
+            <li><span class="c-foudre">Lightning</span> + <span class="c-erosion">erosion</span>: Void Arc</li>
+          </ul>
+          <p>Word of Rupture detonates everything: every pair reacts, with no cooldown.</p>
+        </div>
+        <div class="meca-media">
+          
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/graveur_1280.webp"><img src="../media/img/graveur_1280.webp" alt="Four glyphs on the ground" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_classe_1280.webp"><img src="../media/img/int_classe_1280.webp" alt="Class screen: rune slots and reactions" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="espace" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>A black hole can open on a map (in the campaign from the 4th zone, and in the Wandering Lands). It spits out aliens until the rift is empty, then implodes and drops all the loot.</p>
+          <ul class="ticks">
+            <li>Every invasion you close yields <strong>energy cells</strong>.</li>
+            <li>The <strong>astronaut</strong> settles at the refuge after the first one.</li>
+            <li><strong>Expedition</strong>: one cell per jump, asteroids that empower aliens and loot, encounters with choices, and a planet to conquer at the end.</li>
+            <li><strong>Solar system</strong>: three orbits for conquered planets, permanent bonuses, alignments.</li>
+            <li><strong>Black star</strong>: three fragments open the map of the Star Devourer and its exclusive legendaries.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/event_trou_noir.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" alt="Expedition map" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" alt="Solar system" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="glitch" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>A glitched rift can appear on a map (in the campaign from the 3rd zone, and in the Wandering Lands). Step inside: the map un-renders itself and fills with bugs to fix.</p>
+          <ul class="ticks">
+            <li><strong>Glitched</strong>: the basic rift.</li>
+            <li><strong>Critical</strong>: much stronger bugs, a guaranteed glitched item.</li>
+            <li><strong>Volatile</strong>: 70 seconds.</li>
+            <li><strong>Recursive</strong>: four depths, then the Corrupted Core.</li>
+          </ul>
+          <p><strong>Glitched items</strong> carry an exclusive affix (Duplication, Null Pointer, Infinite Loop…). The Core's legendaries grow stronger with every glitched item you wear.</p>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/glitch_galion.mp4" poster="../media/clips/glitch_galion.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" alt="Inside a glitched rift" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" alt="A recursive rift on the beach" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" alt="The Glitch Laboratory" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="terres" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>Finishing the campaign opens the Wandering Lands, the pieces of the world scattered by the explosion of the Throne: five randomly drawn maps, five Nightmares from level 60 to level 100.</p>
+          <ul class="ticks">
+            <li>Affixes rolled when each map opens.</li>
+            <li>Six lives per map. A map you leave stays open, and the refuge's RETURN portal takes you back.</li>
+            <li>The <strong>Tree of the Lands</strong> fills up with conquered lands: density, loot, leagues.</li>
+            <li>Respawn checkpoints at one third, two thirds and before the guardian.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_foudre.mp4" poster="../media/clips/horde_foudre.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" alt="The map table" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" alt="The Hanging Reliquary" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="classifie" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>The Bureau contains anomalies, things that do not follow the rules of the world. On some maps (campaign from the 3rd zone, Wandering Lands), a strange omen waits on the path: get close and the anomaly pulls you into its own space.</p>
+          <ul class="ticks">
+            <li><strong>Ten anomalies</strong>, each with its own arena and rule: the Witness, Lift Zero, the Clerk, the Sleeper, the One Who Counts…</li>
+            <li>Every victory tears a strip of censorship from its <strong>dossier</strong>.</li>
+            <li>A complete dossier lets you <strong>craft the anomaly's artefact</strong>, an exclusive legendary.</li>
+            <li>At the refuge, the <strong>Bureau</strong>'s island: Agent Smith, the archives, the containment cells, Accreditation.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/classifie_anomalie.mp4" poster="../media/clips/event_breche.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" alt="The Witness's museum" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" alt="The Bureau's hall" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+<div class="meca-loupe" id="mecaLoupe" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+
+<!-- ═══ Feuille de route ═══ -->
+<section class="sec sec-blood" id="route">
+  <div class="wrap">
+    <h2 class="center">Roadmap</h2>
+    <p class="sub center">What has shipped, what is being built, and the road to 1.0.</p>
+    <div class="road">
+      <div class="road-col">
+        <h3><span class="chip done">already out</span></h3>
+        <ul>
+          <li><b>0.14 Catacombs, arena and friends</b> Morteval Catacombs remade, endless arena at the Refuge, friends, chat and private messages, skills unlocked as you level up.</li>
+          <li><b>0.13 The Online Refuge</b> Remade goblins and wolves, breakable scenery, online account and player-to-player auction house, six new languages.</li>
+          <li><b>0.12 The Great Overhaul</b> Remade scenery and monsters, 27 legendary weapons with their own model.</li>
+          <li><b>0.11 The Breaker</b> A tenth class, the Forest Edge remade with its river.</li>
+        </ul>
+      </div>
+      <div class="road-col">
+        <h3><span class="chip now">in progress</span></h3>
+        <ul>
+          <li><b>Rebalanced campaign</b> pacing, difficulty and loot reworked from level 1 to the Volcano Throne.</li>
+          <li><b>Act IV remade</b> seabeds, scenery and guardians.</li>
+          <li><b>A complete tutorial</b></li>
+          <li><b>Controller everywhere</b> from launch to the last menu.</li>
+        </ul>
+        <h3><span class="chip next">next</span></h3>
+        <ul>
+          <li><b>Trailer</b></li>
+          <li><b>Steam page</b> and wishlist.</li>
+          <li><b>Steam Deck</b></li>
+        </ul>
+      </div>
+      <div class="road-col">
+        <h3><span class="chip later">for 1.0</span></h3>
+        <ul>
+          <li><b>Endgame maps</b> as loot and a currency, Ashes, to shape them.</li>
+          <li><b>Two new leagues</b> and pinnacle bosses.</li>
+          <li><b>Demo at a Steam festival</b> then an open beta on the Discord.</li>
+        </ul>
+        <h3><span class="chip after">after 1.0</span></h3>
+        <ul>
+          <li><b>Seasons</b> accounts and leaderboards.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Télécharger ═══ -->
+<section class="sec dl" id="telecharger">
+  <video class="dl-video lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/espace_asteroide.jpg"></video>
+  <div class="dl-veil"></div>
+  <div class="wrap dl-inner">
+    <div class="logo logo-sm" aria-hidden="true"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A"><span>SHFALL</span></div>
+    <h2>Free. Offline. Now.</h2>
+    <p>Version 0.14.1, Windows 10/11 64-bit. The game content (about 5 GB) downloads on first launch, then the game updates itself.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://dl.play-ashfall.com/v0.14.1/Ashfall.exe" data-dl="exe">Download Ashfall.exe</a>
+      <a class="btn btn-dark" href="https://discord.gg/RsNAycH7mZ">Join the Discord <span class="arr">↗</span></a>
+    </div>
+    <ul class="specs">
+      <li>Vulkan graphics card (GTX 900 or newer)</li>
+      <li>8 GB of RAM, 6 GB of disk space</li>
+      <li>Keyboard and mouse, or controller</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══ Pied de page : repris de la version 2 (Last Epoch) ═══ -->
+<div class="le">
+<footer class="pied">
+  <div class="pied-lueur" aria-hidden="true"></div>
+  <div class="cadre pied-cols">
+    <div class="pied-marque">
+      <a class="nav-logo" href="#"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+      <p>Free fantasy hack'n'slash for Windows.</p>
+    </div>
+    <div><h4>Play</h4><a href="#telecharger">Download</a><a href="news/0-14-0.html">What's new</a><a href="#route">Roadmap</a></div>
+    <div><h4>Learn</h4><a href="#classes">Classes</a><a href="createur.html">Build planner</a><a href="wiki.html">Wiki</a></div>
+    <div><h4>Community</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.instagram.com/ashfallgames/">Instagram</a><a href="https://www.tiktok.com/@ashfallgame">TikTok</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
+    <div><h4>Other</h4><a href="news/index.html">Changelog</a><a href="https://play-ashfall.com/confidentialite.html">Privacy</a></div>
+  </div>
+  <div class="pied-mot" aria-hidden="true">
+    <div class="pm-calque pm-fond"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+    <div class="pm-calque pm-contour"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+    <div class="pm-calque pm-reflet"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+  </div>
+  <svg class="pied-filtres" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="pied-contour-lettres" x="-2%" y="-5%" width="104%" height="110%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.3" result="epaissi"/>
+      <feComposite in="epaissi" in2="SourceAlpha" operator="out" result="anneau"/>
+      <feFlood flood-color="#ffd27a"/>
+      <feComposite in2="anneau" operator="in"/>
+    </filter>
+  </svg>
+  <p class="pied-bas">Ashfall · Version 0.14.1</p>
+</footer>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

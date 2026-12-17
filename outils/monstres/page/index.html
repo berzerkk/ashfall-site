@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Portraits des monstres — Ashfall</title>
+<style>
+  body { margin: 0; background: #111; color: #ddd; font: 14px/1.4 system-ui, sans-serif; }
+  #etat { padding: 10px 14px; }
+  #planche { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 14px 14px; }
+  #planche figure { margin: 0; width: 128px; text-align: center; font-size: 11px; }
+  #planche img { width: 128px; height: 128px; background: #2a2622; border-radius: 6px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="etat">Chargement…</div>
+<div id="planche"></div>
+<script type="module">
+// Portrait de chaque monstre : la tête du vrai modèle 3D du jeu, vue de trois quarts face, fond transparent.
+// La tête est trouvée par l'os « head » du squelette (sommets surtout portés par cet os et ses enfants) ;
+// sans os de tête, on cadre le haut du modèle. Pose : première image de l'animation d'attente (idle).
+// ?ids=imp,wolf : seulement ces monstres ; sans paramètre : tous.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+// ?grand : version 512 px (ouverte en grand depuis la fiche du wiki), rendue en 1024 px
+const GRAND = new URLSearchParams(location.search).has('grand');
+const TAILLE = GRAND ? 1024 : 512, SORTIE = GRAND ? 512 : 256;
+// monstres modélisés tournés autrement : rotation (degrés, autour de la verticale) appliquée au sens du regard
+const ROTATION = {};
+const rendu = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+rendu.setSize(TAILLE, TAILLE); rendu.setPixelRatio(1);
+rendu.outputColorSpace = THREE.SRGBColorSpace;
+rendu.toneMapping = THREE.ACESFilmicToneMapping; rendu.toneMappingExposure = 1.05;
+rendu.setClearColor(0x000000, 0);
+const petit = document.createElement('canvas'); petit.width = petit.height = SORTIE;
+const etat = document.getElementById('etat'), planche = document.getElementById('planche');
+const charger = new GLTFLoader();
+
+function scene() {
+  const s = new THREE.Scene();
+  s.add(new THREE.HemisphereLight(0xfff0dc, 0x2b2018, 1.5));
+  const cle = new THREE.DirectionalLight(0xffe2c0, 2.6); cle.position.set(-1.2, 1.6, 2.2); s.add(cle);
+  const bord = new THREE.DirectionalLight(0xff8a3c, 2.2); bord.position.set(1.8, 0.8, -2.0); s.add(bord);
+  const remplissage = new THREE.DirectionalLight(0x9fb8ff, 0.5); remplissage.position.set(2, -0.5, 1.5); s.add(remplissage);
+  return s;
+}
+
+function pose(gltf) {
+  const anims = gltf.animations || [];
+  const a = anims.find(c => /idle|attente|stand/i.test(c.name)) || anims[0];
+  if (!a) return;
+  const mixer = new THREE.AnimationMixer(gltf.scene);
+  mixer.clipAction(a).play(); mixer.setTime(Math.min(0.35, a.duration * 0.25));
+}
+
+// boîte des sommets portés par la tête (os « head » et descendants), en coordonnées monde
+function boiteTete(racine) {
+  racine.updateMatrixWorld(true);
+  let tete = null;
+  racine.traverse(o => { if (o.isBone && !tete && /(^|[^a-z])head/i.test(o.name) && !/forehead/i.test(o.name)) tete = o; });
+  const boite = new THREE.Box3(), v = new THREE.Vector3(); let n = 0;
+  if (tete) {
+    const osTete = new Set(); tete.traverse(o => osTete.add(o));
+    racine.traverse(m => {
+      if (!m.isSkinnedMesh) return;
+      const idx = m.geometry.attributes.skinIndex, poids = m.geometry.attributes.skinWeight, pos = m.geometry.attributes.position;
+      for (let i = 0; i < pos.count; i++) {
+        let best = 0, bw = -1;
+        for (let k = 0; k < 4; k++) { const w = poids.getComponent(i, k); if (w > bw) { bw = w; best = idx.getComponent(i, k); } }
+        if (!osTete.has(m.skeleton.bones[best])) continue;
+        m.getVertexPosition(i, v); v.applyMatrix4(m.matrixWorld); boite.expandByPoint(v); n++;
+      }
+    });
+  }
+  return { boite, n, tete: !!tete };
+}
+
+function boiteTout(racine) {
+  const b = new THREE.Box3(); racine.updateMatrixWorld(true); b.setFromObject(racine, true); return b;
+}
+
+async function rendre(m) {
+  const s = scene();
+  let obj;
+  if (!m.glb) { // feu follet : pas de modèle dans le jeu (effet de particules) — une flamme verte stylisée
+    obj = new THREE.Group();
+    const coeur = new THREE.Mesh(new THREE.SphereGeometry(0.35, 32, 24), new THREE.MeshBasicMaterial({ color: 0xd8ffe0 }));
+    const halo = new THREE.Mesh(new THREE.SphereGeometry(0.6, 32, 24), new THREE.MeshBasicMaterial({ color: 0x5cff8a, transparent: true, opacity: 0.35 }));
+    obj.add(coeur, halo); s.add(obj);
+  } else {
+    const gltf = await charger.loadAsync('/godot/' + m.glb);
+    obj = gltf.scene; s.add(obj); pose(gltf);
+  }
+  const tout = boiteTout(obj), T = tout.getSize(new THREE.Vector3()), C = tout.getCenter(new THREE.Vector3());
+  // Monstre en entier, façon bestiaire : vue de trois quarts face, un peu de haut, caméra orthographique
+  // (pas de déformation), cadrage exact sur la silhouette projetée, ombre douce au sol.
+  const { boite, n } = boiteTete(obj);
+  const mode = 'entier';
+  // sens du regard : vers +Z (export glTF depuis Blender) ; si la tête est nettement devant le corps (quadrupède), on la suit
+  let avant = new THREE.Vector3(0, 0, 1);
+  if (n >= 30) { const ct = boite.getCenter(new THREE.Vector3()); if (Math.abs(ct.z - C.z) > T.z * 0.15) avant.set(0, 0, Math.sign(ct.z - C.z)); }
+  if (ROTATION[m.id]) avant.applyAxisAngle(new THREE.Vector3(0, 1, 0), THREE.MathUtils.degToRad(ROTATION[m.id]));
+  const droite = new THREE.Vector3(0, 1, 0).cross(avant).normalize();
+  const dir = avant.clone().addScaledVector(droite, -0.62).add(new THREE.Vector3(0, 0.55, 0)).normalize();
+  // ombre au sol
+  const ombreTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+    const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(0,0,0,0.55)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = r; g.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); })();
+  const ombre = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({ map: ombreTex, transparent: true, depthWrite: false }));
+  ombre.rotation.x = -Math.PI / 2; ombre.scale.set(Math.max(T.x, 0.3) * 1.15, Math.max(T.z, 0.3) * 1.15, 1);
+  ombre.position.set(C.x, tout.min.y + 0.002, C.z); s.add(ombre);
+  // cadrage : on projette les coins de la boîte sur les axes de la caméra
+  const cam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.01, 1000);
+  const dist = Math.max(T.x, T.y, T.z) * 4 + 2;
+  cam.position.copy(C).addScaledVector(dir, dist); cam.lookAt(C); cam.updateMatrixWorld(true);
+  const ax = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 0), ay = new THREE.Vector3().setFromMatrixColumn(cam.matrixWorld, 1);
+  // silhouette réelle : tous les sommets (pose comprise) projetés sur les axes de la caméra
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  const q = new THREE.Vector3();
+  obj.traverse(o => {
+    if (!o.isMesh || o === ombre) return;
+    const pos = o.geometry.attributes.position, pas = Math.max(1, Math.floor(pos.count / 4000));
+    for (let i = 0; i < pos.count; i += pas) {
+      if (o.isSkinnedMesh) o.getVertexPosition(i, q); else q.fromBufferAttribute(pos, i);
+      q.applyMatrix4(o.matrixWorld).sub(C);
+      const u = q.dot(ax), v = q.dot(ay);
+      if (u < x0) x0 = u; if (u > x1) x1 = u; if (v < y0) y0 = v; if (v > y1) y1 = v;
+    }
+  });
+  const demi = Math.max(x1 - x0, y1 - y0) / 2 * 1.06, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  cam.left = cx - demi; cam.right = cx + demi; cam.top = cy + demi; cam.bottom = cy - demi; cam.updateProjectionMatrix();
+  rendu.render(s, cam);
+  const ctx = petit.getContext('2d'); ctx.clearRect(0, 0, SORTIE, SORTIE);
+  ctx.imageSmoothingQuality = 'high'; ctx.drawImage(rendu.domElement, 0, 0, SORTIE, SORTIE);
+  const blob = await new Promise(r => petit.toBlob(r, 'image/png'));
+  await fetch('/enregistrer?nom=' + encodeURIComponent(m.slug) + (GRAND ? '&dossier=grand' : ''), { method: 'POST', body: blob });
+  const f = document.createElement('figure');
+  f.innerHTML = `<img src="${URL.createObjectURL(blob)}"><figcaption>${m.nom}<br><small>${mode}${m.note ? ' · ' + m.note : ''}</small></figcaption>`;
+  planche.appendChild(f);
+  s.traverse(o => { if (o.geometry) o.geometry.dispose(); if (o.material) [].concat(o.material).forEach(x => { for (const k in x) if (x[k] && x[k].isTexture) x[k].dispose(); x.dispose(); }); });
+  return mode;
+}
+
+const liste = await (await fetch('/liste.json')).json();
+const ids = new URLSearchParams(location.search).get('ids');
+const choix = ids ? liste.filter(m => ids.split(',').includes(m.id)) : liste;
+const bilan = { ok: 0, erreurs: [] , modes: {} };
+for (const [i, m] of choix.entries()) {
+  etat.textContent = `${i + 1} / ${choix.length} : ${m.nom}`;
+  try { const mode = await rendre(m); bilan.ok++; bilan.modes[mode] = (bilan.modes[mode] || 0) + 1; }
+  catch (e) { bilan.erreurs.push(m.id + ' : ' + e.message); }
+  await new Promise(r => setTimeout(r, 120)); // laisse souffler la carte graphique
+}
+etat.textContent = `Terminé : ${bilan.ok} portrait(s), ${bilan.erreurs.length} erreur(s)`;
+window.bilan = bilan;
+</script>
+</body>
+</html>

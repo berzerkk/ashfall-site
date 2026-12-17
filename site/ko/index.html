@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ko" data-root="../" data-page="index.html">
+<head>
+<meta charset="utf-8">
+<script src="../js/langue.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashfall — Windows용 무료 판타지 핵 앤 슬래시</title>
+<meta name="description" content="Ashfall: Windows용 무료 판타지 핵 앤 슬래시. 열 가지 클래스, 보조로 변형하는 주문, 리그, 악몽 난이도로 다시 즐기는 캠페인.">
+<!--partage-->
+<meta property="og:title" content="Ashfall — Windows용 무료 판타지 핵 앤 슬래시">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Ashfall: Windows용 무료 판타지 핵 앤 슬래시. 열 가지 클래스, 보조로 변형하는 주문, 리그, 악몽 난이도로 다시 즐기는 캠페인.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://play-ashfall.com/ko/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html">
+<!--/partage-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/entete-pied.css">
+<link rel="icon" href="../media/logo/ashfall-logo-dore.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- ═══ Navigation : reprise de la version 2 (Last Epoch) ═══ -->
+<div class="le">
+<!-- Navigation : liens de part et d'autre du logo centré -->
+<header class="nav" id="nav">
+  <nav class="nav-g">
+    <a href="#actus">소식</a>
+    <a href="#classes">클래스</a>
+    <a href="#monde">월드</a>
+    <a href="#mecaniques">게임 시스템</a>
+    <a href="#route">로드맵</a>
+  </nav>
+  <a class="nav-logo" href="#" aria-label="Ashfall"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+  <nav class="nav-d">
+    <a href="wiki.html">Wiki</a>
+    <a href="createur.html" title="빌드 플래너">빌드</a>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+    <div data-langue></div>
+    <a class="btn btn-petit" href="#telecharger">무료로 플레이</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="메뉴"><span></span><span></span><span></span></button>
+</header>
+</div>
+
+<!-- ═══ Contenu : repris de la version 1 (Diablo IV), vidéo d'accueil comprise ═══ -->
+<!-- ═══ En-tête plein écran : montage de gameplay ═══ -->
+<section class="hero" id="haut">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../media/montage.jpg">
+    <source src="../media/montage.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-inner">
+    <div class="logo" aria-label="Ashfall">
+      <span class="a-anime attente"><svg class="a-svg" viewBox="40 40 823 894" aria-hidden="true"><defs><linearGradient id="a-or" gradientUnits="userSpaceOnUse" x1="0" y1="40" x2="0" y2="934"><stop offset="0" stop-color="#fff1c9"/><stop offset=".45" stop-color="#e8b04a"/><stop offset="1" stop-color="#8a4a17"/></linearGradient><clipPath id="a-pointe" clipPathUnits="userSpaceOnUse"><polygon points="392,752 404,752 501,731 512,729 512,945 392,945"/></clipPath><mask id="a-sans-pointe" maskUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1000"><rect x="0" y="0" width="1000" height="1000" fill="#fff"/><polygon points="392,752 404,752 501,731 512,729 512,945 392,945" fill="#000"/></mask></defs><g class="a-epee"><path class="a-milieu" fill="url(#a-or)" d="M401 600L449 600L450 760L404 760ZM455 600L502 600L501 760L454 760Z"/><path fill="url(#a-or)" d="M432 40L472 40L492 56L492 78L476 95L481 212L490 214L497 231L564 245L592 239L616 282L599 307L567 285L507 277L500 278L453 309L402 277L339 285L307 307L289 285L288 281L311 239L340 245L407 231L414 214L423 212L428 95L412 78L412 56ZM401 291L442 317L444 325L448 624L414 634L401 633L399 540L409 528L399 518L397 384L384 352L385 348L401 326ZM503 291L504 326L520 350L507 384L507 416L499 428L507 444L503 614L481 615L456 622L461 319Z"/><path fill="url(#a-or)" clip-path="url(#a-pointe)" d="M383 301L384 322L366 348L381 388L383 492L365 541L345 562L345 594L325 650L378 643L410 651L483 631L525 629L568 621L522 492L523 386L538 347L520 322L520 302L552 306L585 330L611 394L611 434L618 429L628 435L662 514L648 598L664 645L656 594L670 553L674 554L698 576L750 710L744 787L755 759L782 780L823 885L850 901L863 934L641 934L648 908L663 890L648 846L643 808L670 822L623 774L602 715L547 731L523 726L501 731L499 851L453 934L406 851L404 752L450 741L453 829L454 740L395 736L363 751L285 763L241 885L256 906L262 934L185 934L168 924L155 934L40 934L57 893L90 870L144 732L160 718L163 718L172 734L183 775L182 723L167 670L203 576L206 572L237 549L249 574L250 609L257 571L248 536L248 486L271 451L319 330L354 305Z"/></g><path class="a-roche" fill="url(#a-or)" mask="url(#a-sans-pointe)" d="M383 301L384 322L366 348L381 388L383 492L365 541L345 562L345 594L325 650L378 643L410 651L483 631L525 629L568 621L522 492L523 386L538 347L520 322L520 302L552 306L585 330L611 394L611 434L618 429L628 435L662 514L648 598L664 645L656 594L670 553L674 554L698 576L750 710L744 787L755 759L782 780L823 885L850 901L863 934L641 934L648 908L663 890L648 846L643 808L670 822L623 774L602 715L547 731L523 726L501 731L499 851L453 934L406 851L404 752L450 741L453 829L454 740L395 736L363 751L285 763L241 885L256 906L262 934L185 934L168 924L155 934L40 934L57 893L90 870L144 732L160 718L163 718L172 734L183 775L182 723L167 670L203 576L206 572L237 549L249 574L250 609L257 571L248 536L248 486L271 451L319 330L354 305Z"/></svg><video class="a-feu a-intro" src="../media/logo/feu-intro.mp4" muted playsinline preload="auto" aria-hidden="true"></video><video class="a-feu a-boucle" src="../media/logo/feu-boucle.mp4" muted playsinline loop preload="auto" aria-hidden="true"></video></span><span>SHFALL</span>
+    </div>
+    <p class="hero-kicker">버전 0.14.1</p>
+    <h1>지하묘지, 투기장, 친구</h1>
+    <p class="hero-genre">핵 앤 슬래시 · 무료 · 오프라인</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://dl.play-ashfall.com/v0.14.1/Ashfall.exe" data-dl="exe">Windows용 다운로드</a>
+      <a class="btn btn-dark" href="#actus">0.14의 새로운 콘텐츠 <span class="arr">↗</span></a>
+    </div>
+    <a class="hero-scroll" href="#jeu">Ashfall이 처음이신가요? <span>↓</span></a>
+  </div>
+  <div class="hero-cut" aria-hidden="true"><span class="cut-bar"><i id="cutProgress"></i></span><span id="cutLabel">화산의 옥좌</span></div>
+</section>
+
+<!-- ═══ Bienvenue ═══ -->
+<section class="sec sec-stone" id="jeu">
+  <div class="wrap duo">
+    <figure class="frame reveal">
+      <video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_tourbillon.mp4" poster="../media/clips/horde_tourbillon.jpg"></video>
+    </figure>
+    <div class="duo-text reveal">
+      <h2>재의 땅에<br>오신 것을 환영합니다</h2>
+      <p>Ashfall은 Windows용 무료 판타지 핵 앤 슬래시입니다. 화산의 옥좌까지 이어지는 5막 캠페인, 보조로 변형하는 주문, 그리고 맵 한가운데에 균열, 블랙홀, 이상 개체를 여는 리그가 기다립니다.</p>
+      <p>캠페인을 완료하면 옥좌의 폭발로 흩어진 세계의 조각, 방랑의 땅이 열립니다. 레벨 60부터 100까지 이어지는 다섯 악몽 난이도가 기다립니다.</p>
+      <ul class="counts">
+        <li><b>10</b> 클래스</li>
+        <li><b>90</b> 스킬</li>
+        <li><b>102</b> 보조</li>
+        <li><b>27</b> 캠페인 지도</li>
+      </ul>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Actualités ═══ -->
+<section class="sec sec-blood" id="actus">
+  <div class="wrap">
+    <p class="eyebrow center">재의 땅의 새로운 소식</p>
+    <h2 class="center">최신 업데이트</h2>
+    <div class="feature-news">
+      <article class="fnews reveal">
+        <div class="fnews-img"><img src="../media/img/cover_0_14_ko_1280.webp" alt="버전 0.14.0 — 지하묘지, 투기장, 친구" loading="lazy"></div>
+        <p class="fnews-tag">버전 0.14.0 · 2026년 12월 13일</p>
+        <h3>지하묘지, 투기장, 친구</h3>
+        <p>새로운 납골당 군주와 함께 모르트발 지하묘지를 완전히 새로 만들었고, 습지와 영지를 개편했으며, 피난처에 끝없는 투기장이 열렸고 Ashfall이 소셜로 거듭났어요: 친구, 채팅, 귓속말. 스킬은 이제 영웅 레벨에 따라 해금되고, 각 영웅의 것이 따로 있어요.</p>
+        <a class="btn btn-red" href="news/0-14-0.html">패치 노트 읽기</a>
+      </article>
+      <article class="fnews reveal">
+        <div class="fnews-img"><img src="../media/img/cover_0_13_ko_1280.webp" alt="버전 0.13.0 — 온라인 피난처" loading="lazy"></div>
+        <p class="fnews-tag">버전 0.13.0 · 2026년 12월 9일</p>
+        <h3>온라인 피난처</h3>
+        <p>숲 가장자리의 고블린과 늑대가 새로 만들어지고, 고블린 늑대 기수가 새로 등장하며, 배경이 공격에 부서져요. Ashfall이 온라인으로 연결되고(Steam 또는 Discord 계정, 플레이어 간 경매장) 여섯 개의 새로운 언어를 지원하며, 피난처는 개편을 시작했어요.</p>
+        <a class="btn btn-red" href="news/0-13-0.html">패치 노트 읽기</a>
+      </article>
+    </div>
+    <div class="news-row">
+      <a class="ncard reveal" href="news/0-12-0.html">
+        <img src="../media/img/cover_0_12_en_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.12.0 · 2026년 12월 6일</span>
+        <b>대대적인 개편</b>
+        <span class="ncard-text">다섯 막의 배경과 몬스터를 새로 만들고, 27개 전설 무기마다 고유한 외형을 입혔으며, 버그 신고 버튼을 더했어요.</span>
+      </a>
+      <a class="ncard reveal" href="news/0-11-0.html">
+        <img src="../media/img/cover_0_11_en_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.11.0 · 2026년 12월 4일</span>
+        <b>파쇄자</b>
+        <span class="ncard-text">새 클래스와 그 폭쇄, 다리에서 폭포까지 새로 만든 숲 가장자리, 하늘에서 내려다보는 코덱스.</span>
+      </a>
+      <a class="ncard reveal" href="news/0-10-0.html">
+        <img src="../media/img/anomalie_temoin_1280.webp" alt="" loading="lazy">
+        <span class="ncard-tag">0.10.0 · 2026년 11월 29일</span>
+        <b>기밀</b>
+        <span class="ncard-text">사무국과 열 가지 이상 개체, 재의 성유물함, 징조, 업적, 인트로 만화.</span>
+      </a>
+    </div>
+    <div class="row-cta">
+      <a class="btn btn-dark" href="news/index.html">모두 보기 <span class="arr">↗</span></a>
+      <a class="btn btn-dark" href="news/index.html">변경 내역 <span class="arr">↗</span></a>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Ce qui vous attend ═══ -->
+<section class="sec sec-stone" id="monde">
+  <div class="wrap">
+    <h2 class="center">당신을 기다리는 것</h2>
+    <div class="trio">
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_meteore.mp4" poster="../media/clips/horde_meteore.jpg"></video></div>
+        <h3>쓸어버릴 적의 무리</h3>
+        <p>열 가지 클래스, 90개 스킬, 모든 주문을 바꾸는 102개 보조. 영웅을 레벨 100까지 키우고 밀려드는 적의 물결 위로 유성을 쏟아부으세요.</p>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/volcan_grue.mp4" poster="../media/clips/volcan_grue.jpg"></video></div>
+        <h3>옥좌까지 이어지는 다섯 막</h3>
+        <p>숲 가장자리에서 화산의 옥좌까지: 습지, 사슬의 빙하, 검은 갤리언, 성과 그 수호자들. 막마다 입체 지도가 있고, 재의 사내가 당신을 뒤쫓습니다.</p>
+      </article>
+      <article class="tcard reveal">
+        <div class="tcard-media"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/duel_comtesse.mp4" poster="../media/clips/duel_comtesse.jpg"></video></div>
+        <h3>수호자와 전설 전리품</h3>
+        <p>고유 모델을 갖춘 전설 무기 27종, 맵마다 무작위로 붙는 옵션, 저마다 공격을 예고하는 수호자들.</p>
+      </article>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Classes ═══ -->
+<section class="sec sec-classes" id="classes">
+  <div class="wrap classes">
+    <div class="classes-left">
+      <h2>클래스</h2>
+      <div class="class-tabs" id="classTabs" role="tablist"></div>
+      <div class="class-info" id="classInfo">
+        <h3 id="className"></h3>
+        <p class="class-role" id="classRole"></p>
+        <p id="classDesc"></p>
+        <p class="class-passive"><b id="classPassiveName"></b> <span id="classPassiveDesc"></span></p>
+      </div>
+    </div>
+    <div class="classes-right">
+      <div class="class-stage frame">
+        <video id="classVideo" muted loop playsinline preload="none"></video>
+        <div class="class-stage-tag" id="classStageTag"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Mécaniques (reprend la section du site officiel) ═══ -->
+<section class="sec sec-stone" id="mecaniques">
+  <div class="wrap">
+    <p class="eyebrow center">매 판을 바꾸는 요소</p>
+    <h2 class="center">게임 시스템</h2>
+    <div class="meca-tabs" role="tablist">
+      <button class="meca-tab on" data-tab="runes" role="tab" aria-selected="true">룬과 문양</button>
+      <button class="meca-tab" data-tab="espace" role="tab" aria-selected="false">우주 탐사</button>
+      <button class="meca-tab" data-tab="glitch" role="tab" aria-selected="false">글리치 균열</button>
+      <button class="meca-tab" data-tab="terres" role="tab" aria-selected="false">방랑의 땅</button>
+      <button class="meca-tab" data-tab="classifie" role="tab" aria-selected="false">기밀</button>
+    </div>
+    <div class="meca-panel on" data-panel="runes" role="tabpanel">
+      <div class="meca">
+        <div class="meca-text">
+          <p>룬 각인은 네 슬롯에 장착한 화염, 냉기, 번개, 침식의 룬을 시전할 때마다 하나씩 바닥에 새깁니다.</p>
+          <p>서로 다른 원소의 문양 두 개가 겹치면 <strong>반응</strong>합니다:</p>
+          <ul class="ticks">
+            <li><span class="c-feu">화염</span> + <span class="c-froid">냉기</span>: 열 균열</li>
+            <li><span class="c-feu">화염</span> + <span class="c-foudre">번개</span>: 플라스마</li>
+            <li><span class="c-froid">냉기</span> + <span class="c-foudre">번개</span>: 초전도</li>
+            <li><span class="c-feu">화염</span> + <span class="c-erosion">침식</span>: 검은 불꽃</li>
+            <li><span class="c-froid">냉기</span> + <span class="c-erosion">침식</span>: 얼어붙은 괴사</li>
+            <li><span class="c-foudre">번개</span> + <span class="c-erosion">침식</span>: 공허의 아크</li>
+          </ul>
+          <p>파열의 언령은 모든 것을 폭발시킵니다. 모든 문양 쌍이 재사용 대기시간 없이 반응합니다.</p>
+        </div>
+        <div class="meca-media">
+          
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/graveur_1280.webp"><img src="../media/img/graveur_1280.webp" alt="바닥에 새겨진 네 문양" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_classe_1280.webp"><img src="../media/img/int_classe_1280.webp" alt="클래스 화면: 룬 슬롯과 반응" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="espace" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>맵에 블랙홀이 열릴 수 있습니다(캠페인 네 번째 지역부터, 방랑의 땅). 균열이 빌 때까지 외계 생물을 쏟아 낸 뒤, 안으로 붕괴하며 모든 전리품을 떨어뜨립니다.</p>
+          <ul class="ticks">
+            <li>침공을 끝낼 때마다 <strong>에너지 전지</strong>를 얻습니다.</li>
+            <li>첫 침공을 끝내면 <strong>우주비행사</strong>가 피난처에 정착합니다.</li>
+            <li><strong>탐사</strong>: 도약마다 전지 하나를 소비합니다. 외계 생물과 전리품을 강화하는 소행성, 선택이 따르는 만남, 마지막에 정복할 행성이 기다립니다.</li>
+            <li><strong>태양계</strong>: 정복한 행성을 위한 세 궤도, 영구 보너스, 행성 정렬.</li>
+            <li><strong>검은 별</strong>: 파편 세 개로 별을 삼키는 자 맵과 그곳의 전용 전설 아이템을 해금합니다.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/event_trou_noir.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" alt="탐사 맵" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" alt="태양계" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="glitch" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>맵에 글리치 균열이 나타날 수 있습니다(캠페인 세 번째 지역부터, 방랑의 땅). 안으로 들어가면 맵의 렌더링이 무너지며 수정해야 할 버그들로 가득 찹니다.</p>
+          <ul class="ticks">
+            <li><strong>글리치</strong>: 기본 균열.</li>
+            <li><strong>치명적</strong>: 훨씬 강한 버그, 글리치 아이템 확정 획득.</li>
+            <li><strong>불안정</strong>: 제한 시간 70초.</li>
+            <li><strong>재귀적</strong>: 네 심층을 지나면 오염된 커널이 나타납니다.</li>
+          </ul>
+          <p><strong>글리치 아이템</strong>에는 전용 옵션(복제, 널 포인터, 무한 루프 등)이 붙습니다. 커널의 전설 아이템은 착용한 글리치 아이템이 많을수록 강해집니다.</p>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/glitch_galion.mp4" poster="../media/clips/glitch_galion.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" alt="글리치 균열 내부" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" alt="해변의 재귀적 균열" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" alt="글리치 연구소" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="terres" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>캠페인을 완료하면 옥좌의 폭발로 흩어진 세계의 조각, 방랑의 땅이 열립니다. 무작위로 뽑힌 맵 다섯 개, 레벨 60부터 100까지 이어지는 다섯 악몽 난이도가 기다립니다.</p>
+          <ul class="ticks">
+            <li>맵을 열 때마다 옵션이 무작위로 정해집니다.</li>
+            <li>맵당 생명 여섯 개. 떠난 맵은 열린 채로 유지되며, 피난처의 복귀 포털로 돌아갈 수 있습니다.</li>
+            <li>땅을 정복해 <strong>대지의 나무</strong>를 채우세요. 밀도, 전리품, 리그를 강화합니다.</li>
+            <li>맵의 3분의 1 지점, 3분의 2 지점, 수호자 앞에 부활 체크포인트가 있습니다.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_foudre.mp4" poster="../media/clips/horde_foudre.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" alt="지도 탁자" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" alt="공중 성유물함" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+    <div class="meca-panel" data-panel="classifie" role="tabpanel" hidden>
+      <div class="meca">
+        <div class="meca-text">
+          <p>사무국은 세계의 법칙을 따르지 않는 이상 개체를 격리합니다. 일부 맵(캠페인 세 번째 지역부터, 방랑의 땅)에는 길 위에 기이한 징조가 기다립니다. 가까이 다가가면 이상 개체가 자신만의 공간으로 당신을 끌어들입니다.</p>
+          <ul class="ticks">
+            <li><strong>열 가지 이상 개체</strong>, 저마다 고유한 투기장과 규칙을 가집니다. 목격자, 제로 승강기, 창구 직원, 잠든 자, 숫자를 세는 아이 등.</li>
+            <li>승리할 때마다 해당 <strong>파일</strong>의 검열이 조금씩 해제됩니다.</li>
+            <li>파일을 완성하면 전용 전설 아이템인 <strong>이상 개체의 유물 제작</strong>이 가능해집니다.</li>
+            <li>피난처의 <strong>사무국</strong> 섬: 스미스 요원, 기록 보관소, 격리실, 인가 등급.</li>
+          </ul>
+        </div>
+        <div class="meca-media">
+          <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/classifie_anomalie.mp4" poster="../media/clips/event_breche.jpg"></video></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" alt="목격자의 박물관" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" alt="사무국 로비" loading="lazy"></button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+<div class="meca-loupe" id="mecaLoupe" hidden><img alt=""><button type="button" aria-label="닫기">×</button></div>
+
+<!-- ═══ Feuille de route ═══ -->
+<section class="sec sec-blood" id="route">
+  <div class="wrap">
+    <h2 class="center">로드맵</h2>
+    <p class="sub center">출시한 콘텐츠, 개발 중인 콘텐츠, 그리고 1.0까지의 여정.</p>
+    <div class="road">
+      <div class="road-col">
+        <h3><span class="chip done">출시 완료</span></h3>
+        <ul>
+          <li><b>0.14 지하묘지, 투기장, 친구</b> 새로 만든 모르트발 지하묘지, 피난처의 끝없는 투기장, 친구·채팅·귓속말, 레벨에 따라 해금되는 스킬.</li>
+          <li><b>0.13 온라인 피난처</b> 새로워진 고블린과 늑대, 부서지는 배경, 온라인 계정과 플레이어 간 경매장, 여섯 개의 새로운 언어.</li>
+          <li><b>0.12 대대적인 개편</b> 새로 제작한 배경과 몬스터, 고유 모델을 갖춘 전설 무기 27종.</li>
+          <li><b>0.11 파쇄자</b> 열 번째 클래스, 강과 함께 새로 만든 숲 가장자리.</li>
+        </ul>
+      </div>
+      <div class="road-col">
+        <h3><span class="chip now">진행 중</span></h3>
+        <ul>
+          <li><b>캠페인 균형 조정</b> 레벨 1부터 화산의 옥좌까지 진행 속도, 난이도, 전리품을 재조정합니다.</li>
+          <li><b>4막 재제작</b> 해저, 배경, 수호자.</li>
+          <li><b>완전한 튜토리얼</b></li>
+          <li><b>모든 화면에서 컨트롤러 지원</b> 실행부터 마지막 메뉴까지.</li>
+        </ul>
+        <h3><span class="chip next">다음 단계</span></h3>
+        <ul>
+          <li><b>트레일러</b></li>
+          <li><b>Steam 페이지</b> 및 찜 목록.</li>
+          <li><b>Steam Deck</b></li>
+        </ul>
+      </div>
+      <div class="road-col">
+        <h3><span class="chip later">1.0 목표</span></h3>
+        <ul>
+          <li><b>엔드게임 맵</b> 전리품으로 얻는 맵과 맵을 가공하는 화폐인 재.</li>
+          <li><b>새로운 리그 두 가지</b>와 최상위 보스.</li>
+          <li><b>Steam 축제 데모</b> 이후 Discord에서 오픈 베타.</li>
+        </ul>
+        <h3><span class="chip after">1.0 이후</span></h3>
+        <ul>
+          <li><b>시즌</b> 계정 및 순위표.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="divider" aria-hidden="true"><span>✦</span></div>
+</section>
+
+<!-- ═══ Télécharger ═══ -->
+<section class="sec dl" id="telecharger">
+  <video class="dl-video lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/espace_asteroide.jpg"></video>
+  <div class="dl-veil"></div>
+  <div class="wrap dl-inner">
+    <div class="logo logo-sm" aria-hidden="true"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A"><span>SHFALL</span></div>
+    <h2>무료. 오프라인. 지금 바로.</h2>
+    <p>버전 0.14.1, Windows 10/11 64비트. 게임 콘텐츠(약 5GB)는 처음 실행할 때 다운로드되며, 이후에는 게임이 알아서 업데이트됩니다.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://dl.play-ashfall.com/v0.14.1/Ashfall.exe" data-dl="exe">Ashfall.exe 다운로드</a>
+      <a class="btn btn-dark" href="https://discord.gg/RsNAycH7mZ">Discord 참여 <span class="arr">↗</span></a>
+    </div>
+    <ul class="specs">
+      <li>Vulkan 지원 그래픽 카드(GTX 900 이상)</li>
+      <li>RAM 8GB, 디스크 공간 6GB</li>
+      <li>키보드와 마우스 또는 컨트롤러</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ═══ Pied de page : repris de la version 2 (Last Epoch) ═══ -->
+<div class="le">
+<footer class="pied">
+  <div class="pied-lueur" aria-hidden="true"></div>
+  <div class="cadre pied-cols">
+    <div class="pied-marque">
+      <a class="nav-logo" href="#"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+      <p>Windows용 무료 판타지 핵 앤 슬래시.</p>
+    </div>
+    <div><h4>플레이</h4><a href="#telecharger">다운로드</a><a href="news/0-14-0.html">새로운 소식</a><a href="#route">로드맵</a></div>
+    <div><h4>알아보기</h4><a href="#classes">클래스</a><a href="createur.html">빌드 플래너</a><a href="wiki.html">Wiki</a></div>
+    <div><h4>커뮤니티</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.instagram.com/ashfallgames/">Instagram</a><a href="https://www.tiktok.com/@ashfallgame">TikTok</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
+    <div><h4>기타</h4><a href="news/index.html">변경 내역</a><a href="https://play-ashfall.com/confidentialite.html">개인정보 처리방침</a></div>
+  </div>
+  <div class="pied-mot" aria-hidden="true">
+    <div class="pm-calque pm-fond"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+    <div class="pm-calque pm-contour"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+    <div class="pm-calque pm-reflet"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>
+  </div>
+  <svg class="pied-filtres" width="0" height="0" aria-hidden="true" focusable="false">
+    <filter id="pied-contour-lettres" x="-2%" y="-5%" width="104%" height="110%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.3" result="epaissi"/>
+      <feComposite in="epaissi" in2="SourceAlpha" operator="out" result="anneau"/>
+      <feFlood flood-color="#ffd27a"/>
+      <feComposite in2="anneau" operator="in"/>
+    </filter>
+  </svg>
+  <p class="pied-bas">Ashfall · 버전 0.14.1</p>
+</footer>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

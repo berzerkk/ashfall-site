@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it" data-root="../" data-page="wiki.html">
+<head>
+<meta charset="utf-8">
+<script src="../js/langue.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki — Ashfall</title>
+<meta name="description" content="Wiki di Ashfall: abilità, supporti, classi, oggetti, leggendari, affissi, mostri, zone e meccaniche, tratti dai dati del gioco.">
+<!--partage-->
+<meta property="og:title" content="Wiki — Ashfall">
+<meta property="og:site_name" content="Ashfall">
+<meta property="og:description" content="Wiki di Ashfall: abilità, supporti, classi, oggetti, leggendari, affissi, mostri, zone e meccaniche, tratti dai dati del gioco.">
+<meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://play-ashfall.com/it/wiki.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/wiki.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/wiki.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/wiki.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/wiki.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/wiki.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/wiki.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/wiki.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/wiki.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/wiki.html">
+<!--/partage-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/entete-pied.css">
+<link rel="stylesheet" href="../css/wiki.css">
+<link rel="icon" href="../media/logo/ashfall-logo-dore.svg" type="image/svg+xml">
+</head>
+<body class="page-wiki">
+
+<!-- ═══ Navigation du site (même bandeau que l'accueil) ═══ -->
+<div class="le">
+<header class="nav colle" id="nav">
+  <nav class="nav-g">
+    <a href="index.html#actus">Notizie</a>
+    <a href="index.html#classes">Classi</a>
+    <a href="index.html#monde">Mondo</a>
+    <a href="index.html#mecaniques">Meccaniche</a>
+    <a href="index.html#route">Tabella di marcia</a>
+  </nav>
+  <a class="nav-logo" href="index.html" aria-label="Ashfall, retour à l'accueil"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+  <nav class="nav-d">
+    <a href="wiki.html" aria-current="page" class="actif">Wiki</a>
+    <a href="createur.html" title="Pianificatore di build">Build</a>
+    <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
+    <div data-langue></div>
+    <a class="btn btn-petit" href="index.html#telecharger">Gioca gratis</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+</header>
+</div>
+
+<!-- ═══ Wiki ═══ -->
+<div class="wk" id="wk">
+  <div class="wk-barre">
+    <button type="button" class="wk-menu" id="wk-menu" aria-expanded="false" aria-controls="wk-side"><span class="ham" aria-hidden="true"></span>Sezioni</button>
+    <a class="wk-marque" href="#/">Wiki</a>
+    <div class="wk-cherche">
+      <label class="sr" for="wk-q">Cerca nella wiki</label>
+      <input id="wk-q" type="search" placeholder="Cerca un'abilità, un oggetto, un mostro…" autocomplete="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="wk-sug">
+      <kbd class="wk-raccourci" aria-hidden="true">/</kbd>
+      <div class="wk-sug" id="wk-sug" role="listbox" aria-label="Suggerimenti" hidden></div>
+    </div>
+    <span class="wk-v" id="wk-v" title="Versione dei dati del gioco">v0.14.1</span>
+  </div>
+  <div class="wk-cadre">
+    <nav class="wk-side" id="wk-side" aria-label="Sezioni della wiki"></nav>
+    <main class="wk-main" id="wk-app" tabindex="-1">
+      <div class="wk-charge" role="status"><span class="roue" aria-hidden="true"></span>Caricamento dei dati del gioco…</div>
+      <noscript><p class="wk-noscript">La wiki ha bisogno di JavaScript per mostrare i dati del gioco.</p></noscript>
+    </main>
+  </div>
+</div>
+
+<!-- ═══ Pied de page (même que l'accueil) ═══ -->
+<div class="le">
+<footer class="pied">
+  <div class="cadre pied-cols">
+    <div class="pied-marque">
+      <a class="nav-logo" href="index.html"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
+      <p>Hack'n'slash fantasy gratuito per Windows.</p>
+    </div>
+    <div><h4>Gioca</h4><a href="index.html#telecharger">Scarica</a><a href="news/0-14-0.html">Novità</a><a href="index.html#route">Tabella di marcia</a></div>
+    <div><h4>Impara</h4><a href="index.html#classes">Classi</a><a href="createur.html">Pianificatore di build</a><a href="wiki.html">Wiki</a></div>
+    <div><h4>Community</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.instagram.com/ashfallgames/">Instagram</a><a href="https://www.tiktok.com/@ashfallgame">TikTok</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
+    <div><h4>Altro</h4><a href="news/index.html">Registro delle modifiche</a><a href="https://play-ashfall.com/confidentialite.html">Privacy</a></div>
+  </div>
+  <p class="pied-bas">Ashfall · Wiki · Dati del gioco 0.14.1</p>
+</footer>
+</div>
+
+<div class="wk-tt" id="wk-tt" role="tooltip" hidden></div>
+
+<script src="../js/wiki-donnees.js"></script>
+<script src="../js/wiki-rendu.js"></script>
+<script src="../js/wiki.js"></script>
+</body>
+</html>
