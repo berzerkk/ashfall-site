@@ -75,10 +75,8 @@
   function rendreMenu() {
     side.innerHTML = '<a class="side-acc" href="#/">' + T("accueilWiki") + "</a>" + DB.groupes.map(function (g) {
       return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + DB.visibles(g.id).map(function (s) {
-        // pages des déblocages, sous Compétences et Supports (comme le wiki)
-        var plus = s.k === "competences" ? '<a href="#/deblocages" data-k="deblocages" class="side-sous"><span>' + esc(T("deblocagesTitre")) + "</span></a>" :
-          s.k === "supports" ? '<a href="#/deblocage-supports" data-k="deblocage-supports" class="side-sous"><span>' + esc(T("debSupportsTitre")) + "</span></a>" :
-          s.k === "zones" ? '<a href="#/progression" data-k="progression" class="side-sous"><span>' + esc(T("progTitre")) + "</span></a>" : "";
+        // pages de synthèse (déblocages, progression) : entrées ordinaires, juste après leur rubrique
+        var plus = R.annexes(s.k).map(function (x) { return '<a href="#/' + x.k + '" data-k="' + x.k + '"><span>' + esc(x.nom) + "</span><b>" + (x.n != null ? x.n : "") + "</b></a>"; }).join("");
         return '<a href="#/' + s.k + '" data-k="' + s.k + '"><span>' + esc(s.nom) + "</span><b>" + DB.sec[s.k].list.length + "</b></a>" + plus;
       }).join("") + "</div>";
     }).join("");

@@ -386,31 +386,35 @@ a.wi-agrandir:hover .wi { border-color: var(--gold); box-shadow: 0 0 18px rgba(2
 .wt tr.ligne-lien:hover td { background: rgba(232, 176, 74, 0.07); }
 .wt tr.ligne-lien:hover td:nth-child(2) a { color: var(--gold2); }
 
-/* déblocages (comme le wiki) : sous-liens du menu, tableau compétences × classes, paliers des supports */
-.wk-side a.side-sous { padding-left: 22px; font-size: 13px; color: var(--w-dim); }
-.wt-deblocages td:first-child { white-space: nowrap; }
+/* déblocages (comme le wiki) : tableau compétences × classes, paliers des supports */
+.wt-deblocages td:nth-child(2) { white-space: nowrap; }
 .deb-cl { display: inline-block; line-height: 0; }
+.deb-cl:hover .wi { border-color: var(--gold); }
 .wt-deblocages td.num, .wt-deblocages th.num { text-align: center; }
-.deb-excl { color: #8ad6b8; font-weight: 600; }
+.deb-excl { color: var(--gold2); font-weight: 700; }
 td.deb-non { color: var(--w-faible); }
-.deb-sup { display: flex; flex-wrap: wrap; gap: 6px 14px; }
-.wt-deb-sup td:first-child { white-space: nowrap; }
+.deb-sup { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.wt-deb-sup td:first-child { white-space: nowrap; font-weight: 700; color: var(--gold); }
 
-/* zones : présence en campagne et vue du Codex */
-.zone-campaign { color: #8ad6b8; }
-.zone-endgame, .zone-wip { color: #d1b386; }
-.zone-unused { color: #e88; }
-.zone-vue { display: block; max-width: 520px; }
-.zone-vue img { display: block; max-width: 100%; max-height: 720px; width: auto; height: auto; border: 1px solid var(--trait, #3a3326); border-radius: 6px; }
+/* zones : présence en campagne (pastille), vue du Codex dans un cadre comme les schémas, agrandie au clic */
+.pastille.zone-campaign { background: var(--gold); }
+.pastille.zone-endgame { background: var(--froid); }
+.pastille.zone-wip { background: var(--ember); }
+.pastille.zone-unused { background: var(--w-faible); }
+.zone-vue { display: inline-block; max-width: 100%; padding: 6px; cursor: zoom-in; background: radial-gradient(ellipse 70% 60% at 50% 40%, #121419, #0a0b0e); border: 1px solid var(--w-trait); border-radius: 3px; transition: border-color .2s, box-shadow .2s; }
+.zone-vue:hover { border-color: var(--gold); box-shadow: 0 0 18px rgba(255, 140, 50, 0.25); }
+.zone-vue img { display: block; max-width: 100%; max-height: 640px; width: auto; height: auto; border-radius: 2px; }
 
-/* progression : graphiques SVG (comme la page Progression du wiki local) */
-.graphes { display: grid; gap: 18px; margin-top: 8px; }
-.graphe { margin: 0; padding: 14px 16px 10px; background: var(--w-pan); border: 1px solid var(--w-trait); border-radius: 8px; }
-.graphe figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; font-size: 14px; color: var(--w-txt); }
-.graphe .g-leg { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; }
-.graphe .note { margin: 4px 0 0; }
-.graphe svg { display: block; width: 100%; height: auto; margin-top: 6px; }
-.graphe .g-grille { stroke: rgba(255, 255, 255, 0.09); }
-.graphe .g-txt { fill: var(--w-faible); font-size: 10px; font-family: inherit; }
-.graphe .g-survol { fill: #000; fill-opacity: 0; pointer-events: all; }
-.graphe .g-survol:hover { fill: #fff; fill-opacity: 0.05; }
+/* progression : une section par graphique (titre comme les fiches), tracé dans un cadre comme les schémas */
+.wl-progression .wb .note { margin: 0 0 8px; max-width: 78ch; }
+.g-leg { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0 0 8px; font-size: 13px; color: #cfc9bd; }
+.g-leg .pastille.tirets { border-radius: 0; height: 3px; width: 14px; vertical-align: 3px; box-shadow: none; }
+.graphe { background: radial-gradient(ellipse 70% 60% at 50% 40%, #121419, #0a0b0e); border: 1px solid var(--w-trait); border-radius: 3px; padding: 6px; overflow-x: auto; }
+.graphe svg { display: block; width: 100%; height: auto; min-width: 560px; }
+.graphe .g-grille { stroke: #1f2127; }
+.graphe .g-txt { fill: var(--w-dim); font: 600 10px "Segoe UI", system-ui, sans-serif; }
+.graphe .g-survol { fill: var(--gold); fill-opacity: 0; pointer-events: all; }
+.graphe .g-survol:hover, .graphe g:hover > .g-survol { fill-opacity: 0.07; }
+/* icônes des classes en en-tête : taille fixe (le tableau défile plutôt que de les écraser) */
+.wt-deblocages .deb-cl .wi { max-width: none; }
+@media (max-width: 600px) { .wt-deblocages .deb-cl .wi { width: 26px; height: 26px; } }

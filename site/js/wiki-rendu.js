@@ -606,7 +606,7 @@
 
   // Tracé d'une zone (données du wiki) : présence en campagne, niveaux qui l'utilisent, vue du Codex
   R.statutZone = function (e) {
-    return e.zst ? '<span class="zone-' + esc(e.zst) + '">' + esc(T("zEtat_" + e.zst)) + "</span>" : "";
+    return e.zst ? '<span class="pastille zone-' + esc(e.zst) + '"></span>' + esc(T("zEtat_" + e.zst)) : "";
   };
   R.blocZone = function (e) {
     var zz = e.c && e.c.zone, h = "";
@@ -1175,6 +1175,13 @@
   };
 
   /* ── Accueil ─────────────────────────────────────────────────────────── */
+  // Pages de synthèse (comme le wiki local), rangées juste après leur rubrique dans le menu et sur l'accueil
+  R.annexes = function (k) {
+    var l = k === "competences" ? [{ k: "deblocages", nom: T("deblocagesTitre"), n: DB.sec.competences.list.filter(function (e) { return e.c && e.c.deblocage; }).length }] :
+      k === "supports" ? [{ k: "deblocage-supports", nom: T("debSupportsTitre"), n: DB.sec.supports.list.filter(function (e) { return e.c && e.c.niveauSupport != null; }).length }] :
+      k === "zones" ? [{ k: "progression", nom: T("progTitre"), n: null }] : [];
+    return l.filter(function (a) { return a.n !== 0; });
+  };
   R.accueil = function () {
     var v = esc(DB.version), vn = String(DB.version).split("."), notes = "news/" + esc(vn[0] + "-" + vn[1]) + "-0.html" + (vn[2] && vn[2] !== "0" ? "#v" + esc(vn.join("-")) : "");
     var h = '<article class="accueil">' +
@@ -1188,7 +1195,10 @@
       var ss = DB.visibles(g.id);
       return '<section class="acc-g' + (g.id === "autres" ? " discret" : "") + '"><h2>' + esc(g.nom) + '</h2><p class="note">' + esc(g.desc) + "</p><ul>" + ss.map(function (s) {
         var ex = DB.sec[s.k].list.filter(function (e) { return e.ico; })[0];
-        return '<li><a href="#/' + s.k + '">' + (ex ? ico(ex, "xs") : '<span class="wi wi-xs wi-vide">' + esc(s.nom.charAt(0)) + "</span>") + '<span class="t">' + esc(s.nom) + '</span><span class="n">/' + nb(DB.sec[s.k].list.length) + "</span></a></li>";
+        return '<li><a href="#/' + s.k + '">' + (ex ? ico(ex, "xs") : '<span class="wi wi-xs wi-vide">' + esc(s.nom.charAt(0)) + "</span>") + '<span class="t">' + esc(s.nom) + '</span><span class="n">/' + nb(DB.sec[s.k].list.length) + "</span></a></li>" +
+          R.annexes(s.k).map(function (a) {
+            return '<li><a href="#/' + a.k + '"><span class="wi wi-xs wi-vide">' + esc(a.nom.charAt(0)) + '</span><span class="t">' + esc(a.nom) + "</span>" + (a.n != null ? '<span class="n">/' + nb(a.n) + "</span>" : "") + "</a></li>";
+          }).join("");
       }).join("") + "</ul></section>";
     }).join("") + "</div>";
     h += "</article>";
@@ -1215,9 +1225,9 @@
       '<a class="chip' + (choix ? "" : " on") + '" href="#/deblocages">' + esc(T("toutesClasses")) + "</a>" +
       classes.map(function (c) { return '<a class="chip' + (choix === c.id ? " on" : "") + '" href="#/deblocages?classe=' + encodeURIComponent(c.id) + '">' + esc(c.nom) + "</a>"; }).join("") + "</div></div>";
     h += '<p class="wl-stat"><span class="deb-excl">' + esc(T("debExclusif")) + "</span> · " + esc(T("debIndispo")) + "</p>";
-    h += '<div class="tdefil"><table class="wt wt-deblocages"><thead><tr><th>' + esc(T("competence")) + "</th>" + (choix ? "" : '<th class="num">' + esc(T("debStandard")) + "</th>") +
+    h += '<div class="tdefil"><table class="wt wt-deblocages"><thead><tr><th class="c-ico"></th><th>' + esc(T("competence")) + "</th>" + (choix ? "" : '<th class="num">' + esc(T("debStandard")) + "</th>") +
       cols.map(function (c) { return '<th class="num">' + (choix ? lien(c, { ico: true, ref: false }) : '<a class="deb-cl" href="' + href(c) + '" title="' + esc(c.nom) + '" aria-label="' + esc(c.nom) + '">' + ico(c, "s") + "</a>") + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      comp.map(function (e) { return "<tr><td>" + lien(e, { ico: true, ref: false }) + "</td>" + (choix ? "" : cell(e, null)) + cols.map(function (c) { return cell(e, c); }).join("") + "</tr>"; }).join("") +
+      comp.map(function (e) { return '<tr><td class="c-ico">' + ico(e, "s") + "</td><td>" + lien(e, { ref: false }) + "</td>" + (choix ? "" : cell(e, null)) + cols.map(function (c) { return cell(e, c); }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div></article>";
     return h;
   };
@@ -1240,7 +1250,7 @@
   var ROM = ["", "I", "II", "III", "IV", "V", "VI", "VII"];
   function kfmt(v) { return v >= 1e6 ? nb(v / 1e6, 1) + "M" : v >= 1000 ? nb(v / 1000, v >= 10000 ? 0 : 1) + "k" : nb(v, v < 10 ? 1 : 0); }
   function figure(titre, note, svg, leg) {
-    return '<figure class="graphe"><figcaption><b>' + esc(titre) + "</b>" + (leg || "") + "</figcaption>" + (note ? '<p class="note">' + esc(note) + "</p>" : "") + svg + "</figure>";
+    return bloc(esc(titre), (note ? '<p class="note">' + esc(note) + "</p>" : "") + (leg || "") + '<div class="graphe">' + svg + "</div>");
   }
   function deuxPoints() { return /^fr/.test(WK.locale) ? " : " : ": "; }
   // courbes : series = [{ nom, c (couleur), tirets, points: [{ x, y, tip, nom (titre de l'infobulle), tick (repère sous l'axe) }] }]
@@ -1273,7 +1283,7 @@
     var dp = deuxPoints(), survol = src.map(function (p, i) {
       return "<rect " + bande(i) + ' class="g-survol"><title>' + esc((p.nom || String(p.x)) + "\n" + series.map(function (s) { var q = s.points[i]; return s.nom + dp + (q ? (q.tip || o.fmt(q.y)) : "—"); }).join("\n")) + "</title></rect>";
     }).join("");
-    var leg = series.length > 1 ? ' <span class="g-leg">' + series.map(function (s) { return '<span style="color:' + s.c + '">■ ' + esc(s.nom) + "</span>"; }).join(" ") + "</span>" : "";
+    var leg = series.length > 1 ? '<p class="g-leg">' + series.map(function (s) { return '<span><span class="pastille' + (s.tirets ? " tirets" : "") + '" style="background:' + s.c + '"></span>' + esc(s.nom) + "</span>"; }).join("") + "</p>" : "";
     return figure(o.titre, o.note, '<svg viewBox="0 0 ' + o.w + " " + o.h + '" role="img" aria-label="' + esc(o.titre) + '">' + fonds + grille + lignes + ticks + survol + "</svg>", leg);
   }
   // barres : items = [{ y, c, tip, tick }]
@@ -1305,8 +1315,8 @@
     var out = [];
     // 1. Niveau du héros et des zones
     out.push(courbes([
-      serie(T("sNivZones"), "#ff7a7a", function (s) { return s.zl; }, function (v) { return nb(v, 0); }),
-      serie(T("sNivHeros"), "#e8c46a", function (s) { return s.f; }, function (v, s) { return nb(s.b, 0) + " → " + nb(Math.floor(v), 0); })
+      serie(T("sNivZones"), "#ff7a3a", function (s) { return s.zl; }, function (v) { return nb(v, 0); }),
+      serie(T("sNivHeros"), "#ffd27a", function (s) { return s.f; }, function (v, s) { return nb(s.b, 0) + " → " + nb(Math.floor(v), 0); })
     ], { titre: T("gZones"), note: T("gZonesNote"), fmt: function (v) { return nb(v, 0); }, fonds: fonds }));
     // 2. Niveaux gagnés par zone
     out.push(barres(sim.map(function (s, i) {
@@ -1314,39 +1324,39 @@
       return { y: Math.max(0.01, g), c: ACTES_C[s.a] || "#888", tick: zp[i].tick, tip: zp[i].nom + "\n" + T("pGagnes", { n: nb(g, 2), xp: kfmt(s.xp) }) };
     }), { titre: T("gGagnes"), note: T("gGagnesNote") }));
     // 3. XP requise par niveau (log)
-    out.push(courbes([{ nom: T("sXp"), c: "#e8c46a", points: P.xp.map(function (v, i) { return { x: i + 1, y: v, nom: T("niveauN", { n: i + 1 }), tip: nb(v, 0) }; }) }],
+    out.push(courbes([{ nom: T("sXp"), c: "#e8b04a", points: P.xp.map(function (v, i) { return { x: i + 1, y: v, nom: T("niveauN", { n: i + 1 }), tip: nb(v, 0) }; }) }],
       { titre: T("gXp"), note: T("gXpNote"), log: true }));
     // 4. PV, dégâts par seconde, vitesse moyens des monstres par zone
-    out.push(courbes([serie(T("sPv"), "#ff7a7a", function (s) { return s.pv; }, kfmt)], { titre: T("gPv"), log: true, fonds: fonds }));
-    out.push(courbes([serie(T("sDps"), "#7f9cff", function (s) { return s.dps; }, function (v) { return nb(v, 1); })], { titre: T("gDps"), log: true, fonds: fonds }));
-    out.push(courbes([serie(T("sVit"), "#7fd44a", function (s) { return s.v; }, function (v) { return nb(v, 0); })], { titre: T("gVit"), fonds: fonds, fmt: function (v) { return nb(v, 0); } }));
+    out.push(courbes([serie(T("sPv"), "#ff6a5a", function (s) { return s.pv; }, kfmt)], { titre: T("gPv"), log: true, fonds: fonds }));
+    out.push(courbes([serie(T("sDps"), "#ff8a4c", function (s) { return s.dps; }, function (v) { return nb(v, 1); })], { titre: T("gDps"), log: true, fonds: fonds }));
+    out.push(courbes([serie(T("sVit"), "#7fd0ff", function (s) { return s.v; }, function (v) { return nb(v, 0); })], { titre: T("gVit"), fonds: fonds, fmt: function (v) { return nb(v, 0); } }));
     // 5. Taille des groupes et chance de groupe d'élite selon le niveau de zone
     var niv = function (f, tip) { return P.niveaux.map(function (l) { return { x: l.n, y: f(l), nom: T("niveauN", { n: l.n }), tip: tip(f(l)) }; }); };
-    out.push(courbes([{ nom: T("sGroupes"), c: "#e8c46a", points: niv(function (l) { return l.dens; }, function (v) { return nb(v, 2); }) }],
+    out.push(courbes([{ nom: T("sGroupes"), c: "#e8b04a", points: niv(function (l) { return l.dens; }, function (v) { return nb(v, 2); }) }],
       { titre: T("gGroupes"), fmt: function (v) { return nb(v, 1); } }));
     out.push(courbes([
-      { nom: T("sMagique"), c: "#6aa8ff", points: niv(function (l) { return l.magic; }, function (v) { return pct(v); }) },
-      { nom: T("sRare"), c: "#ffd84a", points: niv(function (l) { return l.rare; }, function (v) { return pct(v); }) }
+      { nom: T("sMagique"), c: "#7fb2ff", points: niv(function (l) { return l.magic; }, function (v) { return pct(v); }) },
+      { nom: T("sRare"), c: "#ffe066", points: niv(function (l) { return l.rare; }, function (v) { return pct(v); }) }
     ], { titre: T("gElite"), fmt: function (v) { return pct(v, 0); } }));
     // 6. PV de base des monstres : données brutes et PV resserrés
     var mn = function (id) { var m = DB.sec.monstres.byId[id]; return m ? m.nom : id; };
     out.push(courbes([
-      { nom: T("sPvDonnees"), c: "#ffffff80", tirets: true, points: P.pv.map(function (m) { return { x: m[0], y: m[1], nom: mn(m[0]), tip: nb(m[1], 0) }; }) },
-      { nom: T("sPvEffectifs"), c: "#ff7a7a", points: P.pv.map(function (m) { return { x: m[0], y: m[2], tip: nb(m[2], 1) }; }) }
+      { nom: T("sPvDonnees"), c: "#9c968b", tirets: true, points: P.pv.map(function (m) { return { x: m[0], y: m[1], nom: mn(m[0]), tip: nb(m[1], 0) }; }) },
+      { nom: T("sPvEffectifs"), c: "#ff6a5a", points: P.pv.map(function (m) { return { x: m[0], y: m[2], tip: nb(m[2], 1) }; }) }
     ], { titre: T("gPvBase"), note: T("gPvBaseNote"), fmt: function (v) { return nb(v, 0); }, sansX: true }));
     // 7. Paliers de difficulté : butin et monstres
     var pal = function (f) { return P.paliers.map(function (t) { return { x: palier(t.id), y: f(t) }; }); };
     out.push(courbes([
-      { nom: T("sQuantite"), c: "#7fd44a", points: pal(function (t) { return t.qty; }) },
-      { nom: T("sRarete"), c: "#ffd84a", points: pal(function (t) { return t.mf; }) },
-      { nom: T("sPv100"), c: "#ff7a7a", tirets: true, points: pal(function (t) { return t.hp * 100; }) },
-      { nom: T("sDeg100"), c: "#7f9cff", tirets: true, points: pal(function (t) { return t.dmg * 100; }) }
+      { nom: T("sQuantite"), c: "#e8b04a", points: pal(function (t) { return t.qty; }) },
+      { nom: T("sRarete"), c: "#7fb2ff", points: pal(function (t) { return t.mf; }) },
+      { nom: T("sPv100"), c: "#ff6a5a", tirets: true, points: pal(function (t) { return t.hp * 100; }) },
+      { nom: T("sDeg100"), c: "#ff8a4c", tirets: true, points: pal(function (t) { return t.dmg * 100; }) }
     ], { titre: T("gPaliers"), fmt: function (v) { return nb(v, 0); } }));
     // 8. Répétitions (Écho Arcanique, Frappe Multiple)
     var sn = function (id, d) { var s = DB.sec.supports.byId[id]; return s ? s.nom : d; };
-    out.push(courbes([{ nom: T("sRep"), c: "#c58aff", points: P.rep.map(function (r) { return { x: pct(r[0], 0), y: r[1], tip: T("pRep", { n: nb(r[1], 2) }) }; }) }],
+    out.push(courbes([{ nom: T("sRep"), c: "#c48cff", points: P.rep.map(function (r) { return { x: pct(r[0], 0), y: r[1], tip: T("pRep", { n: nb(r[1], 2) }) }; }) }],
       { titre: T("gRep", { a: sn("echo", "Echo"), b: sn("multiStrike", "Multistrike") }), note: T("gRepNote"), fmt: function (v) { return "×" + nb(v, 1); } }));
-    return h + '<div class="graphes">' + out.join("") + "</div></article>";
+    return h + out.join("") + "</article>";
   };
 
   /* ── Résultats de recherche (page) ───────────────────────────────────── */
