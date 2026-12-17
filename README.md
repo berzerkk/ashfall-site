@@ -47,6 +47,14 @@ Repris de l'ancien site pour ne rien casser :
 - Lien de téléchargement (`data-dl="exe"`) relu dans `latest.json` par `js/main.js` ; le lien écrit reste en repli.
 - `confidentialite.html` (français + anglais).
 
+## Mettre le wiki à jour avec le jeu (sans nouvelle version)
+
+`bash outils/donnees-du-jeu.sh` : exporte le wiki (`ashfall-wiki`), les données du créateur (Godot, 8 langues), puis
+`npm run tout`. Il lit l'état actuel du jeu, modifications non commitées comprises. Ce qui en dépend : fiches du wiki,
+créateur de build, textes et icônes des classes de l'accueil (bloc `CLASSES` de `js/main.js`, réécrit à chaque fois).
+Rubriques vides (retirées du wiki) masquées ; pages « Déblocages par classe » et « Déblocage des supports » ; zones :
+présence en campagne, plans utilisés et vue du Codex.
+
 ## Mettre à jour pour une nouvelle version du jeu
 
 D'abord, côté jeu, régénérer les données de `ashfall-godot/site` (`docs/publication.md` du jeu). Elles sont seulement lues ici.

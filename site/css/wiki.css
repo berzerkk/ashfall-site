@@ -95,7 +95,7 @@ a.auto { color: #f0d9a5; border-bottom: 1px dotted rgba(240, 217, 165, 0.45); }
 a.ln-stat, span.ln-stat { color: #a9c7ff; }
 a.ln-stat:hover { color: #cfe0ff; text-decoration: underline dotted; }
 a.lien-fl { font-size: 14px; }
-.leg.t1 { color: #ff6a5a; } .leg.t2 { color: #ffa040; } .leg.t3 { color: #e2c37a; } .leg.t4 { color: #c4c4c4; }
+.leg.t0 { color: #ff7fe4; } .leg.t1 { color: #ff6a5a; } .leg.t2 { color: #ffa040; } .leg.t3 { color: #e2c37a; } .leg.t4 { color: #c4c4c4; }
 
 /* ── Icônes ── */
 .wi { display: inline-block; flex: none; object-fit: contain; background: radial-gradient(circle at 50% 40%, #1d1f25, #0e0f12); border: 1px solid #2c2e36; border-radius: 4px; vertical-align: middle; }
@@ -127,7 +127,7 @@ a.lien-fl { font-size: 14px; }
 .cat { font-size: 12px; font-weight: 600; }
 .cat-normal { color: #c9c3b6; } .cat-special { color: #7fb2ff; } .cat-ultimate { color: #e59bff; }
 .chip-t { font-weight: 700; }
-.chip-t.t1, .chip.t1 { color: #ff6a5a; } .chip-t.t2, .chip.t2 { color: #ffa040; } .chip-t.t3, .chip.t3 { color: #e2c37a; } .chip-t.t4, .chip.t4 { color: #c4c4c4; }
+.chip-t.t0, .chip.t0 { color: #ff7fe4; } .chip-t.t1, .chip.t1 { color: #ff6a5a; } .chip-t.t2, .chip.t2 { color: #ffa040; } .chip-t.t3, .chip.t3 { color: #e2c37a; } .chip-t.t4, .chip.t4 { color: #c4c4c4; }
 
 /* ── Tableaux ── */
 .tdefil { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--w-trait); border-radius: 3px; background: var(--w-pan); }
@@ -189,7 +189,7 @@ details.tech { margin-top: 26px; font-size: 14px; color: var(--w-dim); }
 .ib { display: grid; grid-template-columns: auto 1fr; gap: 7px 14px; margin: 0; font-size: 14px; }
 .ib dt { color: var(--w-dim); font-size: 12.5px; padding-top: 2px; }
 .ib dd { margin: 0; color: var(--w-txt); min-width: 0; overflow-wrap: anywhere; }
-.ib dd .chip { margin-bottom: 3px; }
+.ib dd .chip { margin-bottom: 3px; white-space: normal; max-width: 100%; }
 .wb { margin-top: 28px; }
 .stats { list-style: none; padding: 0; margin: 0 0 6px; }
 .stats li { padding: 1px 0; }
@@ -385,3 +385,20 @@ a.wi-agrandir:hover .wi { border-color: var(--gold); box-shadow: 0 0 18px rgba(2
 .wt tr.ligne-lien { cursor: pointer; }
 .wt tr.ligne-lien:hover td { background: rgba(232, 176, 74, 0.07); }
 .wt tr.ligne-lien:hover td:nth-child(2) a { color: var(--gold2); }
+
+/* déblocages (comme le wiki) : sous-liens du menu, tableau compétences × classes, paliers des supports */
+.wk-side a.side-sous { padding-left: 22px; font-size: 13px; color: var(--w-dim); }
+.wt-deblocages td:first-child { white-space: nowrap; }
+.deb-cl { display: inline-block; line-height: 0; }
+.wt-deblocages td.num, .wt-deblocages th.num { text-align: center; }
+.deb-excl { color: #8ad6b8; font-weight: 600; }
+td.deb-non { color: var(--w-faible); }
+.deb-sup { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+.wt-deb-sup td:first-child { white-space: nowrap; }
+
+/* zones : présence en campagne et vue du Codex */
+.zone-campaign { color: #8ad6b8; }
+.zone-endgame, .zone-wip { color: #d1b386; }
+.zone-unused { color: #e88; }
+.zone-vue { display: block; max-width: 520px; }
+.zone-vue img { display: block; max-width: 100%; max-height: 720px; width: auto; height: auto; border: 1px solid var(--trait, #3a3326); border-radius: 6px; }

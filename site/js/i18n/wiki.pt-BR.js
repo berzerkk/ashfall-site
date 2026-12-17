@@ -187,7 +187,30 @@
       synonymes: "Sinônimos", voirAussi: "Veja também", nCompTag: { one: "{n} habilidade com a etiqueta {tag}", other: "{n} habilidades com a etiqueta {tag}" },
       echelle: "Escala", lumiere: "Luz", fichier: "Arquivo", noteDecor: "Elemento de cenário 3D referenciado pelos mapas do jogo.",
       poidsButin: "Peso de saque", utiliseForge: "Usado pela forja", operationForge: "Operação de forja",
-      aucuneUtilisation: "Nenhum uso encontrado nos dados."
+      aucuneUtilisation: "Nenhum uso encontrado nos dados.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Campanha",
+      zEtat_campaign: "Sim",
+      zEtat_endgame: "Não — só Terras Errantes",
+      zEtat_wip: "Não — em construção",
+      zEtat_unused: "Não — traçado não usado",
+      zUsage_campaign: "Campanha",
+      zUsage_endgame: "Terras Errantes",
+      zUsage_wip: "Em construção",
+      zUtilisePar: "Usada por",
+      zMode: "Modo",
+      zVue: "Traçado (vista do Códice)",
+      zTraces: "Traçados usados",
+      deblocagesTitre: "Desbloqueios por classe",
+      deblocagesIntro: "Nível mínimo do herói para usar cada habilidade. Ainda é preciso ter a gema e, se for o caso, um espaço aberto e a arma compatível.",
+      toutesClasses: "Todas as classes",
+      debExclusif: "Passiva exclusiva",
+      debIndispo: "— Indisponível",
+      debStandard: "Padrão",
+      debSupportsTitre: "Desbloqueio dos suportes",
+      debSupportsIntro: "Nível mínimo do herói para encontrar e usar um suporte, igual para todas as classes. Os suportes simples e sempre úteis vêm primeiro; os mais situacionais ou complexos, depois.",
+      debPalier: "Patamar",
+      debNombre: "Quantidade"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

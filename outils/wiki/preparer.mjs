@@ -21,6 +21,7 @@ const icone = p => { if (!p) return null; const rel = p.replace(/^wiki\//, ''); 
 
 const SANS = new Set(['images']);
 const slugs = new Map(); // clé d'entrée -> slug, fixé par le français
+const classesAccueil = {}; // langue -> classes du jeu (nom, rôle, description, passif, icône) pour l'accueil
 {
   const vus = {};
   for (const e of lireCat('fr').entries) {
@@ -67,6 +68,9 @@ for (const L of LANGUES) {
     if (e.unlockDefault != null) o.deblocageDefaut = e.unlockDefault;
     if (e.supportUnlockLevel != null) o.niveauSupport = e.supportUnlockLevel;
     if (e.affixPools) o.pools = e.affixPools;
+    // zones : présence en campagne, niveaux qui utilisent le tracé, vue du Codex (comme le wiki)
+    if (e.zone) o.zone = e.zone;
+    if (e.overview) o.vue = icone(e.overview);
     entrees.push(o);
   }
   if (entrees.length !== slugs.size) throw new Error(L + ' : ' + entrees.length + ' entrées au lieu de ' + slugs.size);
@@ -81,6 +85,7 @@ for (const L of LANGUES) {
     stats: cat.statLabels, tags: cat.tagLabels, emplacements: cat.slotLabels, genres: cat.kindLabels, entrees,
   }));
   fs.writeFileSync(path.join(dossier, 'builder.json'), JSON.stringify(B));
+  classesAccueil[L] = B.classes;
   console.log(L, cat.gameVersion, entrees.length, 'entrées');
 }
 let copiees = 0, manquantes = [];
@@ -88,7 +93,43 @@ for (const rel of icones) {
   const a = path.join(SRC, 'wiki', rel), b = path.join(DST, 'media/wiki', rel);
   if (!fs.existsSync(a)) { manquantes.push(rel); continue; }
   fs.mkdirSync(path.dirname(b), { recursive: true });
-  if (!fs.existsSync(b) || fs.statSync(b).size !== fs.statSync(a).size) fs.copyFileSync(a, b);
+  if (!fs.existsSync(b) || !fs.readFileSync(a).equals(fs.readFileSync(b))) fs.copyFileSync(a, b);
   copiees++;
 }
-console.log(`${copiees} icônes copiées, ${manquantes.length} manquantes`, manquantes.slice(0, 5));
+// images générées qui ne servent plus (icônes refaites sous un autre nom, rubriques retirées du wiki) : supprimées.
+// icon/ (dessins de repli du wiki) est gardé entier : le créateur et le wiki y prennent aussi des icônes par leur nom.
+let retirees = 0;
+for (const dossier of ['gen', 'map-overviews']) {
+  const racine = path.join(DST, 'media/wiki', dossier);
+  if (!fs.existsSync(racine)) continue;
+  const voir = d => { for (const x of fs.readdirSync(d, { withFileTypes: true })) {
+    const p = path.join(d, x.name);
+    if (x.isDirectory()) { voir(p); if (!fs.readdirSync(p).length) fs.rmdirSync(p); }
+    else if (!icones.has(path.relative(path.join(DST, 'media/wiki'), p).split(path.sep).join('/'))) { fs.rmSync(p); retirees++; }
+  } };
+  voir(racine);
+}
+console.log(`${copiees} icônes copiées, ${manquantes.length} manquantes`, manquantes.slice(0, 5), `; ${retirees} retirées`);
+
+// Accueil (js/main.js) : textes et icônes des classes repris du jeu, dans chaque langue (bloc CLASSES et TRADUCTIONS).
+{
+  const f = path.join(DST, 'js/main.js'); let js = fs.readFileSync(f, 'utf8');
+  const a = js.indexOf('var CLASSES = ') + 'var CLASSES = '.length, b = js.indexOf('\n  ];', a) + 4;
+  const CL = JSON.parse(js.slice(a, b)), parId = l => Object.fromEntries(classesAccueil[l].map(c => [c.id, c]));
+  const fr = parId('fr');
+  for (const c of CL) {
+    const g = fr[c.id]; if (!g) { console.log('  accueil : classe absente du jeu ' + c.id); continue; }
+    Object.assign(c, { name: g.name, role: g.role, desc: g.desc, passive: [g.passive && g.passive.name || '', g.passive && g.passive.desc || ''] });
+    if (g.icon) c.icon = g.icon; // media/wiki/gen/class/… (icônes de classe du jeu)
+  }
+  const ind = JSON.stringify(CL, null, 2).replace(/\n/g, '\n  ');
+  js = js.slice(0, a) + ind + js.slice(b);
+  const m = /var TRADUCTIONS = (\{.*\});\n/.exec(js), TR = JSON.parse(m[1]);
+  for (const L of Object.keys(TR)) {
+    if (!classesAccueil[L]) continue;
+    const g = parId(L);
+    for (const c of CL) if (g[c.id]) TR[L].classes[c.id] = [g[c.id].name, g[c.id].role, g[c.id].desc, g[c.id].passive && g[c.id].passive.name || '', g[c.id].passive && g[c.id].passive.desc || ''];
+  }
+  js = js.replace(m[0], () => 'var TRADUCTIONS = ' + JSON.stringify(TR) + ';\n');
+  fs.writeFileSync(f, js);
+}

@@ -187,7 +187,30 @@
       synonymes: "Sinónimos", voirAussi: "Ver también", nCompTag: { one: "{n} habilidad con la etiqueta {tag}", other: "{n} habilidades con la etiqueta {tag}" },
       echelle: "Escala", lumiere: "Luz", fichier: "Archivo", noteDecor: "Elemento de escenografía 3D referenciado por los mapas del juego.",
       poidsButin: "Peso de botín", utiliseForge: "Usado por la forja", operationForge: "Operación de forja",
-      aucuneUtilisation: "No se encontró ningún uso en los datos."
+      aucuneUtilisation: "No se encontró ningún uso en los datos.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Campaña",
+      zEtat_campaign: "Sí",
+      zEtat_endgame: "No — solo Tierras Errantes",
+      zEtat_wip: "No — en construcción",
+      zEtat_unused: "No — trazado sin usar",
+      zUsage_campaign: "Campaña",
+      zUsage_endgame: "Tierras Errantes",
+      zUsage_wip: "En construcción",
+      zUtilisePar: "Usada por",
+      zMode: "Modo",
+      zVue: "Trazado (vista del Códice)",
+      zTraces: "Trazados usados",
+      deblocagesTitre: "Desbloqueos por clase",
+      deblocagesIntro: "Nivel mínimo del héroe para usar cada habilidad. También hay que tener la gema y, si hace falta, una ranura abierta y el arma compatible.",
+      toutesClasses: "Todas las clases",
+      debExclusif: "Pasiva exclusiva",
+      debIndispo: "— No disponible",
+      debStandard: "Estándar",
+      debSupportsTitre: "Desbloqueo de soportes",
+      debSupportsIntro: "Nivel mínimo del héroe para encontrar y usar un soporte, igual para todas las clases. Los soportes sencillos y siempre útiles llegan primero; los más situacionales o complejos, después.",
+      debPalier: "Nivel",
+      debNombre: "Cantidad"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

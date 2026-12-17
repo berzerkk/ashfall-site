@@ -294,6 +294,18 @@
       });
     });
     S.zones.list.forEach(function (z) { if (!z.z) { z.nom = t("planNom", { nom: z.nom }); z.plan = true; } });
+    // présence en campagne (données du wiki) : un plan a ses utilisations (catalogue, zone.uses) ; un niveau d'acte reprend
+    // les plans qui le construisent (campagne, Terres errantes, chantier) et en tire son statut
+    S.zones.list.forEach(function (z) { z.traces = []; });
+    S.zones.list.forEach(function (p) {
+      ((p.c && p.c.zone && p.c.zone.uses) || []).forEach(function (u) { var lv = S.zones.byId[u.level]; if (lv && lv.z) lv.traces.push({ kind: u.kind, plan: p }); });
+    });
+    S.zones.list.forEach(function (z) {
+      if (z.z) {
+        var k = z.traces.map(function (x) { return x.kind; });
+        z.zst = k.indexOf("campaign") >= 0 ? "campaign" : k.indexOf("endgame") >= 0 ? "endgame" : k.length ? "wip" : null;
+      } else z.zst = z.c && z.c.zone ? z.c.zone.status : null;
+    });
     // exploration spatiale
     var fam = (B.space && B.space.families) || {};
     Object.keys(fam).forEach(function (fk) {
@@ -369,6 +381,9 @@
     SECTIONS.forEach(function (s) { S[s.k].list.forEach(function (e, i) { e.rang = i; }); });
 
     DB.total = 0; SECTIONS.forEach(function (s) { DB.total += S[s.k].list.length; });
+    // rubriques vides (retirées du wiki : guide, codex, statistiques, décors…) : ni dans le menu ni dans l'accueil
+    DB.visibles = function (g) { return SECTIONS.filter(function (s) { return (!g || s.g === g) && S[s.k].list.length; }); };
+    DB.groupes = GROUPES.filter(function (g) { return DB.visibles(g.id).length; });
     construireRecherche(DB);
     return DB;
   };

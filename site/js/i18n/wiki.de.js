@@ -187,7 +187,30 @@
       synonymes: "Synonyme", voirAussi: "Siehe auch", nCompTag: { one: "{n} Fertigkeit mit dem Tag {tag}", other: "{n} Fertigkeiten mit dem Tag {tag}" },
       echelle: "Maßstab", lumiere: "Licht", fichier: "Datei", noteDecor: "3D-Kulissenelement, auf das die Karten des Spiels verweisen.",
       poidsButin: "Beutegewichtung", utiliseForge: "Von der Schmiede verwendet", operationForge: "Schmiedevorgang",
-      aucuneUtilisation: "Keine Verwendung in den Daten gefunden."
+      aucuneUtilisation: "Keine Verwendung in den Daten gefunden.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Kampagne",
+      zEtat_campaign: "Ja",
+      zEtat_endgame: "Nein — nur Wandernde Lande",
+      zEtat_wip: "Nein — in Arbeit",
+      zEtat_unused: "Nein — ungenutzter Grundriss",
+      zUsage_campaign: "Kampagne",
+      zUsage_endgame: "Wandernde Lande",
+      zUsage_wip: "In Arbeit",
+      zUtilisePar: "Verwendet von",
+      zMode: "Modus",
+      zVue: "Grundriss (Kodex-Ansicht)",
+      zTraces: "Verwendete Grundrisse",
+      deblocagesTitre: "Freischaltungen nach Klasse",
+      deblocagesIntro: "Mindeststufe des Helden, um eine Fertigkeit zu nutzen. Du brauchst trotzdem den Edelstein und gegebenenfalls einen freien Platz und eine passende Waffe.",
+      toutesClasses: "Alle Klassen",
+      debExclusif: "Exklusives Passiv",
+      debIndispo: "— Nicht verfügbar",
+      debStandard: "Standard",
+      debSupportsTitre: "Freischaltung der Unterstützungen",
+      debSupportsIntro: "Mindeststufe des Helden, um eine Unterstützung zu finden und zu nutzen, für alle Klassen gleich. Einfache, immer nützliche Unterstützungen kommen zuerst, speziellere oder komplexere später.",
+      debPalier: "Stufe",
+      debNombre: "Anzahl"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

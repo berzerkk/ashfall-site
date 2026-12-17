@@ -74,8 +74,11 @@
 
   function rendreMenu() {
     side.innerHTML = '<a class="side-acc" href="#/">' + T("accueilWiki") + "</a>" + DB.groupes.map(function (g) {
-      return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + WK.SECTIONS.filter(function (s) { return s.g === g.id; }).map(function (s) {
-        return '<a href="#/' + s.k + '" data-k="' + s.k + '"><span>' + esc(s.nom) + "</span><b>" + DB.sec[s.k].list.length + "</b></a>";
+      return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + DB.visibles(g.id).map(function (s) {
+        // pages des déblocages, sous Compétences et Supports (comme le wiki)
+        var plus = s.k === "competences" ? '<a href="#/deblocages" data-k="deblocages" class="side-sous"><span>' + esc(T("deblocagesTitre")) + "</span></a>" :
+          s.k === "supports" ? '<a href="#/deblocage-supports" data-k="deblocage-supports" class="side-sous"><span>' + esc(T("debSupportsTitre")) + "</span></a>" : "";
+        return '<a href="#/' + s.k + '" data-k="' + s.k + '"><span>' + esc(s.nom) + "</span><b>" + DB.sec[s.k].list.length + "</b></a>" + plus;
       }).join("") + "</div>";
     }).join("");
   }
@@ -124,6 +127,8 @@
     var a = lireAncre(), p = a.parts, html, titre = T("wiki"), k = null, e = null;
     if (!p.length) { html = R.accueil(); titre = T("accueil"); }
     else if (p[0] === "recherche") { html = R.pageRecherche(a.q.q || ""); titre = T("recherche"); }
+    else if (p[0] === "deblocages") { html = R.pageDeblocages(a.q); titre = T("deblocagesTitre"); k = "deblocages"; }
+    else if (p[0] === "deblocage-supports") { html = R.pageDeblocageSupports(); titre = T("debSupportsTitre"); k = "deblocage-supports"; }
     else if (DB.sec[p[0]]) {
       k = p[0];
       if (p[1]) {

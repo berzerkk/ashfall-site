@@ -187,7 +187,30 @@
       synonymes: "동의어", voirAussi: "함께 보기", nCompTag: { other: "{tag} 태그 스킬 {n}개" },
       echelle: "크기 배율", lumiere: "조명", fichier: "파일", noteDecor: "게임 맵에서 참조하는 3D 배경 소품.",
       poidsButin: "전리품 가중치", utiliseForge: "대장간에서 사용", operationForge: "대장간 작업",
-      aucuneUtilisation: "데이터에서 사용처를 찾지 못했어요."
+      aucuneUtilisation: "데이터에서 사용처를 찾지 못했어요.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "캠페인",
+      zEtat_campaign: "예",
+      zEtat_endgame: "아니요 — 방랑의 땅 전용",
+      zEtat_wip: "아니요 — 제작 중",
+      zEtat_unused: "아니요 — 사용하지 않는 구조",
+      zUsage_campaign: "캠페인",
+      zUsage_endgame: "방랑의 땅",
+      zUsage_wip: "제작 중",
+      zUtilisePar: "사용처",
+      zMode: "모드",
+      zVue: "구조 (코덱스 보기)",
+      zTraces: "사용하는 구조",
+      deblocagesTitre: "클래스별 해금",
+      deblocagesIntro: "각 스킬을 사용하기 위한 영웅의 최소 레벨입니다. 젬을 가지고 있어야 하며, 필요하면 열린 슬롯과 맞는 무기도 있어야 합니다.",
+      toutesClasses: "모든 클래스",
+      debExclusif: "전용 패시브",
+      debIndispo: "— 사용 불가",
+      debStandard: "기본",
+      debSupportsTitre: "보조 해금",
+      debSupportsIntro: "보조를 찾고 사용하기 위한 영웅의 최소 레벨로, 모든 클래스가 같습니다. 단순하고 늘 유용한 보조가 먼저, 상황에 따라 쓰이거나 복잡한 보조는 나중에 열립니다.",
+      debPalier: "단계",
+      debNombre: "개수"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

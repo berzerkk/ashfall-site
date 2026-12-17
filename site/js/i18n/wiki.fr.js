@@ -10,17 +10,17 @@
   (WK.I18N || (WK.I18N = {})).fr = {
     locale: "fr-FR",
     sections: {
-      classes: ["Classes", "Classe"], ascendances: ["Ascendances", "Ascendance"], arbres: ["Arbres divins", "Arbre divin"],
+      classes: ["Classes", "Classe"], ascendances: ["Talents de classe", "Talent de classe"], arbres: ["Arbres divins", "Arbre divin"],
       talents: ["Talents", "Talent"], competences: ["Compétences", "Compétence"], supports: ["Supports", "Support"],
       armes: ["Armes", "Arme"], boucliers: ["Boucliers", "Bouclier"], armures: ["Armures et bijoux", "Armure"],
       legendaires: ["Légendaires", "Légendaire"], effets: ["Effets légendaires", "Effet"], affixes: ["Affixes", "Affixe"],
       corruptions: ["Corruptions et glitchs", "Corruption"], materiaux: ["Matériaux", "Matériau"], forge: ["Forge", "Recette"],
-      cartes: ["Actes et cartes", "Acte"], zones: ["Zones", "Zone"], monstres: ["Monstres", "Monstre"],
+      cartes: ["Actes", "Acte"], zones: ["Zones", "Zone"], monstres: ["Monstres", "Monstre"],
       elites: ["Modificateurs d'élite", "Élite"], difficultes: ["Difficultés", "Difficulté"], atlas: ["Arbre des Terres", "Terre"],
       guide: ["Guide", "Guide"], codex: ["Codex", "Codex"], statistiques: ["Statistiques", "Statistique"], decors: ["Décors", "Décor"]
     },
     groupes: {
-      perso: ["Personnage", "Classes, ascendances, dieux et talents, compétences et supports."],
+      perso: ["Personnage", "Classes, talents de classe, dieux et talents, compétences et supports."],
       objets: ["Objets", "Bases d'objets, légendaires, affixes, corruptions et forge."],
       monde: ["Monde", "Actes, zones, monstres, élites, difficultés et Arbre des Terres."],
       savoir: ["Savoir", "Guides, codex des mécaniques et statistiques."],
@@ -108,8 +108,8 @@
       compatSupport: "Compatibles avec le support {lien}", compatCompetence: "Compatibles avec la compétence {lien}",
       intro_competences: "Compétences actives : élément, tags, coût, recharge et supports compatibles. Cliquez sur un en-tête pour trier, sur un tag pour filtrer.",
       intro_supports: "Les supports modifient la compétence à laquelle ils sont liés. Chaque page indique les compétences compatibles et les valeurs par niveau.",
-      intro_classes: "Les dix classes jouables, leur passif et leur arbre d'ascendance.",
-      intro_ascendances: "Nœuds des arbres d'ascendance de toutes les classes.",
+      intro_classes: "Les dix classes jouables, leur passif et leur arbre de classe.",
+      intro_ascendances: "Talents des arbres de classe de toutes les classes.",
       intro_arbres: "Les arbres divins : talents répartis en rangées et cœurs à choisir.",
       intro_talents: "Tous les talents des arbres divins, y compris les cœurs.",
       intro_atlas: "L'Arbre des Terres de fin de jeu : chaque terre conquise rapporte un point.",
@@ -141,7 +141,7 @@
       butinCommun: "Butin commun", statT1: "Statistique (T1)", poids: "Poids", chance: "Chance", valeur: "Valeur", valeurs: "Valeurs", texte: "Texte",
       quantite: "Quantité", part: "Part", contexte: "Contexte", priseEnMain: "Prise en main", deuxMains: "Deux mains", uneMain: "Une main",
       prefixe: "Préfixe", suffixe: "Suffixe", prefixes: "Préfixes", suffixes: "Suffixes", affixe: "Affixe",
-      propriete: "Propriété", ctxTalent: "Talent", ctxAscendance: "Ascendance", bonusClasse: "Bonus de classe", glitch: "Glitch", corruption: "Corruption", ctxAtlas: "Arbre des Terres",
+      propriete: "Propriété", ctxTalent: "Talent", ctxAscendance: "Talent de classe", bonusClasse: "Bonus de classe", glitch: "Glitch", corruption: "Corruption", ctxAtlas: "Arbre des Terres",
       planNom: "{nom} (plan de carte)",
       // ── affixes et objets
       nivObjetMin: "Niv. objet min.", meilleurPalier: "Meilleur palier (cliquer pour le détail)",
@@ -162,7 +162,7 @@
       // ── compétences et supports
       coutMana: "{n} mana", coutManaS: "{n} mana/s", coutReserve: "{n} % de mana réservé", coutEssence: "{n} essence",
       infobulleJeu: "Infobulle en jeu", deblocageClasse: "Déblocage par classe", deblocageTous: "Niveau {niv} pour toutes les classes ({n}).",
-      obtDepart: "Compétence de départ de {classe}", obtAscendance: "Accordée par l'ascendance {asc}", obtZone: "Récompense de la zone {zone}",
+      obtDepart: "Compétence de départ de {classe}", obtAscendance: "Accordée par le talent de classe {asc}", obtZone: "Récompense de la zone {zone}",
       obtention: "Obtention", supportsCompatibles: "Supports compatibles", comparerSupports: "Comparer ces supports dans un tableau →", aucunSupport: "Aucun support compatible.",
       appliqueA: "S'applique à", toutesCompetences: "Toutes les compétences", condition: "Condition", condDoit: "La compétence doit {liste}",
       incompatible: "Incompatible avec", multCout: "Multiplicateur de coût", nivHeros: "Niveau de héros requis", aura: "Aura", competencesCompatibles: "Compétences compatibles",
@@ -172,12 +172,12 @@
       vitCanal: "Vitesse de canalisation", vitIncant: "Vitesse d'incantation", vitAttaque: "Vitesse d'attaque", vitAttIncant: "Vitesse d'attaque et d'incantation",
       ttRecharge: "recharge {v}", ttCout: "coût {v}", ttNiveau: "niveau {n}", ttDegats: "Dégâts {d} · {v} att./s", ttMonstre: "Vie {vie} · Dégâts {deg} · XP {xp}",
       nPaliers: { one: "{n} palier", other: "{n} paliers" },
-      // ── classes, ascendances, arbres, talents
+      // ── classes, talents de classe, arbres, talents
       formeFem: "Forme féminine", couleur: "Couleur", compDepart: "Compétence de départ", armesDepart: "Armes de départ", bonusBase: "Bonus de base",
-      passifClasse: "Passif de classe : {nom}", debloqueNiv: "Débloqué au niveau {n}.", competenceX: "Compétence : {lien}.", arbreAscendance: "Arbre d'ascendance",
-      ptsAscendance: "Points d'ascendance gagnés aux niveaux {liste}.", noeudsAscendance: "Nœuds d'ascendance", noteDepart: "départ", noteRacine: "racine",
+      passifClasse: "Passif de classe : {nom}", debloqueNiv: "Débloqué au niveau {n}.", competenceX: "Compétence : {lien}.", arbreAscendance: "Arbre de classe",
+      ptsAscendance: "Points de talent de classe gagnés aux niveaux {liste}.", noeudsAscendance: "Talents de classe", noteDepart: "départ", noteRacine: "racine",
       compDebloquees: "Compétences débloquées", passifRacine: "Passif racine (niveau {n})", debutBranche: "Début de branche", prerequis: "Prérequis", meneA: "Mène à",
-      competence: "Compétence", mecanique: "Mécanique", positionArbre: "Position dans l'arbre de {nom}", ariaAscendance: "Arbre d'ascendance de {nom}",
+      competence: "Compétence", mecanique: "Mécanique", positionArbre: "Position dans l'arbre de {nom}", ariaAscendance: "Arbre de classe de {nom}",
       noteSeuils: "Seuils : une rangée s'ouvre quand l'arbre a reçu {liste} points.", palierN: "Palier {n}", coeurChoix: "{n} points dans l'arbre · un choix",
       talent: "Talent", effetParRang: "Effet par rang", rangee: "Rangée", ptsRequis: "{n} points requis", pts: "{n} pts", points: "{n} points", debloque: "Débloque", palierCoeur: "Palier de cœur",
       statsParRang: "Statistiques par rang", rangMax: "Au rang maximum ({n})", effetsSpeciaux: "Effets spéciaux", positionDans: "Position dans {nom}",
@@ -203,7 +203,30 @@
       synonymes: "Synonymes", voirAussi: "Voir aussi", nCompTag: { one: "{n} compétence avec le tag {tag}", other: "{n} compétences avec le tag {tag}" },
       echelle: "Échelle", lumiere: "Lumière", fichier: "Fichier", noteDecor: "Élément de décor 3D référencé par les cartes du jeu.",
       poidsButin: "Poids de butin", utiliseForge: "Utilisé par la forge", operationForge: "Opération de forge",
-      aucuneUtilisation: "Aucune utilisation trouvée dans les données."
+      aucuneUtilisation: "Aucune utilisation trouvée dans les données.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Campagne",
+      zEtat_campaign: "Oui",
+      zEtat_endgame: "Non — Terres errantes seulement",
+      zEtat_wip: "Non — en chantier",
+      zEtat_unused: "Non — tracé non utilisé",
+      zUsage_campaign: "Campagne",
+      zUsage_endgame: "Terres errantes",
+      zUsage_wip: "Chantier",
+      zUtilisePar: "Utilisée par",
+      zMode: "Mode",
+      zVue: "Tracé (vue du Codex)",
+      zTraces: "Plans utilisés",
+      deblocagesTitre: "Déblocages par classe",
+      deblocagesIntro: "Niveau minimum du héros pour utiliser chaque compétence. Il faut aussi posséder la gemme et, si nécessaire, avoir un emplacement ouvert et l'arme compatible.",
+      toutesClasses: "Toutes les classes",
+      debExclusif: "Passif exclusif",
+      debIndispo: "— Indisponible",
+      debStandard: "Standard",
+      debSupportsTitre: "Déblocage des supports",
+      debSupportsIntro: "Niveau minimum du héros pour trouver un support et l'utiliser, identique pour toutes les classes. Les supports simples et toujours utiles arrivent d'abord ; les plus situationnels ou complexes, plus tard.",
+      debPalier: "Palier",
+      debNombre: "Nombre"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

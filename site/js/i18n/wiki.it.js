@@ -187,7 +187,30 @@
       synonymes: "Sinonimi", voirAussi: "Vedi anche", nCompTag: { one: "{n} abilità con l'etichetta {tag}", other: "{n} abilità con l'etichetta {tag}" },
       echelle: "Scala", lumiere: "Luce", fichier: "File", noteDecor: "Elemento scenico 3D referenziato dalle mappe del gioco.",
       poidsButin: "Peso del bottino", utiliseForge: "Usato dalla forgia", operationForge: "Operazione di forgia",
-      aucuneUtilisation: "Nessun utilizzo trovato nei dati."
+      aucuneUtilisation: "Nessun utilizzo trovato nei dati.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Campagna",
+      zEtat_campaign: "Sì",
+      zEtat_endgame: "No — solo Terre Erranti",
+      zEtat_wip: "No — in lavorazione",
+      zEtat_unused: "No — tracciato inutilizzato",
+      zUsage_campaign: "Campagna",
+      zUsage_endgame: "Terre Erranti",
+      zUsage_wip: "In lavorazione",
+      zUtilisePar: "Usata da",
+      zMode: "Modalità",
+      zVue: "Tracciato (vista del Codex)",
+      zTraces: "Tracciati usati",
+      deblocagesTitre: "Sblocchi per classe",
+      deblocagesIntro: "Livello minimo dell'eroe per usare ogni abilità. Serve comunque la gemma e, se necessario, uno slot aperto e l'arma compatibile.",
+      toutesClasses: "Tutte le classi",
+      debExclusif: "Passiva esclusiva",
+      debIndispo: "— Non disponibile",
+      debStandard: "Standard",
+      debSupportsTitre: "Sblocco dei supporti",
+      debSupportsIntro: "Livello minimo dell'eroe per trovare e usare un supporto, uguale per tutte le classi. I supporti semplici e sempre utili arrivano prima; quelli più situazionali o complessi, dopo.",
+      debPalier: "Soglia",
+      debNombre: "Numero"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

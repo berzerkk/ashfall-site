@@ -266,7 +266,7 @@ html:lang(ko) {
 /* Coréen : police maison (outils/police/coreen-site.mjs) pour les grands titres seulement, 20 px et plus. Le menu, les
    boutons, les onglets et les étiquettes gardent la police coréenne classique, plus lisible en petit. Le fichier n'est
    téléchargé que si la page contient du coréen ; une syllabe absente retombe sur la police classique. */
-@font-face { font-family: "Ashfall Hache Coreen"; src: url("../media/police/Ashfall-coreen.otf?v=2") format("opentype"); font-display: swap; unicode-range: U+AC00-D7A3; }
+@font-face { font-family: "Ashfall Hache Coreen"; src: url("../media/police/Ashfall-coreen.otf?v=3") format("opentype"); font-display: swap; unicode-range: U+AC00-D7A3; }
 html:lang(ko) :is(h1, .wrap > h2, .duo-text h2, .classes-left h2, .ps-text h2, .post-notes h2, .class-info h3, .fnews h3, .tcard h3, .nc-body h3, .ncard b) {
   --titre: "Ashfall Hache", "Cinzel", "Ashfall Hache Coreen", "Noto Serif KR", Batang, AppleMyungjo, serif;
   --display: "Ashfall Hache", "Cinzel", "Ashfall Hache Coreen", "Noto Serif KR", Batang, AppleMyungjo, serif;

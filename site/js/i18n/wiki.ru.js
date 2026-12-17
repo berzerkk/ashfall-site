@@ -191,7 +191,30 @@
       nCompTag: { one: "{n} умение с меткой {tag}", few: "{n} умения с меткой {tag}", many: "{n} умений с меткой {tag}", other: "{n} умения с меткой {tag}" },
       echelle: "Масштаб", lumiere: "Свет", fichier: "Файл", noteDecor: "3D-декорация, используемая на картах игры.",
       poidsButin: "Вес добычи", utiliseForge: "Используется в кузнице", operationForge: "Операция кузницы",
-      aucuneUtilisation: "В данных не найдено ни одного использования."
+      aucuneUtilisation: "В данных не найдено ни одного использования.",
+      // ── zones (campagne, vue du Codex) et déblocages
+      zCampagne: "Кампания",
+      zEtat_campaign: "Да",
+      zEtat_endgame: "Нет — только Странствующие земли",
+      zEtat_wip: "Нет — в разработке",
+      zEtat_unused: "Нет — план не используется",
+      zUsage_campaign: "Кампания",
+      zUsage_endgame: "Странствующие земли",
+      zUsage_wip: "В разработке",
+      zUtilisePar: "Используется в",
+      zMode: "Режим",
+      zVue: "План (вид из Кодекса)",
+      zTraces: "Используемые планы",
+      deblocagesTitre: "Открытие по классам",
+      deblocagesIntro: "Минимальный уровень героя для использования умения. Также нужен сам камень и, если требуется, открытая ячейка и подходящее оружие.",
+      toutesClasses: "Все классы",
+      debExclusif: "Особый пассив",
+      debIndispo: "— Недоступно",
+      debStandard: "Обычно",
+      debSupportsTitre: "Открытие поддержек",
+      debSupportsIntro: "Минимальный уровень героя, чтобы найти и использовать поддержку, одинаковый для всех классов. Простые и всегда полезные поддержки открываются раньше, ситуативные или сложные — позже.",
+      debPalier: "Порог",
+      debNombre: "Количество"
     }
   };
 })(typeof window !== "undefined" ? window : globalThis);

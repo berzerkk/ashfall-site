@@ -281,7 +281,7 @@
 
   /* ── Carte d'objet légendaire ────────────────────────────────────────── */
   R.carteLegendaire = function (l, court) {
-    var d = l.d || {}, b = l.b || {}, t = d.tier || b.tier;
+    var d = l.d || {}, b = l.b || {}, t = d.tier != null ? d.tier : b.tier;
     var col = (DB.rules.legTierColors || [])[t] || "#ff8a1a";
     var imp = Object.keys(d.implicit || {}).map(function (k) { return "<li>" + stat(k, d.implicit[k]) + "</li>"; }).join("");
     var st = (d.aStats || b.stats || []).map(function (s) { return "<li>" + stat(s.stat, s.val) + "</li>"; }).join("");
@@ -339,7 +339,7 @@
       h += bloc(T("deblocageClasse"), uni ? "<p>" + T("deblocageTous", { niv: nb(vals[0]), n: cls.length }) + "</p>" :
         table([T("classe"), n_("niveau")], cls.sort(function (a, b) { return deb[a] - deb[b]; }).map(function (c) {
           var ce = DB.sec.classes.byId[c]; return [ce ? lien(ce, { ico: true }) : esc(c), nb(deb[c])];
-        })));
+        })) + '<p class="plus"><a class="lien-fl" href="#/deblocages">' + T("deblocagesTitre") + "</a></p>");
     }
     var obt = [];
     e.classesDepart.forEach(function (c) { obt.push("<li>" + T("obtDepart", { classe: lien(c, { ico: true }) }) + "</li>"); });
@@ -578,7 +578,8 @@
         [T("groupesMonstres"), nb(l.packs)],
         [T("planCarte"), lay ? lien(lay) : ""],
         [T("meteo"), ["rain", "storm", "night"].filter(function (k) { return w[k]; }).map(function (k) { return esc(L.meteo[k]) + " " + pct(nb(w[k] * 100)); }).join(", ")],
-        [T("musique"), l.music ? "<code>" + esc(l.music) + "</code>" : ""]
+        [T("musique"), l.music ? "<code>" + esc(l.music) + "</code>" : ""],
+        [T("zCampagne"), R.statutZone(e)]
       ]);
       h += para(l.desc || e.desc, e);
       if (l.campaign_name) h += bloc(T("enCampagne", { nom: esc(l.campaign_name) }), para(l.campaign_desc));
@@ -589,16 +590,43 @@
         return [m ? lien(m) : esc(k), m ? nb(m.d.life) : "", m ? nb(m.d.dmg) : "", nb(pool[k]), '<span class="barre" style="--p:' + (pool[k] / tot * 100).toFixed(1) + '%"></span>' + pct(nb(pool[k] / tot * 100, 1))];
       })));
     } else {
-      ibh = ib([[T("theme"), esc(d.theme || "")], [T("constructeur"), d.builder ? "<code>" + esc(d.builder) + "</code>" : ""]]);
+      ibh = ib([[T("theme"), esc(d.theme || "")], [T("constructeur"), d.builder ? "<code>" + esc(d.builder) + "</code>" : ""], [T("zCampagne"), R.statutZone(e)]]);
       h += '<p class="desc">' + T("planDesc") + "</p>";
-      h += bloc(T("utilisePar"), grille(e.dispositionDe));
+      // les niveaux qui utilisent le plan sont détaillés plus bas (mode, acte) quand le wiki les donne
+      if (!(e.c && e.c.zone && e.c.zone.uses && e.c.zone.uses.length)) h += bloc(T("utilisePar"), grille(e.dispositionDe));
     }
     if (e.dispositionDe.length && l) h += bloc(T("planReutilise"), grille(e.dispositionDe));
+    h += R.blocZone(e);
     if (d && typeof d === "object") {
       var feats = Object.keys(d).filter(function (k) { return ["id", "name", "theme", "path", "widths", "packs"].indexOf(k) < 0; });
       if (feats.length) h += bloc(T("elementsPlan"), '<p class="note">' + feats.map(function (k) { return "<code>" + esc(k) + "</code>"; }).join(" ") + "</p>");
     }
     return { ib: ibh, corps: h, sous: l ? esc(T("niveauN", { n: nb(l.lvl) })) + (e.acte ? " · " + esc(e.acte.nom) : "") : T("planCarte") };
+  };
+
+  // Tracé d'une zone (données du wiki) : présence en campagne, niveaux qui l'utilisent, vue du Codex
+  R.statutZone = function (e) {
+    return e.zst ? '<span class="zone-' + esc(e.zst) + '">' + esc(T("zEtat_" + e.zst)) + "</span>" : "";
+  };
+  R.blocZone = function (e) {
+    var zz = e.c && e.c.zone, h = "";
+    if (e.z) {
+      // niveau d'acte : les plans qui le construisent, et la vue du Codex du plan de campagne
+      if (!e.traces.length) return "";
+      h += bloc(T("zTraces"), table([T("zMode"), T("planCarte")], e.traces.map(function (x) { return [esc(T("zUsage_" + x.kind)), lien(x.plan)]; })));
+      var pv = e.traces.filter(function (x) { return x.kind === "campaign" && x.plan.c && x.plan.c.vue; })[0] || e.traces.filter(function (x) { return x.plan.c && x.plan.c.vue; })[0];
+      if (pv) h += bloc(T("zVue"), '<a class="zone-vue" href="' + esc(media(pv.plan.c.vue)) + '" target="_blank" rel="noopener"><img src="' + esc(media(pv.plan.c.vue)) + '" alt="" loading="lazy" decoding="async"></a>');
+      return h;
+    }
+    if (zz) {
+      var rows = (zz.uses || []).map(function (u) {
+        var lv = DB.sec.zones.byId[u.level], ac = DB.sec.cartes.byId[u.actId];
+        return [esc(T("zUsage_" + u.kind)), (lv ? lien(lv) : esc(u.name)) + ' <span class="note">' + esc(u.level) + "</span>", ac ? lien(ac) : esc(u.act)];
+      });
+      h += bloc(T("zCampagne"), "<p>" + R.statutZone(e) + "</p>" + (rows.length ? "<h3>" + T("zUtilisePar") + "</h3>" + table([T("zMode"), T("zone"), T("acte")], rows) : ""));
+    }
+    if (e.c && e.c.vue) h += bloc(T("zVue"), '<a class="zone-vue" href="' + esc(media(e.c.vue)) + '" target="_blank" rel="noopener"><img src="' + esc(media(e.c.vue)) + '" alt="" loading="lazy" decoding="async"></a>');
+    return h;
   };
 
   P.difficultes = function (e) {
@@ -741,7 +769,7 @@
       return "<li>" + lien(ef) + " — " + esc(ef.desc) + (autres.length ? ' <span class="note">' + T("aussiSur", { liste: autres.map(function (x) { return lien(x); }).join(", ") }) + "</span>" : "") + "</li>";
     }).join("") + "</ul>");
     if (!d.exclusive) h += '<p class="note">' + T("noteLegCommun") + "</p>";
-    return { ib: ibh, corps: h, sous: esc(DB.slots[d.slot] || "") + " · " + esc(DB.legTiers[t - 1] || "") };
+    return { ib: ibh, corps: h, sous: esc(DB.slots[d.slot] || "") + " · " + esc(DB.legTiers[t - 1] || "T" + t) };
   };
 
   P.effets = function (e) {
@@ -980,7 +1008,8 @@
           num("mons", "monstres", function (e) { return e.z ? Object.keys(e.z.pool || {}).length : null; })];
       },
       facettes: [
-        fac("acte", "acte", function (e) { return e.acte ? [e.acte.id] : ["plan"]; }, function (v) { return v === "plan" ? T("plansCarte") : DB.sec.cartes.byId[v] ? DB.sec.cartes.byId[v].nom : v; })
+        fac("acte", "acte", function (e) { return e.acte ? [e.acte.id] : ["plan"]; }, function (v) { return v === "plan" ? T("plansCarte") : DB.sec.cartes.byId[v] ? DB.sec.cartes.byId[v].nom : v; }),
+        fac("campagne", "zCampagne", function (e) { return e.zst ? [e.zst] : []; }, function (v) { return T("zEtat_" + v); })
       ],
       tri: function (a, b) { return (a.acte ? 0 : 1) - (b.acte ? 0 : 1) || (a.acte && b.acte ? a.acte.rang - b.acte.rang || a.ordre - b.ordre : a.rang - b.rang); }
     },
@@ -1156,7 +1185,7 @@
       return '<a class="acc-cl" href="' + href(c) + '" data-e="' + cle(c) + '" style="--c:' + esc(c.d.color || "#e8b04a") + '">' + ico(c, "m") + "<span>" + esc(c.nom) + "</span></a>";
     }).join("") + "</div>";
     h += '<div class="acc-groupes">' + DB.groupes.map(function (g) {
-      var ss = WK.SECTIONS.filter(function (s) { return s.g === g.id; });
+      var ss = DB.visibles(g.id);
       return '<section class="acc-g' + (g.id === "autres" ? " discret" : "") + '"><h2>' + esc(g.nom) + '</h2><p class="note">' + esc(g.desc) + "</p><ul>" + ss.map(function (s) {
         var ex = DB.sec[s.k].list.filter(function (e) { return e.ico; })[0];
         return '<li><a href="#/' + s.k + '">' + (ex ? ico(ex, "xs") : '<span class="wi wi-xs wi-vide">' + esc(s.nom.charAt(0)) + "</span>") + '<span class="t">' + esc(s.nom) + '</span><span class="n">/' + nb(DB.sec[s.k].list.length) + "</span></a></li>";
@@ -1164,6 +1193,45 @@
     }).join("") + "</div>";
     h += "</article>";
     return h;
+  };
+
+  /* ── Déblocages (comme le wiki) : compétences par classe, paliers des supports ── */
+  function enTete(titre, intro, n) {
+    return '<nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="#/">' + T("wiki") + '</a><span class="sep">›</span><span aria-current="page">' + esc(titre) + "</span></nav>" +
+      '<header class="wl-tete"><h1>' + esc(titre) + (n != null ? ' <span class="compte">' + nb(n) + "</span>" : "") + "</h1>" + (intro ? '<p class="desc">' + intro + "</p>" : "") + "</header>";
+  }
+  R.pageDeblocages = function (q) {
+    var classes = DB.sec.classes.list, choix = q.classe && DB.sec.classes.byId[q.classe] ? q.classe : "";
+    var cols = choix ? [DB.sec.classes.byId[choix]] : classes;
+    var comp = DB.sec.competences.list.filter(function (e) { return e.c && e.c.deblocage && (!choix || e.c.deblocage[choix] != null); });
+    var rang = function (e) { var d = e.c.deblocageDefaut; if (choix) return e.c.deblocage[choix]; return d != null ? d : 1000 + Math.min.apply(null, Object.keys(e.c.deblocage).map(function (k) { return e.c.deblocage[k]; })); };
+    comp.sort(function (a, b) { return rang(a) - rang(b) || cmp(a.nom, b.nom); });
+    var cell = function (e, c) {
+      var n = c ? e.c.deblocage[c.id] : e.c.deblocageDefaut, excl = c && n != null && e.c.deblocageDefaut == null;
+      return '<td class="num' + (excl ? " deb-excl" : n == null ? " deb-non" : "") + '">' + (n == null ? "—" : nb(n)) + "</td>";
+    };
+    var h = '<article class="wl-page wl-deblocages">' + enTete(T("deblocagesTitre"), T("deblocagesIntro"), comp.length);
+    h += '<div class="facettes"><div class="facette"><span class="f-nom">' + esc(T("classe")) + "</span>" +
+      '<a class="chip' + (choix ? "" : " on") + '" href="#/deblocages">' + esc(T("toutesClasses")) + "</a>" +
+      classes.map(function (c) { return '<a class="chip' + (choix === c.id ? " on" : "") + '" href="#/deblocages?classe=' + encodeURIComponent(c.id) + '">' + esc(c.nom) + "</a>"; }).join("") + "</div></div>";
+    h += '<p class="wl-stat"><span class="deb-excl">' + esc(T("debExclusif")) + "</span> · " + esc(T("debIndispo")) + "</p>";
+    h += '<div class="tdefil"><table class="wt wt-deblocages"><thead><tr><th>' + esc(T("competence")) + "</th>" + (choix ? "" : '<th class="num">' + esc(T("debStandard")) + "</th>") +
+      cols.map(function (c) { return '<th class="num">' + (choix ? lien(c, { ico: true, ref: false }) : '<a class="deb-cl" href="' + href(c) + '" title="' + esc(c.nom) + '" aria-label="' + esc(c.nom) + '">' + ico(c, "s") + "</a>") + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      comp.map(function (e) { return "<tr><td>" + lien(e, { ico: true, ref: false }) + "</td>" + (choix ? "" : cell(e, null)) + cols.map(function (c) { return cell(e, c); }).join("") + "</tr>"; }).join("") +
+      "</tbody></table></div></article>";
+    return h;
+  };
+  R.pageDeblocageSupports = function () {
+    var sup = DB.sec.supports.list.filter(function (e) { return e.c && e.c.niveauSupport != null; });
+    var nivs = [];
+    sup.forEach(function (e) { if (nivs.indexOf(e.c.niveauSupport) < 0) nivs.push(e.c.niveauSupport); });
+    nivs.sort(function (a, b) { return a - b; });
+    var h = '<article class="wl-page wl-deblocages">' + enTete(T("debSupportsTitre"), T("debSupportsIntro"), sup.length);
+    h += table([T("debPalier"), n_("debNombre"), T("supportsCol")], nivs.map(function (n) {
+      var l = sup.filter(function (e) { return e.c.niveauSupport === n; }).sort(function (a, b) { return cmp(a.nom, b.nom); });
+      return [T("niveauN", { n: nb(n) }), nb(l.length), '<span class="deb-sup">' + l.map(function (e) { return lien(e, { ref: false }); }).join("") + "</span>"];
+    }), "wt-deb-sup");
+    return h + "</article>";
   };
 
   /* ── Résultats de recherche (page) ───────────────────────────────────── */
