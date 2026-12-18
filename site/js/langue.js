@@ -1,7 +1,9 @@
 /* Langues du site (comme le site officiel) : le français est à la racine (index.html, wiki.html, createur.html),
    les autres langues dans un dossier par langue (en/index.html, en/wiki.html…), générés par outils/i18n/generer.mjs.
    Chaque page déclare sur <html> : lang, data-root ("" ou "../") et data-page (son nom de fichier).
-   À la première visite, on suit la langue du navigateur (anglais par défaut) ; ensuite, le choix fait dans le menu.
+   Redirection seulement depuis les pages à la racine (français, l'adresse par défaut) : vers la langue choisie dans le menu,
+   sinon celle du navigateur (anglais par défaut). Une page de langue ouverte directement (/ko/…, lien partagé) n'est jamais
+   redirigée, ni une page vue par un robot d'indexation (chaque langue doit rester indexable à sa propre adresse).
    Le fragment d'adresse (#/competences/…, #b=…) est conservé quand on change de langue. */
 (function () {
   var LANGUES = [
@@ -31,7 +33,8 @@
     }
     voulue = voulue || REPLI;
   }
-  if (voulue !== courante && !/[?&]lang=(?:garder|keep)\b/.test(location.search)) { location.replace(url(voulue) + location.hash); return; }
+  var robot = /bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent || "");
+  if (courante === SOURCE && voulue !== courante && !robot && !/[?&]lang=(?:garder|keep)\b/.test(location.search)) { location.replace(url(voulue) + location.hash); return; }
 
   // menu des langues, posé dans chaque [data-langue] de la page (navigation et pied)
   function monter() {

@@ -454,8 +454,9 @@ body.cr-modal-ouvert { overflow: hidden; }
   .cr { font-size: 14px; }
   .cr-tete { padding: 18px 0 12px; }
   .cr-barre { flex-direction: column; align-items: stretch; }
-  .cr-groupe { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .cr-groupe::-webkit-scrollbar { display: none; }
+  /* barre des builds : tout reste visible, les boutons passent à la ligne au lieu de sortir de l'écran */
+  .cr-groupe { min-width: 0; max-width: 100%; flex-wrap: wrap; }
+  .cr-groupe > .cr-btn:not(.icone) { flex: 1 1 calc(50% - 4px); justify-content: center; text-align: center; }
   .cr-nom { min-width: 0; flex: 1 1 120px; }
   .cr-classe { padding-top: 10px; }
   .cr-cls { width: 72px; font-size: 10px; }

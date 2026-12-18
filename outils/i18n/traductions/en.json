@@ -68,7 +68,6 @@
     "<b>Deux nouvelles ligues</b> et boss pinacles.": "<b>Two new leagues</b> and pinnacle bosses.",
     "<b>Démo au festival Steam</b> puis bêta ouverte sur le Discord.": "<b>Demo at a Steam festival</b> then an open beta on the Discord.",
     "<b>Saisons</b> comptes et classements.": "<b>Seasons</b> accounts and leaderboards.",
-    "Hors ligne. Maintenant.": "Offline. Now.",
     "Version 0.14.1, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.14.1, Windows 10/11 64-bit. The game content (about 5 GB) downloads on first launch, then the game updates itself.",
     "Rejoindre le Discord <span class=\"arr\">↗</span>": "Join the Discord <span class=\"arr\">↗</span>",
     "Ashfall · Version 0.14.1": "Ashfall · Version 0.14.1",
@@ -120,7 +119,10 @@
     "Le Reliquaire Suspendu": "The Hanging Reliquary",
     "Le musée du Témoin": "The Witness's museum",
     "Le hall du Bureau": "The Bureau's hall",
-    "Fermer": "Close"
+    "Fermer": "Close",
+    "Jouez hors ligne, sans compte, ou connectez-vous avec Steam ou Discord pour l'hôtel des ventes entre joueurs, les amis et le chat.": "Play offline without an account, or sign in with Steam or Discord for the player auction house, friends and chat.",
+    "Hors ligne ou en ligne. À vous de choisir.": "Offline or online. Your choice.",
+    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo characters, no account, saves on your PC. Online: sign in with Steam or Discord for player trading, friends and chat."
   },
   "createur.html": {
     "Créateur de build — Ashfall": "Build planner — Ashfall",

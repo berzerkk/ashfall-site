@@ -14,7 +14,7 @@ Il faut Node 20.11 ou plus récent. Aucune installation pour cette étape. La po
 npm run apercu
 ```
 
-Puis ouvrir http://localhost:8085. Le site suit la langue du navigateur ; `?lang=garder` empêche la redirection.
+Puis ouvrir http://localhost:8085. Les pages françaises (racine) redirigent vers la langue mémorisée ou celle du navigateur ; une page de langue (`en/`, `ko/`…) ouverte directement ne redirige jamais, ni pour un robot d’indexation. `?lang=garder` empêche toute redirection.
 
 ## Contenu
 

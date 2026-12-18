@@ -72,7 +72,6 @@
     "<b>Deux nouvelles ligues</b> et boss pinacles.": "<b>Zwei neue Ligen</b> und Endgame-Spitzenbosse.",
     "<b>Démo au festival Steam</b> puis bêta ouverte sur le Discord.": "<b>Demo bei einem Steam-Festival</b> danach eine offene Beta auf dem Discord.",
     "<b>Saisons</b> comptes et classements.": "<b>Saisons</b> Konten und Ranglisten.",
-    "Hors ligne. Maintenant.": "Offline. Jetzt.",
     "Version 0.14.1, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.14.1, Windows 10/11 64-Bit. Die Spielinhalte (etwa 5 GB) werden beim ersten Start heruntergeladen, danach aktualisiert sich das Spiel von selbst.",
     "Rejoindre le Discord <span class=\"arr\">↗</span>": "Dem Discord beitreten <span class=\"arr\">↗</span>",
     "Ashfall · Version 0.14.1": "Ashfall · Version 0.14.1",
@@ -124,7 +123,10 @@
     "Le Reliquaire Suspendu": "Das Schwebende Reliquiar",
     "Le musée du Témoin": "Das Museum des Zeugen",
     "Le hall du Bureau": "Die Halle des Büros",
-    "Fermer": "Schließen"
+    "Fermer": "Schließen",
+    "Jouez hors ligne, sans compte, ou connectez-vous avec Steam ou Discord pour l'hôtel des ventes entre joueurs, les amis et le chat.": "Spiele offline ohne Konto oder melde dich mit Steam oder Discord an – für das Auktionshaus zwischen Spielern, Freunde und Chat.",
+    "Hors ligne ou en ligne. À vous de choisir.": "Offline oder online. Du entscheidest.",
+    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo-Charaktere, kein Konto, Spielstände auf deinem PC. Online: Anmeldung mit Steam oder Discord für Handel zwischen Spielern, Freunde und Chat."
   },
   "createur.html": {
     "Créateur de build — Ashfall": "Build-Planer — Ashfall",

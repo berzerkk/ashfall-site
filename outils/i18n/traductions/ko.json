@@ -73,7 +73,6 @@
     "<b>Deux nouvelles ligues</b> et boss pinacles.": "<b>새로운 리그 두 가지</b>와 최상위 보스.",
     "<b>Démo au festival Steam</b> puis bêta ouverte sur le Discord.": "<b>Steam 축제 데모</b> 이후 Discord에서 오픈 베타.",
     "<b>Saisons</b> comptes et classements.": "<b>시즌</b> 계정 및 순위표.",
-    "Hors ligne. Maintenant.": "오프라인. 지금 바로.",
     "Version 0.14.1, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "버전 0.14.1, Windows 10/11 64비트. 게임 콘텐츠(약 5GB)는 처음 실행할 때 다운로드되며, 이후에는 게임이 알아서 업데이트됩니다.",
     "Rejoindre le Discord <span class=\"arr\">↗</span>": "Discord 참여 <span class=\"arr\">↗</span>",
     "Ashfall · Version 0.14.1": "Ashfall · 버전 0.14.1",
@@ -126,7 +125,10 @@
     "Le Reliquaire Suspendu": "공중 성유물함",
     "Le musée du Témoin": "목격자의 박물관",
     "Le hall du Bureau": "사무국 로비",
-    "Fermer": "닫기"
+    "Fermer": "닫기",
+    "Jouez hors ligne, sans compte, ou connectez-vous avec Steam ou Discord pour l'hôtel des ventes entre joueurs, les amis et le chat.": "계정 없이 오프라인으로 플레이하거나, Steam 또는 Discord로 로그인해 플레이어 간 경매장, 친구, 채팅을 이용하세요.",
+    "Hors ligne ou en ligne. À vous de choisir.": "오프라인 또는 온라인. 선택은 당신의 몫.",
+    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "오프라인: 솔로 캐릭터, 계정 없음, 저장 파일은 PC에 보관. 온라인: Steam 또는 Discord로 로그인해 플레이어 간 거래, 친구, 채팅 이용."
   },
   "createur.html": {
     "Créateur de build — Ashfall": "빌드 플래너 — Ashfall",
