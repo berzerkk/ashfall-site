@@ -141,6 +141,31 @@ a.lien-fl { font-size: 14px; }
 .wt .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .wt .c-ico { width: 44px; padding-right: 0; }
 .wt .c-desc { color: #c8c2b6; font-size: 13.5px; min-width: 240px; max-width: 520px; }
+/* talents dans leur arbre, nœuds dans leur classe : visés par une ancre (#t-…, #a-…), sous le bandeau fixe */
+.ancre { scroll-margin-top: calc(var(--hnav, 64px) + 80px); }
+.wt tr.ancre:target td, .wt tr.ancre.cible td { background: rgba(232, 176, 74, 0.1); }
+.wt tr.ancre:target td:first-child, .wt tr.ancre.cible td:first-child { box-shadow: inset 3px 0 0 var(--gold); }
+.choix-c.ancre:target, .choix-c.ancre.cible { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold) inset; }
+.n-nom { color: #f1e6cf; font-weight: 600; hyphens: manual; }
+.wt-noeuds td:nth-child(2) { min-width: 8.5em; }
+.wt-talents td:nth-child(4) { min-width: 14em; }
+/* petits écrans : nœuds des arbres et des classes en fiches (icône à gauche, une ligne par information) plutôt qu'un
+   tableau à faire défiler, pour qu'un talent visé par un lien soit lisible en entier */
+@media (max-width: 600px) {
+  .wt-noeuds thead { display: none; }
+  .wt-noeuds, .wt-noeuds tbody { display: block; }
+  .wt.wt-noeuds tr { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 12px; padding: 10px 12px; border-bottom: 1px solid #1b1d23; }
+  .wt.wt-noeuds td { display: block; padding: 2px 0; border: 0; min-width: 0 !important; text-align: left; background: none !important; }
+  .wt-noeuds td:first-child { grid-row: 1 / span 6; padding-top: 4px; }
+  .wt-noeuds td:empty { display: none; }
+  .wt-noeuds td.num { text-align: left; }
+  .wt-noeuds td p, .wt-noeuds td .stats { margin: 2px 0; }
+  .wt-noeuds tr.ancre:target, .wt-noeuds tr.ancre.cible { background: rgba(232, 176, 74, 0.1); box-shadow: inset 3px 0 0 var(--gold); }
+  .wt-noeuds tr.ancre:target td:first-child, .wt-noeuds tr.ancre.cible td:first-child { box-shadow: none; }
+  .wt-talents td:nth-child(3)::before, .wt-talents td:nth-child(5)::before, .wt-talents td:nth-child(6)::before,
+  .wt-noeuds:not(.wt-talents) td:nth-child(5)::before { content: attr(data-l) " : "; color: var(--w-faible); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+}
+.choix-c .wi + .n-nom { margin-left: 6px; }
 /* tags : assez large pour plusieurs étiquettes par ligne (sur mobile le tableau défile, la colonne ne s'écrase pas) */
 .wt .c-tags { min-width: 13em; }
 .wt td .stats { margin: 0; }
@@ -148,7 +173,7 @@ a.lien-fl { font-size: 14px; }
 .wt-tiers td:first-child { font-weight: 700; color: var(--gold); }
 .wt-pool td:nth-child(3) { min-width: 260px; }
 .wt-niv td:first-child { color: #ddd7cb; }
-.wt-noeuds td:nth-child(3) { min-width: 260px; }
+.wt-noeuds:not(.wt-talents) td:nth-child(3) { min-width: 260px; }
 .barre { display: inline-block; width: 70px; height: 6px; margin-right: 8px; vertical-align: middle; background: linear-gradient(90deg, var(--ember) var(--p), #22242b var(--p)); border-radius: 3px; }
 
 details.dt summary { cursor: pointer; color: inherit; list-style: none; }

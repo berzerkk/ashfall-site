@@ -152,6 +152,8 @@
       k = p[0];
       if (p[1]) {
         e = DB.slugGet(k, p[1]);
+        // talent ou talent de classe : décrit dans la page de son arbre ou de sa classe (anciennes adresses /wiki/talents/…)
+        if (e && R.pageDe(e)) { history.replaceState(null, "", R.href(e)); return router(); }
         if (e) { html = R.pageEntite(e, retro); titre = e.nom + " — " + DB.sec[k].nom; }
         else { html = introuvable(p.join("/"), p[1]); titre = T("introuvable"); }
       } else { html = R.pageListe(k, a.q); titre = DB.sec[k].nom; }
@@ -173,11 +175,21 @@
     }
     cheminPrec = a.chemin;
     brancherListe();
+    cibler();
   }
   function introuvable(chemin, mot) { return R.introuvable(chemin, mot); }
+  // élément visé par l'ancre de l'adresse (talent dans son arbre, nœud dans sa classe) : amené à l'écran et mis en évidence
+  function cibler() {
+    var id = location.hash.slice(1), el = null;
+    try { el = id && document.getElementById(decodeURIComponent(id)); } catch (er) { el = null; }
+    app.querySelectorAll(".cible").forEach(function (x) { x.classList.remove("cible"); });
+    if (!el || !app.contains(el)) return;
+    el.classList.add("cible");
+    el.scrollIntoView({ block: "center" });
+  }
   window.addEventListener("popstate", router);
   // ancre ajoutée à la main (ancien lien collé dans la barre d'adresse) : convertie, puis affichée
-  window.addEventListener("hashchange", function () { var avant = location.href; ancreNouvelle(); ancienLien(); if (location.href !== avant) router(); });
+  window.addEventListener("hashchange", function () { var avant = location.href; ancreNouvelle(); ancienLien(); if (location.href !== avant) router(); else cibler(); });
   // clics sur un lien du wiki : changement d'adresse sans recharger la page
   document.addEventListener("click", function (ev) {
     if (ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || !DB) return;

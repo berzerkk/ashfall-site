@@ -26,7 +26,14 @@
   R.base = "#/"; R.urlAccueil = "#/";
   function chemin(p) { return p ? R.base + p : R.urlAccueil; }
   R.chemin = chemin;
-  function href(e) { return chemin(e.k + "/" + e.slug); }
+  /* Talents et talents de classe n'ont pas de page à eux : ils sont décrits dans la page de leur arbre (#t-<permalien>)
+     ou de leur classe (#a-<permalien>), ce qui garde le site sous la limite de fichiers de Cloudflare (pages fixes). */
+  R.ancre = function (e) { return e.k === "talents" ? "t-" + e.slug : e.k === "ascendances" ? "a-" + e.slug : ""; };
+  R.pageDe = function (e) { return (e.k === "talents" || e.k === "ascendances") && e.parent ? e.parent : null; };
+  function href(e) {
+    var p = R.pageDe(e);
+    return p ? chemin(p.k + "/" + p.slug) + "#" + R.ancre(e) : chemin(e.k + "/" + e.slug);
+  }
   R.href = href;
   function cle(e) { return e.k + "/" + e.slug; }
   function lien(e, o) {
@@ -139,7 +146,13 @@
     return '<div class="tdefil"><table class="wt' + (cls ? " " + cls : "") + '"><thead><tr>' + head.map(function (h) {
       return "<th" + (/^#|^n:/.test(h) ? ' class="num"' : "") + ">" + h.replace(/^n:/, "") + "</th>";
     }).join("") + "</tr></thead><tbody>" + rows.map(function (r) {
-      return "<tr>" + r.map(function (c, i) { return "<td" + (/^n:/.test(head[i]) ? ' class="num"' : "") + ">" + (c == null ? "" : c) + "</td>"; }).join("") + "</tr>";
+      // ligne : tableau de cellules, ou { id, c: cellules } pour une ligne qu'on peut viser par une ancre
+      var id = r.id; if (!Array.isArray(r)) r = r.c;
+      return "<tr" + (id ? ' id="' + esc(id) + '" class="ancre"' : "") + ">" + r.map(function (c, i) {
+        // data-l : intitulé de la colonne, affiché devant la valeur quand le tableau passe en fiches (petits écrans)
+        var lab = String(head[i] || "").replace(/^n:/, "").replace(/<[^>]+>/g, "");
+        return "<td" + (/^n:/.test(head[i]) ? ' class="num"' : "") + (lab ? ' data-l="' + esc(lab) + '"' : "") + ">" + (c == null ? "" : c) + "</td>";
+      }).join("") + "</tr>";
     }).join("") + "</tbody></table></div>";
   }
   R.table = table;
@@ -396,8 +409,12 @@
     if (ps.name) h += bloc(T("passifClasse", { nom: esc(ps.name) }), para(ps.desc) + '<p class="note">' + T("debloqueNiv", { n: nb(ps.level) }) + (ps.skill && DB.sec.competences.byId[ps.skill] ? " " + T("competenceX", { lien: lien(DB.sec.competences.byId[ps.skill]) }) : "") + "</p>");
     var asc = DB.sec.ascendances.list.filter(function (a) { return a.parent === e; });
     h += bloc(T("arbreAscendance"), R.svgAscendance(e) + ((DB.rules.ascLevels || []).length ? '<p class="note">' + T("ptsAscendance", { liste: DB.rules.ascLevels.join(", ") }) + "</p>" : ""));
-    h += bloc(T("noeudsAscendance") + compte(asc.length), table(["", T("noeud"), T("effet"), T("statistiques")], asc.map(function (a) {
-      return [ico(a, "s"), lien(a) + (a.d.start ? ' <span class="note">' + T("noteDepart") + "</span>" : a.d.level ? ' <span class="note">' + T("noteRacine") + "</span>" : ""), md(a.d.desc || "", a), stats(a.d.stats)];
+    // chaque nœud est décrit ici en entier (pas de page à lui) : prérequis, compétence accordée, statistiques
+    h += bloc(T("noeudsAscendance") + compte(asc.length), table(["", T("noeud"), T("effet"), T("statistiques"), T("prerequis")], asc.map(function (a) {
+      var comp = a.d.skill && DB.sec.competences.byId[a.d.skill];
+      return { id: R.ancre(a), c: [ico(a, "s"), '<b class="n-nom">' + esc(a.nom) + "</b>" + (a.d.start ? ' <span class="note">' + T("noteDepart") + "</span>" : a.d.level ? ' <span class="note">' + T("passifRacine", { n: nb(a.d.level) }) + "</span>" : ""),
+        md(a.d.desc || "", a) + (comp ? '<p class="note">' + T("competenceX", { lien: lien(comp, { ico: true }) }) + "</p>" : ""), stats(a.d.stats),
+        (a.d.links || []).map(function (id) { var x = DB.sec.ascendances.byId[id]; return x ? lien(x) : esc(id); }).join(", ")] };
     }), "wt-noeuds"));
     // compétences par niveau de déblocage pour cette classe
     var parNiv = {};
@@ -441,14 +458,22 @@
         return "<h3>" + T("palierN", { n: nb(co.tier) }) + ' <span class="note">' + T("coeurChoix", { n: nb(co.need) }) + "</span></h3>" +
           '<div class="choix">' + co.choices.map(function (ch) {
             var te = DB.sec.talents.byId[ch.id];
-            return '<div class="choix-c">' + (te ? lien(te, { ico: true }) : esc(ch.name)) + para(ch.desc) + stats(ch.stats) + "</div>";
+            return '<div class="choix-c' + (te ? ' ancre" id="' + esc(R.ancre(te)) : "") + '">' + (te ? ico(te, "xs") + '<b class="n-nom">' + esc(te.nom) + "</b>" : esc(ch.name)) + para(ch.desc) + stats(ch.stats) + "</div>";
           }).join("") + "</div>";
       }).join(""));
     }
-    h += bloc(T("noeuds") + compte(noeuds.length), table(["", T("talent"), T("type"), n_("rangs"), T("effetParRang")], noeuds.map(function (t) {
-      return [ico(t, "s"), lien(t), esc(L.kindsTalent[t.kind] || t.kind), nb(t.d.max), stats(t.d.stats) + (t.d.desc ? md(t.d.desc, t) : "")];
-    }), "wt-noeuds"));
-    return { ib: ibh, corps: h, sous: esc(d.short || "") };
+    // chaque talent est décrit ici en entier (pas de page à lui) : rangée et points requis, prérequis, effet par rang et au rang max
+    var enCoeur = {}; (d.cores || []).forEach(function (co) { co.choices.forEach(function (ch) { enCoeur[ch.id] = 1; }); });
+    var autres = DB.sec.talents.list.filter(function (t) { return t.parent === e && t.d.col == null && !enCoeur[t.id]; });
+    h += bloc(T("noeuds") + compte(noeuds.length + autres.length), table(["", T("talent"), n_("rangs"), T("effetParRang"), T("rangee"), T("prerequis")], noeuds.concat(autres).map(function (t) {
+      var td = t.d, st = td.stats || {}, th = (d.thresholds || [])[td.row], req = td.req ? DB.sec.talents.byId[td.req] : null, tot = {};
+      Object.keys(st).forEach(function (k) { tot[k] = st[k] * td.max; });
+      var eff = stats(st) + (td.max > 1 && Object.keys(st).length ? '<p class="note">' + T("rangMax", { n: nb(td.max) }) + " : " + Object.keys(tot).map(function (k) { return esc(WK.statTxt(DB, k, tot[k])); }).join(" · ") + "</p>" : "") +
+        (td.desc ? md(td.desc, t) : "") + (t.effets.length ? '<p class="note">' + t.effets.map(function (ef) { return lien(ef); }).join(", ") + "</p>" : "");
+      return { id: R.ancre(t), c: [ico(t, "s"), '<b class="n-nom">' + esc(t.nom) + '</b><br><span class="note">' + esc(L.kindsTalent[t.kind] || t.kind) + "</span>", nb(td.max), eff,
+        td.row != null ? nb(td.row + 1) + (th ? '<br><span class="note">' + esc(T("pts", { n: nb(th) })) + "</span>" : "") : "", req ? lien(req, { ref: false }) : ""] };
+    }), "wt-noeuds wt-talents"));
+    return { ib: ibh, corps: h, sous: esc(d.short || ""), large: true };
   };
 
   P.talents = function (e) {

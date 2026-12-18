@@ -13,7 +13,7 @@ Site statique : le dossier `site/` est publié par le Worker Cloudflare `ashfall
 - `sitemap.xml` (une liste par langue), annoncé dans `site/robots.txt`.
 
 En local : `npm run construire` (sans réécrire les fichiers versionnés ; inclus dans `npm run tout`).
-Cloudflare limite un déploiement à 20 000 fichiers (offre gratuite) : le site en compte environ 17 500, le script prévient
+Cloudflare limite un déploiement à 20 000 fichiers (offre gratuite) : le site en compte environ 13 000 (talents et talents de classe sont décrits dans la page de leur arbre et de leur classe, sans page à eux), le script prévient
 au-delà de 19 000.
 
 ## Voir le site en local

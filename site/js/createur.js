@@ -107,6 +107,8 @@
   function wikiHref(ref) {
     var i = ref.indexOf('|'), sec = ref.slice(0, i), key = ref.slice(i + 1);
     var slug = WIKI && (WIKI[ref] || (sec === 'affixes' && WIKI['affixes|*:' + key.split(':').pop()]));
+    // talents et talents de classe : décrits dans la page de leur arbre ou de leur classe
+    if (WIKI && WIKI['@' + ref]) return 'wiki/' + WIKI['@' + ref];
     // pages du wiki : wiki/<rubrique>/<permalien> (relatif au dossier de la langue)
     return WSEC[sec] ? 'wiki/' + WSEC[sec] + (slug ? '/' + slug : '') : 'wiki';
   }
@@ -131,6 +133,12 @@
         var numeric = /^\d+$/.test(String(e.id));
         if (e.s === 'affixes') { var st = e.data && e.data.stat; if (st) { W['affixes|' + e.parent + ':' + st] = e.slug; if (!W['affixes|*:' + st]) W['affixes|*:' + st] = e.slug; } return; }
         if (numeric) W[e.s + '|nom:' + e.nom] = e.slug; else W[e.s + '|' + e.id] = e.slug;
+      });
+      // talents → arbres/<arbre>#t-<talent>, talents de classe → classes/<classe>#a-<nœud>
+      (C.entrees || []).forEach(function (e) {
+        var p = e.s === 'talents' ? ['trees', 'arbres', 't-'] : e.s === 'ascensions' ? ['classes', 'classes', 'a-'] : null;
+        var ps = p && e.slug && W[p[0] + '|' + e.parentId];
+        if (ps) W['@' + e.s + '|' + e.id] = p[1] + '/' + ps + '#' + p[2] + e.slug;
       });
       WIKI = W;
       document.querySelectorAll('a[data-wk]').forEach(function (a) { a.href = wikiHref(a.getAttribute('data-wk')); });

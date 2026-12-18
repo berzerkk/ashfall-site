@@ -78,6 +78,7 @@ export function pagesWiki({ accueil = false } = {}) {
       if (!S.list.length) continue;
       ecrire(s.k, { titre: S.nom, description: court(`${S.nom} (${S.list.length}) — ${descWiki}`), contenu: R.pageListe(s.k, {}), k: s.k });
       for (const e of S.list) {
+        if (R.pageDe(e)) continue; // talents et talents de classe : décrits dans la page de leur arbre ou de leur classe
         const resume = texte(R.resume(e)) || texte(e.desc);
         const description = court(resume ? `${e.nom} : ${resume}` : `${e.nom} — ${S.sing}. ${descWiki}`);
         ecrire(s.k + '/' + e.slug, { titre: e.nom + ' — ' + S.nom, description, contenu: R.pageEntite(e, retro), k: s.k });
