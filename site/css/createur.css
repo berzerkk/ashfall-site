@@ -151,7 +151,7 @@ input[type=range] { accent-color: var(--gold); }
 .cr-repere:hover, .cr-repere.on { border-color: var(--gold); }
 .cr-repere .l { font-size: 11px; color: var(--cr-dim); }
 .cr-repere .v { font-size: 13.5px; font-weight: 700; color: #fff1d6; }
-.cr-repere.nul .v { color: #5d574e; }
+.cr-repere.nul .v { color: #8a847a; }
 .cr-repere:has(.cr-res) { grid-column: 1 / -1; }
 .cr-res { display: inline-block; min-width: 3.2em; margin-right: 8px; }
 .cr-res::after { content: " %"; font-weight: 400; font-size: 11px; }
@@ -163,7 +163,7 @@ input[type=range] { accent-color: var(--gold); }
 .cr-grp { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #8d8578; border-bottom: 1px solid #262320; padding-bottom: 2px; margin-bottom: 2px; }
 .cr-stat { font-size: 13px; }
 .cr-stat-l { display: flex; justify-content: space-between; width: 100%; gap: 8px; background: none; border: 0; color: #e2dccf; padding: 2px 0; text-align: left; cursor: pointer; font: inherit; }
-.cr-stat-l small { color: #5d574e; font-size: 10px; }
+.cr-stat-l small { color: #8a847a; font-size: 10px; }
 .cr-stat-l:hover, .cr-stat.on .cr-stat-l { color: var(--gold2); }
 .cr-stat-src { padding: 2px 0 6px; border-left: 2px solid #3a3328; margin-left: 2px; }
 .cr-stat.plat { color: #9eb3ff; padding: 2px 0; }
@@ -210,7 +210,7 @@ input[type=range] { accent-color: var(--gold); }
 .cr-emp .ic img.fantome { opacity: .28; filter: grayscale(1); }
 .cr-emp .slb { font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #8d8578; }
 .cr-emp .nm { font-size: 11.5px; line-height: 1.2; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-.cr-emp .nm.vide { color: #5d574e; }
+.cr-emp .nm.vide { color: #8a847a; }
 .cr-alerte { position: absolute; top: 4px; right: 4px; width: 16px; height: 16px; border-radius: 50%; background: var(--cr-rouge); color: #fff; font: 700 11px/16px sans-serif; }
 .cr-emp.s-helm { grid-area: helm; } .cr-emp.s-amulet { grid-area: amulet; } .cr-emp.s-weapon { grid-area: weapon; } .cr-emp.s-chest { grid-area: chest; }
 .cr-emp.s-offhand { grid-area: offhand; } .cr-emp.s-gloves { grid-area: gloves; } .cr-emp.s-belt { grid-area: belt; } .cr-emp.s-ring1 { grid-area: ring1; }

@@ -1,11 +1,18 @@
-/* Wiki Ashfall — application : chargement, routage par ancre (#/section/entité), recherche, infobulles.
-   Langue : <html lang> ; data-root donne le chemin vers la racine du site (« ../ » dans les dossiers de langue).
+/* Wiki Ashfall — application : chargement, routage par adresse (/wiki/section/entité, /en/wiki/…), recherche, infobulles.
+   Chaque page du wiki existe aussi en page fixe déjà rendue (outils/wiki/pages.mjs, pour les moteurs de recherche et
+   l'affichage immédiat) ; ici, les clics dans le wiki changent l'adresse sans recharger (history.pushState).
+   Les anciennes adresses à ancre (wiki.html#/competences/…, et celles de l'ancien wiki #skills/…) sont converties.
+   Langue : <html lang> ; data-root donne le chemin vers la racine du site (« ../ » dans les dossiers de langue), relatif à
+   <base href> (« / » ou « /en/ »), qui garde les liens relatifs justes quelle que soit la profondeur de l'adresse.
    Les données viennent de donnees/<langue>/ ; les textes de l'interface de js/i18n/wiki.<langue>.js. */
 (function () {
   "use strict";
   var WK = window.WK, R = WK.R, esc = WK.esc, T = WK.t;
   var H = document.documentElement, RACINE = H.getAttribute("data-root") || "", LANGUE = H.lang || "fr";
   R.racine = RACINE;
+  // adresses du wiki dans cette langue : /wiki (accueil), /wiki/<chemin> ; /en/wiki…
+  var PREFIXE = "/" + (LANGUE === "fr" ? "" : LANGUE + "/") + "wiki";
+  R.base = PREFIXE + "/"; R.urlAccueil = PREFIXE;
   var $ = function (s) { return document.querySelector(s); };
   var app = $("#wk-app"), side = $("#wk-side"), nav = $("#nav"), tt = $("#wk-tt");
   var DB = null, PROG = null, retro = null, cheminPrec = null, courant = { k: null, q: {} };
@@ -47,12 +54,10 @@
   var dossier = RACINE + "donnees/" + LANGUE + "/";
   Promise.all([
     chargerScript(RACINE + "js/i18n/wiki." + LANGUE + ".js"),
-    charger(dossier + "catalogue.json"), charger(dossier + "builder.json"),
-    // en dehors du français, les permaliens des affixes et corruptions sont tirés des noms français
-    LANGUE === "fr" ? null : charger(RACINE + "donnees/fr/builder.json")
+    charger(dossier + "catalogue.json"), charger(dossier + "builder.json")
   ]).then(function (res) {
     WK.setLangue(LANGUE);
-    DB = WK.construire(res[1], res[2], res[3]);
+    DB = WK.construire(res[1], res[2]);
     R.init(DB);
     $("#wk-v").textContent = "v" + DB.version;
     var marque = $(".wk-marque"); if (marque) marque.textContent = T("wiki");
@@ -72,15 +77,7 @@
       "<p>" + tx("erreurServeur", "The wiki must be served by a web server (for example node serve.mjs in the site folder).") + "</p></div>";
   });
 
-  function rendreMenu() {
-    side.innerHTML = '<a class="side-acc" href="#/">' + T("accueilWiki") + "</a>" + DB.groupes.map(function (g) {
-      return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + DB.visibles(g.id).map(function (s) {
-        // pages de synthèse (déblocages, progression) : entrées ordinaires, juste après leur rubrique
-        var plus = R.annexes(s.k).map(function (x) { return '<a href="#/' + x.k + '" data-k="' + x.k + '"><span>' + esc(x.nom) + "</span><b>" + (x.n != null ? x.n : "") + "</b></a>"; }).join("");
-        return '<a href="#/' + s.k + '" data-k="' + s.k + '"><span>' + esc(s.nom) + "</span><b>" + DB.sec[s.k].list.length + "</b></a>" + plus;
-      }).join("") + "</div>";
-    }).join("");
-  }
+  function rendreMenu() { side.innerHTML = R.menu(null); }
   function marquerMenu(k) {
     side.querySelectorAll("a[data-k]").forEach(function (a) {
       var on = a.getAttribute("data-k") === k;
@@ -90,12 +87,25 @@
   }
 
   /* ── Routage ── */
+  function estWiki(p) { return p === PREFIXE || p === PREFIXE + ".html" || p === PREFIXE + "/" || p.indexOf(PREFIXE + "/") === 0; }
   function lireAncre() {
-    var h = location.hash.replace(/^#\/?/, ""), i = h.indexOf("?");
-    var chemin = i >= 0 ? h.slice(0, i) : h, qs = i >= 0 ? h.slice(i + 1) : "";
+    var p = location.pathname, chemin = "";
+    if (p.indexOf(PREFIXE + "/") === 0) chemin = p.slice(PREFIXE.length + 1).replace(/\.html$/, "").replace(/\/+$/, "");
+    if (chemin === "404") chemin = ""; // page d'erreur servie telle quelle
     var q = {};
-    new URLSearchParams(qs).forEach(function (v, k) { q[k] = v; });
+    new URLSearchParams(location.search).forEach(function (v, k) { if (k !== "lang") q[k] = v; });
     return { parts: chemin.split("/").filter(Boolean).map(function (x) { try { return decodeURIComponent(x); } catch (e) { return x; } }), q: q, chemin: chemin };
+  }
+  function naviguer(url, remplacer) {
+    history[remplacer ? "replaceState" : "pushState"](null, "", url);
+    router();
+  }
+  // anciennes adresses à ancre du nouveau wiki : wiki.html#/competences/x?tag=y → /wiki/competences/x?tag=y
+  function ancreNouvelle() {
+    var h = location.hash;
+    if (h.indexOf("#/") !== 0) return;
+    var i = h.indexOf("?"), c = (i >= 0 ? h.slice(2, i) : h.slice(2)).replace(/\/+$/, ""), qs = i >= 0 ? h.slice(i) : "";
+    history.replaceState(null, "", R.chemin(c) + qs);
   }
   // Liens de l'ancien wiki (wiki/#skills/fireball) : section du catalogue et identifiant → #/competences/<permalien>
   var ANCIENNES = { weapons: "armes", shields: "boucliers", armor: "armures", corruption: "corruptions" };
@@ -106,6 +116,7 @@
     try { id = i < 0 ? "" : decodeURIComponent(h.slice(i + 1)); } catch (e) { id = h.slice(i + 1); }
     var k = ANCIENNES[src] || null;
     WK.SECTIONS.forEach(function (s) { if (!k && s.src === src) k = s.k; });
+    if (!k) return false; // simple ancre dans la page
     var cible = "#/";
     if (k && DB.sec[k]) {
       cible = "#/" + k;
@@ -113,17 +124,20 @@
       var e = id ? DB.sec[k].byId[id] || (c && DB.sec[k].bySlug[c.slug]) : null;
       if (e) cible += "/" + encodeURIComponent(e.slug);
     }
-    history.replaceState(null, "", location.pathname + location.search + cible);
+    history.replaceState(null, "", cible === "#/" ? R.chemin("") : R.chemin(cible.slice(2)));
     return true;
   }
+  var prerendu = app.getAttribute("data-route"); // page fixe : contenu déjà rendu pour cette route
+  if (prerendu !== null) cheminPrec = prerendu; // pas de retour en haut si on a déjà fait défiler la page fixe
   function router() {
     if (!DB) return;
+    ancreNouvelle();
     ancienLien();
     cacherTt();
+    var a = lireAncre(), p = a.parts, html, titre = T("wiki"), k = null, e = null;
     // on vide la recherche du haut en changeant de page (sauf sur la page de résultats, qui la reprend)
     var champ = document.getElementById("wk-q");
-    if (champ && !/^#\/recherche/.test(location.hash)) champ.value = "";
-    var a = lireAncre(), p = a.parts, html, titre = T("wiki"), k = null, e = null;
+    if (champ && p[0] !== "recherche") champ.value = "";
     if (!p.length) { html = R.accueil(); titre = T("accueil"); }
     else if (p[0] === "recherche") { html = R.pageRecherche(a.q.q || ""); titre = T("recherche"); }
     else if (p[0] === "deblocages") { html = R.pageDeblocages(a.q); titre = T("deblocagesTitre"); k = "deblocages"; }
@@ -131,7 +145,7 @@
     else if (p[0] === "progression") {
       // courbes de progression : données chargées à la première visite (communes aux langues)
       html = R.pageProgression(PROG); titre = T("progTitre"); k = "progression";
-      if (!PROG) charger(RACINE + "donnees/progression.json").then(function (d) { PROG = d; if (lireAncre().parts[0] === "progression") router(); })
+      if (!PROG) charger(RACINE + "donnees/progression.json").then(function (d) { PROG = d; if (lireAncre().parts[0] === "progression") { prerendu = null; router(); } })
         .catch(function (err) { var n = app.querySelector(".wl-progression .note"); if (n) n.textContent = T("erreurTexte") + " (" + err.message + ")."; });
     }
     else if (DB.sec[p[0]]) {
@@ -142,8 +156,15 @@
         else { html = introuvable(p.join("/"), p[1]); titre = T("introuvable"); }
       } else { html = R.pageListe(k, a.q); titre = DB.sec[k].nom; }
     } else { html = introuvable(p.join("/"), p[p.length - 1]); titre = T("introuvable"); }
-    app.innerHTML = html;
+    // première route d'une page fixe : le contenu affiché est déjà le bon (sans filtre ni recherche), on le garde
+    var cleRoute = a.chemin + (location.search.replace(/[?&]lang=[^&]*/, "").replace(/^&/, "?") || "");
+    if (prerendu !== cleRoute) app.innerHTML = html;
+    prerendu = null;
     document.title = titre + " — " + T("titreSuffixe");
+    // le menu des langues mène à la même page dans l'autre langue
+    H.setAttribute("data-page", a.chemin ? "wiki/" + a.chemin : "wiki.html");
+    var LG = window.ASHFALL_LANGUES;
+    if (LG) document.querySelectorAll(".langue-liste a[data-code]").forEach(function (x) { x.setAttribute("href", LG.url(x.getAttribute("data-code"))); });
     courant = { k: k, q: a.q, e: e, liste: !!(k && !p[1]) };
     marquerMenu(k);
     if (a.chemin !== cheminPrec) {
@@ -154,7 +175,22 @@
     brancherListe();
   }
   function introuvable(chemin, mot) { return R.introuvable(chemin, mot); }
-  window.addEventListener("hashchange", router);
+  window.addEventListener("popstate", router);
+  // ancre ajoutée à la main (ancien lien collé dans la barre d'adresse) : convertie, puis affichée
+  window.addEventListener("hashchange", function () { var avant = location.href; ancreNouvelle(); ancienLien(); if (location.href !== avant) router(); });
+  // clics sur un lien du wiki : changement d'adresse sans recharger la page
+  document.addEventListener("click", function (ev) {
+    if (ev.defaultPrevented || ev.button !== 0 || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || !DB) return;
+    var l = ev.target.closest && ev.target.closest("a[href]");
+    if (!l || l.target || l.hasAttribute("download")) return;
+    var u = new URL(l.href, location.href);
+    if (u.origin !== location.origin || !estWiki(u.pathname)) return;
+    if (u.pathname === location.pathname && u.search === location.search && u.hash) return; // ancre dans la page
+    ev.preventDefault();
+    menu(false);
+    var chemin = u.pathname === PREFIXE + ".html" || u.pathname === PREFIXE + "/" ? PREFIXE : u.pathname;
+    naviguer(chemin + u.search + u.hash);
+  });
 
   /* Filtre texte des listes : met à jour l'URL sans créer d'entrée d'historique */
   function brancherListe() {
@@ -181,8 +217,8 @@
     if (!tr || ev.target.closest("a, button, input, select")) return;
     if (window.getSelection && String(window.getSelection())) return; // l'utilisateur sélectionne du texte
     var h = tr.getAttribute("data-href");
-    if (ev.button === 1 || ev.ctrlKey || ev.metaKey) { window.open(location.pathname + location.search + h, "_blank", "noopener"); return; }
-    if (ev.button === 0) location.hash = h.replace(/^#/, "");
+    if (ev.button === 1 || ev.ctrlKey || ev.metaKey) { window.open(h, "_blank", "noopener"); return; }
+    if (ev.button === 0) naviguer(h);
   }
   app.addEventListener("click", ligneLien);
   app.addEventListener("auxclick", ligneLien);
@@ -214,7 +250,7 @@
     sug.querySelectorAll(".sug").forEach(function (a, i) { a.classList.toggle("on", i === actif); a.setAttribute("aria-selected", i === actif ? "true" : "false"); });
     if (actif >= 0) { q.setAttribute("aria-activedescendant", "sug-" + actif); var el = $("#sug-" + actif); if (el) el.scrollIntoView({ block: "nearest" }); }
   }
-  function aller(h) { ouvrirSug(false); q.blur(); if (location.hash === h) router(); else location.hash = h; }
+  function aller(h) { ouvrirSug(false); q.blur(); naviguer(h, location.pathname + location.search === h); }
   q.addEventListener("input", majSug);
   q.addEventListener("focus", function () { if (q.value.trim()) majSug(); });
   q.addEventListener("keydown", function (ev) {

@@ -13,14 +13,15 @@ import { poserPartage } from '../partage.mjs';
 
 verifierOfficiel();
 const TRAD = path.join(RACINE, 'outils/i18n/traductions');
-const PAGES = ['index.html', 'wiki.html', 'createur.html'];
+const PAGES = ['index.html', 'wiki.html', 'createur.html', '404.html'];
 const LANGUES = ['en', 'es', 'de', 'it', 'pt-BR', 'ru', 'ko'];
 const strict = process.argv.includes('--strict');
 
 const echapper = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 let erreurs = 0;
 // balises de partage des pages françaises (sources) : remises à jour depuis leur titre et leur description
-for (const p of PAGES) {
+const SANS_PARTAGE = new Set(['404.html']); // page d'erreur : ni aperçu, ni adresse canonique
+for (const p of PAGES.filter(p => !SANS_PARTAGE.has(p))) {
   const f = path.join(SITE, p), h = fs.readFileSync(f, 'utf8'), n = poserPartage(h, { langue: 'fr', page: p });
   if (n !== h) fs.writeFileSync(f, n);
 }
@@ -31,9 +32,13 @@ for (const L of LANGUES) {
   for (const p of PAGES) {
     let h = fs.readFileSync(path.join(SITE, p), 'utf8');
     h = h.replace(/<html lang="fr" data-root="" data-page="([^"]+)">/, `<html lang="${L}" data-root="../" data-page="$1">`);
+    // pages à <base href="/"> (wiki, page d'erreur) : la base devient le dossier de la langue
+    h = h.replace('<base href="/">', `<base href="/${L}/">`);
     // chemins de fichiers : un niveau plus haut
     h = h.replace(/(\s(?:src|href|poster|data-src|data-full|data-mot-src)=")((?:css|js|media|donnees)\/)/g, '$1../$2');
     h = h.replace(/url\((['"]?)((?:css|js|media|donnees)\/)/g, 'url($1../$2');
+    // srcset des vignettes : refait par outils/images.mjs (lancé après) à partir de src, juste dans chaque langue
+    h = h.replace(/\s(?:srcset|sizes)="[^"]*"/g, '');
     const dico = { ...(t.commun || {}), ...(t[p] || {}) };
     // les clés les plus longues d'abord, pour ne pas casser une phrase qui en contient une plus courte
     const cles = Object.keys(dico).sort((a, b) => b.length - a.length);
@@ -57,7 +62,7 @@ for (const L of LANGUES) {
       }
       return m;
     });
-    h = poserPartage(h, { langue: L, page: p });
+    if (!SANS_PARTAGE.has(p)) h = poserPartage(h, { langue: L, page: p });
     fs.writeFileSync(path.join(SITE, L, p), h);
     if (absentes.length) { erreurs += absentes.length; console.log(`${L}/${p} : ${absentes.length} clé(s) introuvable(s) :`, absentes.slice(0, 5).map(x => x.slice(0, 60))); }
   }

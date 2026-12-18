@@ -12,9 +12,10 @@
 <meta property="og:description" content="Ashfall: a fantasy hack'n'slash for Windows. Ten classes, spells reshaped by supports, leagues and a campaign you replay in Nightmare.">
 <meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://play-ashfall.com/en/index.html">
+<meta property="og:url" content="https://play-ashfall.com/en/">
+<link rel="canonical" href="https://play-ashfall.com/en/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/">
 <!--/partage-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/entete-pied.css">
 <link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../media/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../media/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="../media/apple-touch-icon.png">
 </head>
 <body>
@@ -41,7 +42,7 @@
   <a class="nav-logo" href="#" aria-label="Ashfall"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
   <nav class="nav-d">
     <a href="wiki.html">Wiki</a>
-    <a href="createur.html" title="Build planner">Builds</a>
+    <a href="createur.html">Build planner</a>
     <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
     <div data-langue></div>
     <a class="btn btn-petit" href="#telecharger">Play now</a>
@@ -54,6 +55,7 @@
 <!-- ═══ En-tête plein écran : montage de gameplay ═══ -->
 <section class="hero" id="haut">
   <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../media/montage.jpg">
+    <source src="../media/montage-mobile.mp4" type="video/mp4" media="(max-aspect-ratio: 4/5)">
     <source src="../media/montage.mp4" type="video/mp4">
   </video>
   <div class="hero-veil"></div>
@@ -102,14 +104,14 @@
     <h2 class="center">Latest updates</h2>
     <div class="feature-news">
       <article class="fnews reveal">
-        <div class="fnews-img"><img src="../media/img/cover_0_14_en_1280.webp" alt="Version 0.14.0 — Catacombs, arena and friends" loading="lazy"></div>
+        <div class="fnews-img"><img src="../media/img/cover_0_14_en_1280.webp" srcset="../media/img/cover_0_14_en_640.webp 640w, ../media/img/cover_0_14_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 600px" alt="Version 0.14.0 — Catacombs, arena and friends" loading="lazy"></div>
         <p class="fnews-tag">Version 0.14.0 · December 13, 2026</p>
         <h3>Catacombs, arena and friends</h3>
         <p>The Morteval Catacombs completely remade with a new Lord of the Ossuaries, the Marsh and the Domain overhauled, an endless arena at the Refuge, and Ashfall goes social: friends, chat and private messages. Skills now unlock as your hero levels up, unique to each hero.</p>
         <a class="btn btn-red" href="news/0-14-0.html">Read the patch notes</a>
       </article>
       <article class="fnews reveal">
-        <div class="fnews-img"><img src="../media/img/cover_0_13_en_1280.webp" alt="Version 0.13.0 — The Online Refuge" loading="lazy"></div>
+        <div class="fnews-img"><img src="../media/img/cover_0_13_en_1280.webp" srcset="../media/img/cover_0_13_en_640.webp 640w, ../media/img/cover_0_13_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 600px" alt="Version 0.13.0 — The Online Refuge" loading="lazy"></div>
         <p class="fnews-tag">Version 0.13.0 · December 9, 2026</p>
         <h3>The Online Refuge</h3>
         <p>The Forest Edge's goblins and wolves remade, a new Goblin Wolf Rider and scenery that breaks under your blows. Ashfall goes online (Steam or Discord account, player-to-player auction house), speaks six new languages, and the refuge starts its overhaul.</p>
@@ -118,19 +120,19 @@
     </div>
     <div class="news-row">
       <a class="ncard reveal" href="news/0-12-0.html">
-        <img src="../media/img/cover_0_12_en_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/cover_0_12_en_1280.webp" srcset="../media/img/cover_0_12_en_640.webp 640w, ../media/img/cover_0_12_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.12.0 · December 6, 2026</span>
         <b>The Great Overhaul</b>
         <span class="ncard-text">The scenery of all five acts and the monsters remade, 27 legendary weapons with their own look, a button to report a bug.</span>
       </a>
       <a class="ncard reveal" href="news/0-11-0.html">
-        <img src="../media/img/cover_0_11_en_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/cover_0_11_en_1280.webp" srcset="../media/img/cover_0_11_en_640.webp 640w, ../media/img/cover_0_11_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.11.0 · December 4, 2026</span>
         <b>The Breaker</b>
         <span class="ncard-text">A new class and its Burst, the Forest Edge remade from bridge to waterfall, the Codex from the sky.</span>
       </a>
       <a class="ncard reveal" href="news/0-10-0.html">
-        <img src="../media/img/anomalie_temoin_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/anomalie_temoin_1280.webp" srcset="../media/img/anomalie_temoin_640.webp 640w, ../media/img/anomalie_temoin_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.10.0 · November 29, 2026</span>
         <b>Classified</b>
         <span class="ncard-text">The Bureau and its ten anomalies, the Ash Reliquary, Omens, achievements and the intro comic.</span>
@@ -138,7 +140,6 @@
     </div>
     <div class="row-cta">
       <a class="btn btn-dark" href="news/index.html">See all <span class="arr">↗</span></a>
-      <a class="btn btn-dark" href="news/index.html">Changelog <span class="arr">↗</span></a>
     </div>
   </div>
   <div class="divider" aria-hidden="true"><span>✦</span></div>
@@ -216,7 +217,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/event_trou_noir.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" alt="Expedition map" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" alt="Solar system" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" srcset="../media/img/int_espace_expedition_640.webp 640w, ../media/img/int_espace_expedition_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Expedition map" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" srcset="../media/img/int_espace_solaire_640.webp 640w, ../media/img/int_espace_solaire_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Solar system" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -234,7 +235,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/glitch_galion.mp4" poster="../media/clips/glitch_galion.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" alt="Inside a glitched rift" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" alt="A recursive rift on the beach" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" alt="The Glitch Laboratory" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" srcset="../media/img/glitch_monde_640.webp 640w, ../media/img/glitch_monde_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Inside a glitched rift" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" srcset="../media/img/glitch_faille_640.webp 640w, ../media/img/glitch_faille_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="A recursive rift on the beach" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" srcset="../media/img/int_labo_640.webp 640w, ../media/img/int_labo_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="The Glitch Laboratory" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -251,7 +252,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_foudre.mp4" poster="../media/clips/horde_foudre.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" alt="The map table" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" alt="The Hanging Reliquary" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" srcset="../media/img/int_carte_640.webp 640w, ../media/img/int_carte_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="The map table" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" srcset="../media/img/fleche_640.webp 640w, ../media/img/fleche_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="The Hanging Reliquary" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -268,7 +269,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/classifie_anomalie.mp4" poster="../media/clips/event_breche.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" alt="The Witness's museum" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" alt="The Bureau's hall" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" srcset="../media/img/anomalie_temoin_640.webp 640w, ../media/img/anomalie_temoin_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="The Witness's museum" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" srcset="../media/img/bureau_640.webp 640w, ../media/img/bureau_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="The Bureau's hall" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -357,7 +358,7 @@
     <div><h4>Play</h4><a href="#telecharger">Download</a><a href="news/0-14-0.html">What's new</a><a href="#route">Roadmap</a></div>
     <div><h4>Learn</h4><a href="#classes">Classes</a><a href="createur.html">Build planner</a><a href="wiki.html">Wiki</a></div>
     <div><h4>Community</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.instagram.com/ashfallgames/">Instagram</a><a href="https://www.tiktok.com/@ashfallgame">TikTok</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
-    <div><h4>Other</h4><a href="news/index.html">Changelog</a><a href="https://play-ashfall.com/confidentialite.html">Privacy</a></div>
+    <div><h4>Other</h4><a href="news/index.html">Changelog</a><a href="https://play-ashfall.com/confidentialite">Privacy</a></div>
   </div>
   <div class="pied-mot" aria-hidden="true">
     <div class="pm-calque pm-fond"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>

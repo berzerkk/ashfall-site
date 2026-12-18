@@ -9,13 +9,15 @@
   "scripts": {
     "apercu": "node serve.mjs",
     "donnees": "node outils/wiki/preparer.mjs",
-    "pages": "node outils/i18n/generer.mjs --strict",
-    "actualites": "node outils/news/generer.mjs",
+    "pages": "node outils/i18n/generer.mjs --strict && node outils/images.mjs",
+    "actualites": "node outils/news/generer.mjs && node outils/images.mjs",
     "coreen": "node outils/police/coreen-site.mjs",
     "police": "cd outils/police && node construire-police.mjs svg/glyphes.json ../../site/media/police/Ashfall-essai.otf",
     "portraits": "node outils/monstres/serveur.mjs",
-    "tout": "npm run donnees && npm run pages && npm run actualites && npm run coreen && npm run jeu",
-    "jeu": "node outils/jeu.mjs"
+    "tout": "npm run donnees && npm run pages && npm run actualites && npm run coreen && npm run jeu && npm run construire",
+    "jeu": "node outils/jeu.mjs",
+    "construire": "node outils/construire.mjs",
+    "images": "node outils/images.mjs"
   },
   "devDependencies": {
     "opentype.js": "^1.3.4"

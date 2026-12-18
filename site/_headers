@@ -1,0 +1,9 @@
+# Durées de cache de Cloudflare (Workers Static Assets). Sans règle : revalidation à chaque visite (max-age=0 et
+# ETag : un fichier inchangé n'est pas retéléchargé). C'est le cas des pages, des styles, des scripts, des données
+# du wiki et du créateur, et de latest.json (mises à jour du jeu), pour que tout change ensemble à chaque publication.
+# Les images et vidéos (les plus lourdes) gardent leur nom quand elles sont refaites : un jour en cache, puis
+# revalidées en arrière-plan pendant une semaine.
+/media/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/favicon.ico
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

@@ -49,7 +49,6 @@
     "0.10.0 · 29 novembre 2026": "0.10.0 · 29. November 2026",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "Das Büro und seine zehn Anomalien, das Reliquiar der Asche, die Omen, Erfolge und der Intro-Comic.",
     "Voir tout <span class=\"arr\">↗</span>": "Alle ansehen <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "Änderungsprotokoll <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "Was dich erwartet",
     "Des hordes à balayer": "Horden zum Niedermähen",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "Zehn Klassen, 90 Fertigkeiten und 102 Unterstützungen, die jeden Zauber verwandeln. Bring deinen Helden bis Stufe 100 und lass Meteore auf Fluten von Feinden regnen.",
@@ -133,7 +132,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Plane deinen Ashfall-Charakter: Ausrüstung, Fertigkeiten und Unterstützungen, Klassenbaum, Göttertalente, Baum der Lande und Sonnensystem.",
     "Chargement des données du jeu…": "Spieldaten werden geladen…",
     "Le créateur de build a besoin de JavaScript.": "Der Build-Planer benötigt JavaScript.",
-    "Règles et données tirées du jeu": "Regeln und Daten aus dem Spiel"
+    "Ashfall · Créateur de build": "Ashfall · Build-Planer"
   },
   "wiki.html": {
     "Wiki — Ashfall": "Wiki — Ashfall",
@@ -147,5 +146,12 @@
     "Chargement des données du jeu…": "Spieldaten werden geladen…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "Das Wiki benötigt JavaScript, um die Spieldaten anzuzeigen.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Spieldaten 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "Seite nicht gefunden — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "Diese Seite existiert nicht oder ist umgezogen.",
+    "Erreur 404": "Fehler 404",
+    "Page introuvable": "Seite nicht gefunden",
+    "Retour à l'accueil": "Zur Startseite"
   }
 }

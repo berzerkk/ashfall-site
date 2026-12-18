@@ -1,8 +1,15 @@
 {
   "name": "ashfall-site",
   "compatibility_date": "2026-12-03",
+  // Avant chaque déploiement : pages fixes du wiki et plans du site, produits dans site/ (outils/construire.mjs).
+  "build": {
+    "command": "node outils/construire.mjs --deploiement"
+  },
   // Le site publié est le dossier site/ (outils/ et le reste du dépôt ne sont pas en ligne).
+  // Adresse inconnue : le 404.html le plus proche (site/404.html, site/<langue>/404.html, site/<langue>/wiki/404.html),
+  // avec le statut 404.
   "assets": {
-    "directory": "./site"
+    "directory": "./site",
+    "not_found_handling": "404-page"
   }
 }

@@ -79,7 +79,7 @@ html { scroll-padding-top: 80px; }
 .le .pied a:hover { color: var(--or2); }
 .le .pied-marque .nav-logo { font-size: 24px; display: inline-block; }
 .le .pied-marque p { color: var(--pale); font-size: 14px; }
-.le .pied-bas { text-align: center; color: #5e6676; font-size: 12px; margin: 40px 0 0; letter-spacing: 0.1em; }
+.le .pied-bas { text-align: center; color: #8d95a5; font-size: 12px; margin: 40px 0 0; letter-spacing: 0.1em; }
 
 /* ── Petits écrans ── */
 @media (max-width: 1480px) {
@@ -88,11 +88,16 @@ html { scroll-padding-top: 80px; }
   .le .nav nav a { font-size: 12px; letter-spacing: 0.12em; }
   .le .nav-logo { font-size: 26px; }
 }
+/* entre 1100 et 1366 px : liens un peu plus serrés, pour que la navigation tienne de part et d'autre du logo */
+@media (max-width: 1366px) {
+  .le .nav { gap: 16px; }
+  .le .nav nav { gap: 14px; }
+  .le .nav nav a { letter-spacing: 0.1em; }
+  .le .nav nav a.btn { padding: 9px 20px; }
+}
 @media (max-width: 1100px) {
   .le .nav { grid-template-columns: auto 1fr auto; }
   .le .nav nav { display: none; }
-  .le .nav.ouvert nav { display: flex; flex-direction: column; position: fixed; left: 0; right: 0; top: 64px; background: rgba(6, 8, 12, .97); padding: 20px; gap: 14px; }
-  .le .nav.ouvert .nav-d { top: 260px; }
   .le .nav-logo { grid-column: 1; font-size: 24px; }
   .le .burger { display: grid; gap: 5px; grid-column: 3; background: none; border: 0; cursor: pointer; padding: 6px; }
   .le .burger span { width: 24px; height: 2px; background: var(--or); }
@@ -257,12 +262,24 @@ html:lang(ko) {
    tiennent pas de part et d'autre du logo (langues aux mots longs, entre 1100 et ~1400 px de large). */
 .le .nav.serree { grid-template-columns: auto 1fr auto; }
 .le .nav.serree nav { display: none; }
-.le .nav.serree.ouvert nav { display: flex; flex-direction: column; position: fixed; left: 0; right: 0; top: 64px; background: rgba(6, 8, 12, .97); padding: 20px; gap: 14px; }
-.le .nav.serree.ouvert .nav-d { top: 260px; }
 .le .nav.serree .nav-logo { grid-column: 1; font-size: 24px; }
 .le .nav.serree .burger { display: grid; gap: 5px; grid-column: 3; background: none; border: 0; cursor: pointer; padding: 6px; }
 .le .nav.serree .burger span { width: 24px; height: 2px; background: var(--or); }
 .le .nav.serree .langue-liste { position: static; margin-top: 6px; box-shadow: none; }
+/* Menu ouvert (burger) : le bandeau devient un seul panneau opaque, logo et burger en haut, puis les deux groupes
+   de liens à la suite (rien ne se chevauche et le contenu de la page ne transparaît pas). */
+@media (max-width: 1100px) {
+  .le .nav.ouvert { background: var(--fond); backdrop-filter: none; border-color: var(--trait); max-height: 100dvh; overflow-y: auto; row-gap: 0; }
+  .le .nav.ouvert .nav-logo, .le .nav.ouvert .burger { grid-row: 1; }
+  .le .nav.ouvert nav { display: flex; flex-direction: column; align-items: center; position: static; grid-column: 1 / -1; gap: 14px; padding: 0; }
+  .le .nav.ouvert .nav-g { grid-row: 2; padding-top: 24px; }
+  .le .nav.ouvert .nav-d { grid-row: 3; margin-top: 20px; padding: 20px 0 24px; border-top: 1px solid var(--trait); }
+}
+.le .nav.serree.ouvert { background: var(--fond); backdrop-filter: none; border-color: var(--trait); max-height: 100dvh; overflow-y: auto; row-gap: 0; }
+.le .nav.serree.ouvert .nav-logo, .le .nav.serree.ouvert .burger { grid-row: 1; }
+.le .nav.serree.ouvert nav { display: flex; flex-direction: column; align-items: center; position: static; grid-column: 1 / -1; gap: 14px; padding: 0; }
+.le .nav.serree.ouvert .nav-g { grid-row: 2; padding-top: 24px; }
+.le .nav.serree.ouvert .nav-d { grid-row: 3; margin-top: 20px; padding: 20px 0 24px; border-top: 1px solid var(--trait); }
 /* Coréen : police maison (outils/police/coreen-site.mjs) pour les grands titres seulement, 20 px et plus. Le menu, les
    boutons, les onglets et les étiquettes gardent la police coréenne classique, plus lisible en petit. Le fichier n'est
    téléchargé que si la page contient du coréen ; une syllabe absente retombe sur la police classique. */

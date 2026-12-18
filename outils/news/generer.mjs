@@ -113,7 +113,8 @@ for (const L of LANGUES) {
     if (f === 'index.html') {
       const sec = entre(s, '<section class="news-all">', '</section>');
       if (!sec) throw new Error(`${L}/news/index.html : liste introuvable`);
-      corps = `<main class="news-liste"><div class="wrap">${contenu(sec.replace(/^\s*<div class="wrap">/, '').replace(/<\/div>\s*$/, ''), racine)}</div></main>`;
+      // le titre de la liste (un h2 dans la page officielle) est le titre principal de notre page
+      corps = `<main class="news-liste"><div class="wrap">${contenu(sec.replace(/^\s*<div class="wrap">/, '').replace(/<\/div>\s*$/, '').replace(/<h2>([\s\S]*?)<\/h2>/, '<h1>$1</h1>'), racine)}</div></main>`;
     } else {
       // fond du haut de page : la première capture de l'article (la couverture officielle contient déjà son titre en image)
       const heroImg = (/<figure class="ps-img">\s*<img src="([^"]*)"/.exec(s) || [])[1] || (/<div class="post-hero"><img src="([^"]*)"/.exec(s) || [])[1];

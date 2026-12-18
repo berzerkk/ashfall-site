@@ -48,7 +48,6 @@
     "Une nouvelle classe et son Fracas, La Lisière refaite de pont en cascade, le Codex vu du ciel.": "Una nuova classe e il suo Scoppio, il Limitare della Foresta rifatto dal ponte alla cascata, il Codex visto dal cielo.",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "Il Bureau e le sue dieci anomalie, il Reliquiario delle Ceneri, i Presagi, le imprese e il fumetto introduttivo.",
     "Voir tout <span class=\"arr\">↗</span>": "Vedi tutto <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "Registro delle modifiche <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "Cosa ti aspetta",
     "Des hordes à balayer": "Orde da spazzare via",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "Dieci classi, 90 abilità e 102 supporti che trasformano ogni incantesimo. Porta il tuo eroe fino al livello 100 e fai piovere meteore su maree di nemici.",
@@ -133,7 +132,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Pianifica il tuo personaggio di Ashfall: equipaggiamento, abilità e supporti, albero di classe, talenti degli dèi, Albero delle Terre e sistema solare.",
     "Chargement des données du jeu…": "Caricamento dei dati di gioco…",
     "Le créateur de build a besoin de JavaScript.": "Il pianificatore di build richiede JavaScript.",
-    "Règles et données tirées du jeu": "Regole e dati tratti dal gioco"
+    "Ashfall · Créateur de build": "Ashfall · Pianificatore di build"
   },
   "wiki.html": {
     "Wiki — Ashfall": "Wiki — Ashfall",
@@ -147,5 +146,12 @@
     "Chargement des données du jeu…": "Caricamento dei dati del gioco…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "La wiki ha bisogno di JavaScript per mostrare i dati del gioco.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Dati del gioco 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "Pagina non trovata — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "Questa pagina non esiste o ha cambiato indirizzo.",
+    "Erreur 404": "Errore 404",
+    "Page introuvable": "Pagina non trovata",
+    "Retour à l'accueil": "Torna alla home"
   }
 }

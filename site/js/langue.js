@@ -4,8 +4,9 @@
    Redirection seulement depuis les pages à la racine (français, l'adresse par défaut) : vers la langue choisie dans le menu,
    sinon celle du navigateur (anglais par défaut). Une page de langue ouverte directement (/ko/…, lien partagé) n'est jamais
    redirigée, ni une page vue par un robot d'indexation (chaque langue doit rester indexable à sa propre adresse).
-   Le fragment d'adresse (#/competences/…, #b=…) est conservé quand on change de langue. */
+   L'adresse (paramètres ?tag=…, fragment #b=…) est conservée quand on change de langue. */
 (function () {
+  document.documentElement.classList.add("js"); // styles qui supposent le script actif (apparitions au défilement…)
   var LANGUES = [
     { code: "fr", nom: "Français" }, { code: "en", nom: "English" }, { code: "es", nom: "Español" },
     { code: "de", nom: "Deutsch" }, { code: "it", nom: "Italiano" }, { code: "pt-BR", nom: "Português (Brasil)" },
@@ -14,10 +15,11 @@
   // même clé que l'ancien site : le choix de langue des visiteurs est conservé
   var SOURCE = "fr", REPLI = "en", CLE = "ashfall-lang";
   var h = document.documentElement;
-  var racine = h.getAttribute("data-root") || "", page = h.getAttribute("data-page") || "index.html";
+  var racine = h.getAttribute("data-root") || "";
   var codes = LANGUES.map(function (l) { return l.code; });
   var courante = codes.indexOf(h.lang) >= 0 ? h.lang : SOURCE;
-  function url(c) { return racine + (c === SOURCE ? "" : c + "/") + page; }
+  // data-page est relu à chaque fois : le wiki le change en passant d'une page à l'autre sans recharger
+  function url(c) { return racine + (c === SOURCE ? "" : c + "/") + (h.getAttribute("data-page") || "index.html"); }
   window.ASHFALL_LANGUES = { liste: LANGUES, courante: courante, racine: racine, url: url };
 
   // choix mémorisé, sinon langue du navigateur
@@ -34,7 +36,7 @@
     voulue = voulue || REPLI;
   }
   var robot = /bot|crawl|spider|slurp|lighthouse|facebookexternalhit|embedly|preview/i.test(navigator.userAgent || "");
-  if (courante === SOURCE && voulue !== courante && !robot && !/[?&]lang=(?:garder|keep)\b/.test(location.search)) { location.replace(url(voulue) + location.hash); return; }
+  if (courante === SOURCE && voulue !== courante && !robot && !/[?&]lang=(?:garder|keep)\b/.test(location.search)) { location.replace(url(voulue) + location.search + location.hash); return; }
 
   // menu des langues, posé dans chaque [data-langue] de la page (navigation et pied)
   function monter() {
@@ -58,7 +60,7 @@
         var a = e.target.closest("a[data-code]"); if (!a) return;
         e.preventDefault();
         try { localStorage.setItem(CLE, a.getAttribute("data-code")); } catch (er) {}
-        location.href = url(a.getAttribute("data-code")) + location.hash;
+        location.href = url(a.getAttribute("data-code")) + location.search.replace(/[?&]lang=[^&]*/, "").replace(/^&/, "?") + location.hash;
       });
     });
   }

@@ -50,7 +50,6 @@
     "0.10.0 · 29 novembre 2026": "0.10.0 · 2026년 11월 29일",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "사무국과 열 가지 이상 개체, 재의 성유물함, 징조, 업적, 인트로 만화.",
     "Voir tout <span class=\"arr\">↗</span>": "모두 보기 <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "변경 내역 <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "당신을 기다리는 것",
     "Des hordes à balayer": "쓸어버릴 적의 무리",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "열 가지 클래스, 90개 스킬, 모든 주문을 바꾸는 102개 보조. 영웅을 레벨 100까지 키우고 밀려드는 적의 물결 위로 유성을 쏟아부으세요.",
@@ -135,7 +134,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Ashfall 캐릭터를 계획하세요: 장비, 스킬과 보조, 클래스 트리, 신의 특성, 대지의 나무, 태양계.",
     "Chargement des données du jeu…": "게임 데이터를 불러오는 중…",
     "Le créateur de build a besoin de JavaScript.": "빌드 플래너를 사용하려면 JavaScript가 필요합니다.",
-    "Règles et données tirées du jeu": "게임에서 가져온 규칙과 데이터"
+    "Ashfall · Créateur de build": "Ashfall · 빌드 플래너"
   },
   "wiki.html": {
     "Wiki — Ashfall": "위키 — Ashfall",
@@ -149,5 +148,12 @@
     "Chargement des données du jeu…": "게임 데이터를 불러오는 중…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "게임 데이터를 표시하려면 JavaScript가 필요해요.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · 위키 · 게임 데이터 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "페이지를 찾을 수 없음 — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "이 페이지는 존재하지 않거나 주소가 바뀌었습니다.",
+    "Erreur 404": "오류 404",
+    "Page introuvable": "페이지를 찾을 수 없음",
+    "Retour à l'accueil": "홈으로 돌아가기"
   }
 }

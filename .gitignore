@@ -2,3 +2,7 @@ node_modules/
 .wrangler/
 outils/monstres/sortie/
 outils/police/syllabes-site.txt
+# produits par outils/construire.mjs (pages fixes du wiki, plans du site) : refaits à chaque déploiement
+site/wiki/
+site/*/wiki/
+site/sitemap*.xml

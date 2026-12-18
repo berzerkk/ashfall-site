@@ -118,10 +118,11 @@
 
   /* ── Construction de la base ───────────────────────────────────────────── */
   /* C : catalogue de la langue, B : données du créateur de build de la langue,
-     Bfr : données françaises du créateur (facultatif, = B en français) : elles ne servent qu'aux permaliens
-     des affixes et corruptions, tirés des noms français pour rester les mêmes dans toutes les langues. */
+     Bfr : noms français du créateur (facultatif) : ils ne servent qu'aux permaliens des affixes et corruptions, tirés
+     des noms français pour rester les mêmes dans toutes les langues. Par défaut B.fr (joint par outils/wiki/preparer.mjs
+     aux données des autres langues), sinon B lui-même (français). */
   WK.construire = function (C, B, Bfr) {
-    Bfr = Bfr || B;
+    Bfr = Bfr || B.fr || B;
     var Ls = (B.labels && B.labels.types) || {};
     Object.keys(Ls).forEach(function (k) { if (Ls[k] && Ls[k] !== k) L.types[k] = Ls[k]; });
     var DB = {

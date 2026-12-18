@@ -12,9 +12,10 @@
 <meta property="og:description" content="Ashfall: фэнтезийная hack'n'slash для Windows. Десять классов, заклинания с модификаторами поддержки, лиги и кампания для повторного прохождения в режиме «Кошмар».">
 <meta property="og:image" content="https://play-ashfall.com/media/og.jpg">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://play-ashfall.com/ru/index.html">
+<meta property="og:url" content="https://play-ashfall.com/ru/">
+<link rel="canonical" href="https://play-ashfall.com/ru/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/index.html"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/index.html"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/index.html"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/index.html"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/index.html"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/index.html"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/index.html"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/index.html"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/index.html">
+<link rel="alternate" hreflang="fr" href="https://play-ashfall.com/"><link rel="alternate" hreflang="en" href="https://play-ashfall.com/en/"><link rel="alternate" hreflang="es" href="https://play-ashfall.com/es/"><link rel="alternate" hreflang="de" href="https://play-ashfall.com/de/"><link rel="alternate" hreflang="it" href="https://play-ashfall.com/it/"><link rel="alternate" hreflang="pt-BR" href="https://play-ashfall.com/pt-BR/"><link rel="alternate" hreflang="ru" href="https://play-ashfall.com/ru/"><link rel="alternate" hreflang="ko" href="https://play-ashfall.com/ko/"><link rel="alternate" hreflang="x-default" href="https://play-ashfall.com/en/">
 <!--/partage-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/entete-pied.css">
 <link rel="icon" href="../media/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../media/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../media/favicon-32.png" type="image/png">
 <link rel="apple-touch-icon" href="../media/apple-touch-icon.png">
 </head>
 <body>
@@ -41,7 +42,7 @@
   <a class="nav-logo" href="#" aria-label="Ashfall"><img class="a-logo" src="../media/logo/ashfall-logo-dore.svg" alt="A">SHFALL</a>
   <nav class="nav-d">
     <a href="wiki.html">Wiki</a>
-    <a href="createur.html" title="Планировщик билдов">Билды</a>
+    <a href="createur.html">Планировщик билдов</a>
     <a href="https://discord.gg/RsNAycH7mZ" target="_blank" rel="noopener">Discord</a>
     <div data-langue></div>
     <a class="btn btn-petit" href="#telecharger">Играть сейчас</a>
@@ -54,6 +55,7 @@
 <!-- ═══ En-tête plein écran : montage de gameplay ═══ -->
 <section class="hero" id="haut">
   <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../media/montage.jpg">
+    <source src="../media/montage-mobile.mp4" type="video/mp4" media="(max-aspect-ratio: 4/5)">
     <source src="../media/montage.mp4" type="video/mp4">
   </video>
   <div class="hero-veil"></div>
@@ -102,14 +104,14 @@
     <h2 class="center">Последние обновления</h2>
     <div class="feature-news">
       <article class="fnews reveal">
-        <div class="fnews-img"><img src="../media/img/cover_0_14_ru_1280.webp" alt="Версия 0.14.0 — Катакомбы, арена и друзья" loading="lazy"></div>
+        <div class="fnews-img"><img src="../media/img/cover_0_14_ru_1280.webp" srcset="../media/img/cover_0_14_ru_640.webp 640w, ../media/img/cover_0_14_ru_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 600px" alt="Версия 0.14.0 — Катакомбы, арена и друзья" loading="lazy"></div>
         <p class="fnews-tag">Версия 0.14.0 · 13 декабря 2026</p>
         <h3>Катакомбы, арена и друзья</h3>
         <p>Катакомбы Мортеваля полностью переделаны с новым Владыкой оссуариев, обновлены Туманная топь и Владения, на площади Убежища открылась бесконечная арена, а Ashfall стал социальным: друзья, чат и личные сообщения. Компетенции теперь открываются по мере роста уровня, у каждого героя они свои.</p>
         <a class="btn btn-red" href="news/0-14-0.html">Читать список изменений</a>
       </article>
       <article class="fnews reveal">
-        <div class="fnews-img"><img src="../media/img/cover_0_13_ru_1280.webp" alt="Версия 0.13.0 — Убежище онлайн" loading="lazy"></div>
+        <div class="fnews-img"><img src="../media/img/cover_0_13_ru_1280.webp" srcset="../media/img/cover_0_13_ru_640.webp 640w, ../media/img/cover_0_13_ru_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 600px" alt="Версия 0.13.0 — Убежище онлайн" loading="lazy"></div>
         <p class="fnews-tag">Версия 0.13.0 · 9 декабря 2026</p>
         <h3>Убежище онлайн</h3>
         <p>Гоблины и волки Опушки переделаны, появился Гоблин-волчий всадник, а декорации разлетаются от твоих ударов. Ashfall выходит в онлайн (аккаунт Steam или Discord, аукцион между игроками), говорит на шести новых языках, а Убежище начинает меняться.</p>
@@ -118,19 +120,19 @@
     </div>
     <div class="news-row">
       <a class="ncard reveal" href="news/0-12-0.html">
-        <img src="../media/img/cover_0_12_en_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/cover_0_12_en_1280.webp" srcset="../media/img/cover_0_12_en_640.webp 640w, ../media/img/cover_0_12_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.12.0 · 6 декабря 2026</span>
         <b>Большая переработка</b>
         <span class="ncard-text">Декорации всех пяти актов и монстры переделаны, у 27 легендарных видов оружия свой облик, кнопка, чтобы сообщить об ошибке.</span>
       </a>
       <a class="ncard reveal" href="news/0-11-0.html">
-        <img src="../media/img/cover_0_11_en_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/cover_0_11_en_1280.webp" srcset="../media/img/cover_0_11_en_640.webp 640w, ../media/img/cover_0_11_en_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.11.0 · 4 декабря 2026</span>
         <b>Сокрушитель</b>
         <span class="ncard-text">Новый класс и его Разрыв, Опушка переделана от моста до водопада, Кодекс с высоты птичьего полёта.</span>
       </a>
       <a class="ncard reveal" href="news/0-10-0.html">
-        <img src="../media/img/anomalie_temoin_1280.webp" alt="" loading="lazy">
+        <img src="../media/img/anomalie_temoin_1280.webp" srcset="../media/img/anomalie_temoin_640.webp 640w, ../media/img/anomalie_temoin_1280.webp 1280w" sizes="(max-width: 980px) 92vw, 400px" alt="" loading="lazy">
         <span class="ncard-tag">0.10.0 · 29 ноября 2026</span>
         <b>Засекречено</b>
         <span class="ncard-text">Бюро и его десять аномалий, Реликварий пепла, Предзнаменования, достижения и вступительный комикс.</span>
@@ -138,7 +140,6 @@
     </div>
     <div class="row-cta">
       <a class="btn btn-dark" href="news/index.html">Все новости <span class="arr">↗</span></a>
-      <a class="btn btn-dark" href="news/index.html">Список изменений <span class="arr">↗</span></a>
     </div>
   </div>
   <div class="divider" aria-hidden="true"><span>✦</span></div>
@@ -216,7 +217,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/espace_asteroide.mp4" poster="../media/clips/event_trou_noir.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" alt="Карта экспедиции" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" alt="Солнечная система" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_espace_expedition_1280.webp"><img src="../media/img/int_espace_expedition_1280.webp" srcset="../media/img/int_espace_expedition_640.webp 640w, ../media/img/int_espace_expedition_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Карта экспедиции" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_espace_solaire_1280.webp"><img src="../media/img/int_espace_solaire_1280.webp" srcset="../media/img/int_espace_solaire_640.webp 640w, ../media/img/int_espace_solaire_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Солнечная система" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -234,7 +235,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/glitch_galion.mp4" poster="../media/clips/glitch_galion.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" alt="Внутри глитч-разлома" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" alt="Рекурсивный разлом на пляже" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" alt="Лаборатория глитчей" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/glitch_monde_1280.webp"><img src="../media/img/glitch_monde_1280.webp" srcset="../media/img/glitch_monde_640.webp 640w, ../media/img/glitch_monde_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Внутри глитч-разлома" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/glitch_faille_1280.webp"><img src="../media/img/glitch_faille_1280.webp" srcset="../media/img/glitch_faille_640.webp 640w, ../media/img/glitch_faille_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Рекурсивный разлом на пляже" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/int_labo_1280.webp"><img src="../media/img/int_labo_1280.webp" srcset="../media/img/int_labo_640.webp 640w, ../media/img/int_labo_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Лаборатория глитчей" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -251,7 +252,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/horde_foudre.mp4" poster="../media/clips/horde_foudre.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" alt="Картографический стол" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" alt="Подвесной реликварий" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/int_carte_1280.webp"><img src="../media/img/int_carte_1280.webp" srcset="../media/img/int_carte_640.webp 640w, ../media/img/int_carte_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Картографический стол" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/fleche_1280.webp"><img src="../media/img/fleche_1280.webp" srcset="../media/img/fleche_640.webp 640w, ../media/img/fleche_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Подвесной реликварий" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -268,7 +269,7 @@
         </div>
         <div class="meca-media">
           <div class="frame"><video class="lazy-video" muted loop playsinline preload="none" data-src="../media/clips/classifie_anomalie.mp4" poster="../media/clips/event_breche.jpg"></video></div>
-          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" alt="Музей Свидетеля" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" alt="Холл Бюро" loading="lazy"></button></div>
+          <div class="meca-shots"><button type="button" class="meca-shot" data-full="../media/img/anomalie_temoin_1280.webp"><img src="../media/img/anomalie_temoin_1280.webp" srcset="../media/img/anomalie_temoin_640.webp 640w, ../media/img/anomalie_temoin_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Музей Свидетеля" loading="lazy"></button><button type="button" class="meca-shot" data-full="../media/img/bureau_1280.webp"><img src="../media/img/bureau_1280.webp" srcset="../media/img/bureau_640.webp 640w, ../media/img/bureau_1280.webp 1280w" sizes="(max-width: 980px) 45vw, 320px" alt="Холл Бюро" loading="lazy"></button></div>
         </div>
       </div>
     </div>
@@ -357,7 +358,7 @@
     <div><h4>Играть</h4><a href="#telecharger">Скачать</a><a href="news/0-14-0.html">Что нового</a><a href="#route">План развития</a></div>
     <div><h4>Изучить</h4><a href="#classes">Классы</a><a href="createur.html">Планировщик билдов</a><a href="wiki.html">Wiki</a></div>
     <div><h4>Сообщество</h4><a href="https://discord.gg/RsNAycH7mZ">Discord</a><a href="https://www.instagram.com/ashfallgames/">Instagram</a><a href="https://www.tiktok.com/@ashfallgame">TikTok</a><a href="https://www.youtube.com/@ashfallarpg">YouTube</a></div>
-    <div><h4>Прочее</h4><a href="news/index.html">Список изменений</a><a href="https://play-ashfall.com/confidentialite.html">Конфиденциальность</a></div>
+    <div><h4>Прочее</h4><a href="news/index.html">Список изменений</a><a href="https://play-ashfall.com/confidentialite">Конфиденциальность</a></div>
   </div>
   <div class="pied-mot" aria-hidden="true">
     <div class="pm-calque pm-fond"><img class="pm-a" src="../media/logo/ashfall-logo-blanc.svg" alt="">SHFALL</div>

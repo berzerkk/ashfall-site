@@ -8,7 +8,7 @@
   --w-trait2: #353844;
   --w-txt: #e6e2da;
   --w-dim: #9c968b;
-  --w-faible: #6f6b64;
+  --w-faible: #8a857c; /* compteurs, notes : contraste suffisant sur le fond sombre (4,5:1) */
   --feu: #ff8a4c; --froid: #7fd0ff; --foudre: #ffe066; --erosion: #c48cff; --physique: #d9d0c0;
 }
 body.page-wiki { background: var(--w-fond); }
@@ -141,6 +141,8 @@ a.lien-fl { font-size: 14px; }
 .wt .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .wt .c-ico { width: 44px; padding-right: 0; }
 .wt .c-desc { color: #c8c2b6; font-size: 13.5px; min-width: 240px; max-width: 520px; }
+/* tags : assez large pour plusieurs étiquettes par ligne (sur mobile le tableau défile, la colonne ne s'écrase pas) */
+.wt .c-tags { min-width: 13em; }
 .wt td .stats { margin: 0; }
 .wt-liste td:nth-child(2) { white-space: nowrap; }
 .wt-tiers td:first-child { font-weight: 700; color: var(--gold); }

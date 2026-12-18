@@ -45,7 +45,6 @@
     "0.10.0 · 29 novembre 2026": "0.10.0 · November 29, 2026",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "The Bureau and its ten anomalies, the Ash Reliquary, Omens, achievements and the intro comic.",
     "Voir tout <span class=\"arr\">↗</span>": "See all <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "Changelog <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "What awaits you",
     "Des hordes à balayer": "Hordes to sweep away",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "Ten classes, 90 skills and 102 supports that transform every spell. Level your hero up to 100 and rain meteors down on tides of enemies.",
@@ -129,7 +128,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Plan your Ashfall character: gear, skills and supports, class tree, god talents, Tree of the Lands and solar system.",
     "Chargement des données du jeu…": "Loading game data…",
     "Le créateur de build a besoin de JavaScript.": "The build planner needs JavaScript.",
-    "Règles et données tirées du jeu": "Rules and data taken from the game"
+    "Ashfall · Créateur de build": "Ashfall · Build planner"
   },
   "wiki.html": {
     "Wiki — Ashfall": "Wiki — Ashfall",
@@ -143,5 +142,12 @@
     "Chargement des données du jeu…": "Loading game data…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "The wiki needs JavaScript to display the game data.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Game data 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "Page not found — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "This page doesn't exist, or it has moved.",
+    "Erreur 404": "Error 404",
+    "Page introuvable": "Page not found",
+    "Retour à l'accueil": "Back to home"
   }
 }

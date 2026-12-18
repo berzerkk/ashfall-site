@@ -22,7 +22,8 @@ const icone = p => { if (!p) return null; const rel = p.replace(/^wiki\//, ''); 
 
 const SANS = new Set(['images']);
 const slugs = new Map(); // clé d'entrée -> slug, fixé par le français
-const classesAccueil = {}; // langue -> classes du jeu (nom, rôle, description, passif, icône) pour l'accueil
+const classesAccueil = {};
+let permaliensFr = null; // noms français utiles aux permaliens (voir l'écriture de builder.json) // langue -> classes du jeu (nom, rôle, description, passif, icône) pour l'accueil
 {
   const vus = {};
   for (const e of lireCat('fr').entries) {
@@ -85,6 +86,11 @@ for (const L of LANGUES) {
     langue: L, version: cat.gameVersion, sections: cat.sections.filter(s => !SANS.has(s.id)).map(s => ({ id: s.id, nom: s.name, n: entrees.filter(e => e.s === s.id).length })),
     stats: cat.statLabels, tags: cat.tagLabels, emplacements: cat.slotLabels, genres: cat.kindLabels, entrees,
   }));
+  // permaliens des affixes et corruptions : tirés des noms français, gardés dans chaque langue (le wiki n'a pas à
+  // télécharger en plus les données françaises du créateur)
+  if (L === 'fr') { const I = B.items || {}, noms = l => (l || []).map(x => ({ name: x.name }));
+    permaliensFr = { items: { pools: Object.fromEntries(Object.entries(I.pools || {}).map(([k, l]) => [k, noms(l)])), corruption: noms(I.corruption), glitch: noms(I.glitch) }, labels: { stats: (B.labels && B.labels.stats) || {} } };
+  } else B.fr = permaliensFr;
   fs.writeFileSync(path.join(dossier, 'builder.json'), JSON.stringify(B));
   classesAccueil[L] = B.classes;
   console.log(L, cat.gameVersion, entrees.length, 'entrées');

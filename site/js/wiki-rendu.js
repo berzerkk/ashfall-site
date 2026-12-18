@@ -21,7 +21,12 @@
 
   /* ── Liens et petits éléments ─────────────────────────────────────────── */
   R.collect = null; // tableau qui reçoit les entités liées (calcul des rétroliens)
-  function href(e) { return "#/" + e.k + "/" + e.slug; }
+  /* Adresses des pages : R.base + chemin (« /wiki/competences/boule-de-feu », « /en/wiki/… »), posé par js/wiki.js
+     et par outils/wiki/pages.mjs (pages fixes) ; l'accueil du wiki est R.urlAccueil (« /wiki »). Par défaut, des ancres. */
+  R.base = "#/"; R.urlAccueil = "#/";
+  function chemin(p) { return p ? R.base + p : R.urlAccueil; }
+  R.chemin = chemin;
+  function href(e) { return chemin(e.k + "/" + e.slug); }
   R.href = href;
   function cle(e) { return e.k + "/" + e.slug; }
   function lien(e, o) {
@@ -48,7 +53,7 @@
   R.url = function (k, params) {
     var p = [];
     Object.keys(params || {}).sort().forEach(function (x) { if (params[x] != null && params[x] !== "") p.push(encodeURIComponent(x) + "=" + encodeURIComponent(params[x])); });
-    return "#/" + k + (p.length ? "?" + p.join("&") : "");
+    return chemin(k) + (p.length ? "?" + p.join("&") : "");
   };
   function tagChip(t, k) { return secLien(k || "competences", { tag: t }, esc(DB.tags[t] || t), "chip chip-tag"); }
   function elem(t) { return '<span class="elem el-' + esc(t) + '">' + esc(L.types[t] || t) + "</span>"; }
@@ -339,7 +344,7 @@
       h += bloc(T("deblocageClasse"), uni ? "<p>" + T("deblocageTous", { niv: nb(vals[0]), n: cls.length }) + "</p>" :
         table([T("classe"), n_("niveau")], cls.sort(function (a, b) { return deb[a] - deb[b]; }).map(function (c) {
           var ce = DB.sec.classes.byId[c]; return [ce ? lien(ce, { ico: true }) : esc(c), nb(deb[c])];
-        })) + '<p class="plus"><a class="lien-fl" href="#/deblocages">' + T("deblocagesTitre") + "</a></p>");
+        })) + '<p class="plus"><a class="lien-fl" href="' + chemin("deblocages") + '">' + T("deblocagesTitre") + "</a></p>");
     }
     var obt = [];
     e.classesDepart.forEach(function (c) { obt.push("<li>" + T("obtDepart", { classe: lien(c, { ico: true }) }) + "</li>"); });
@@ -827,7 +832,7 @@
   R.pageEntite = function (e, retro) {
     var S = DB.sec[e.k], p = R.corpsEntite(e);
     var prev = S.list[e.rang - 1], next = S.list[e.rang + 1];
-    var fil = ['<a href="#/">' + T("wiki") + "</a>", '<a href="#/' + e.k + '">' + esc(S.nom) + "</a>"];
+    var fil = ['<a href="' + chemin("") + '">' + T("wiki") + "</a>", '<a href="' + chemin(e.k) + '">' + esc(S.nom) + "</a>"];
     var par = e.parent || e.acte || null;
     if (par) fil.push(lien(par, { ref: false }));
     fil.push('<span aria-current="page">' + esc(e.nom) + "</span>");
@@ -838,7 +843,7 @@
       '<div class="wp-grille' + (p.large ? " large" : "") + '"><div class="wp-main">' + p.corps + "</div>" + (p.ib ? '<aside class="wp-ib">' + agrandissable(e, ico(e, "xl")) + p.ib + "</aside>" : "") + "</div>" +
       R.blocRetro(e, retro) +
       '<nav class="wp-nav">' + (prev ? '<a class="pn pn-p" href="' + href(prev) + '" data-e="' + cle(prev) + '"><span>' + T("precedent") + "</span>" + esc(prev.nom) + "</a>" : "<span></span>") +
-      '<a class="pn pn-s" href="#/' + e.k + '"><span>' + T("section") + "</span>" + esc(S.nom) + "</a>" +
+      '<a class="pn pn-s" href="' + chemin(e.k) + '"><span>' + T("section") + "</span>" + esc(S.nom) + "</a>" +
       (next ? '<a class="pn pn-n" href="' + href(next) + '" data-e="' + cle(next) + '"><span>' + T("suivant") + "</span>" + esc(next.nom) + "</a>" : "<span></span>") + "</nav></article>";
     return h;
   };
@@ -892,7 +897,7 @@
     competences: {
       cols: function () {
         return [cIco(), cNom(), col("type", "element", function (e) { return L.types[e.d.type] || e.d.type; }, function (e) { return elem(e.d.type); }),
-          col("tags", "tags", function (e) { return (e.d.tags || []).join(","); }, function (e) { return (e.d.tags || []).map(function (t) { return '<span class="mini">' + esc(DB.tags[t] || t) + "</span>"; }).join(" "); }, { tri: false }),
+          col("tags", "tags", function (e) { return (e.d.tags || []).join(","); }, function (e) { return (e.d.tags || []).map(function (t) { return '<span class="mini">' + esc(DB.tags[t] || t) + "</span>"; }).join(" "); }, { tri: false, cls: "c-tags" }),
           num("mana", "mana", function (e) { return e.d.mana != null ? e.d.mana : e.d.manaPerSec; }, function (x, e) { return nb(x) + (e.d.manaPerSec && e.d.mana == null ? "/s" : ""); }),
           num("cd", "recharge", function (e) { return e.d.cd || null; }, function (x) { return sec(x); }),
           num("time", "temps", function (e) { return e.d.time || null; }, function (x) { return sec(x); }),
@@ -910,7 +915,7 @@
     },
     supports: {
       cols: function () {
-        return [cIco(), cNom(), col("tags", "tags", function (e) { return (e.d.tags || []).join(","); }, function (e) { return (e.d.tags || []).map(function (t) { return '<span class="mini">' + esc(DB.tags[t] || t) + "</span>"; }).join(" "); }, { tri: false }),
+        return [cIco(), cNom(), col("tags", "tags", function (e) { return (e.d.tags || []).join(","); }, function (e) { return (e.d.tags || []).map(function (t) { return '<span class="mini">' + esc(DB.tags[t] || t) + "</span>"; }).join(" "); }, { tri: false, cls: "c-tags" }),
           col("req", "appliqueA", function (e) { return (e.d.req || []).map(function (t) { return DB.tags[t] || t; }).join(" " + T("ou") + " "); }),
           num("cost", "cout", function (e) { return e.d.cost; }, function (x) { return "×" + nb(x); }),
           num("niv", "niveau", function (e) { return e.c && e.c.niveauSupport; }),
@@ -1133,7 +1138,7 @@
 
   R.pageListe = function (k, q) {
     var S = DB.sec[k], def = LISTES[k] || {}, intro = T("intro_" + k);
-    var h = '<article class="wl-page wl-' + k + '"><nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="#/">' + T("wiki") + '</a><span class="sep">›</span><span aria-current="page">' + esc(S.nom) + "</span></nav>" +
+    var h = '<article class="wl-page wl-' + k + '"><nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="' + chemin("") + '">' + T("wiki") + '</a><span class="sep">›</span><span aria-current="page">' + esc(S.nom) + "</span></nav>" +
       '<header class="wl-tete"><h1>' + esc(S.nom) + ' <span class="compte">' + nb(S.list.length) + "</span></h1>" + (intro !== "intro_" + k && intro ? '<p class="desc">' + intro + "</p>" : "") + "</header>" +
       (def.avant ? def.avant() : "") +
       '<div class="wl-outils"><label class="filtre"><span>' + T("filtrer") + '</span><input type="search" id="wl-q" value="' + esc(q.q || "") + '" placeholder="' + esc(T("filtrerPh", { s: T("minuscules") === "1" ? S.nom.toLocaleLowerCase(WK.locale) : S.nom })) + '" autocomplete="off"></label></div>' +
@@ -1182,6 +1187,16 @@
       k === "zones" ? [{ k: "progression", nom: T("progTitre"), n: null }] : [];
     return l.filter(function (a) { return a.n !== 0; });
   };
+  /* Menu des sections (colonne de gauche), avec la rubrique k en surbrillance */
+  R.menu = function (k) {
+    function a(x, nom, n) { var on = x === k; return '<a href="' + chemin(x) + '" data-k="' + x + '"' + (on ? ' class="on" aria-current="true"' : "") + "><span>" + esc(nom) + "</span><b>" + (n != null ? n : "") + "</b></a>"; }
+    return '<a class="side-acc" href="' + chemin("") + '">' + T("accueilWiki") + "</a>" + DB.groupes.map(function (g) {
+      return '<div class="side-g' + (g.id === "autres" ? " discret" : "") + '"><p class="side-t">' + esc(g.nom) + "</p>" + DB.visibles(g.id).map(function (s) {
+        // pages de synthèse (déblocages, progression) : entrées ordinaires, juste après leur rubrique
+        return a(s.k, s.nom, DB.sec[s.k].list.length) + R.annexes(s.k).map(function (x) { return a(x.k, x.nom, x.n); }).join("");
+      }).join("") + "</div>";
+    }).join("");
+  };
   R.accueil = function () {
     var v = esc(DB.version), vn = String(DB.version).split("."), notes = "news/" + esc(vn[0] + "-" + vn[1]) + "-0.html" + (vn[2] && vn[2] !== "0" ? "#v" + esc(vn.join("-")) : "");
     var h = '<article class="accueil">' +
@@ -1195,9 +1210,9 @@
       var ss = DB.visibles(g.id);
       return '<section class="acc-g' + (g.id === "autres" ? " discret" : "") + '"><h2>' + esc(g.nom) + '</h2><p class="note">' + esc(g.desc) + "</p><ul>" + ss.map(function (s) {
         var ex = DB.sec[s.k].list.filter(function (e) { return e.ico; })[0];
-        return '<li><a href="#/' + s.k + '">' + (ex ? ico(ex, "xs") : '<span class="wi wi-xs wi-vide">' + esc(s.nom.charAt(0)) + "</span>") + '<span class="t">' + esc(s.nom) + '</span><span class="n">/' + nb(DB.sec[s.k].list.length) + "</span></a></li>" +
+        return '<li><a href="' + chemin(s.k) + '">' + (ex ? ico(ex, "xs") : '<span class="wi wi-xs wi-vide">' + esc(s.nom.charAt(0)) + "</span>") + '<span class="t">' + esc(s.nom) + '</span><span class="n">/' + nb(DB.sec[s.k].list.length) + "</span></a></li>" +
           R.annexes(s.k).map(function (a) {
-            return '<li><a href="#/' + a.k + '"><span class="wi wi-xs wi-vide">' + esc(a.nom.charAt(0)) + '</span><span class="t">' + esc(a.nom) + "</span>" + (a.n != null ? '<span class="n">/' + nb(a.n) + "</span>" : "") + "</a></li>";
+            return '<li><a href="' + chemin(a.k) + '"><span class="wi wi-xs wi-vide">' + esc(a.nom.charAt(0)) + '</span><span class="t">' + esc(a.nom) + "</span>" + (a.n != null ? '<span class="n">/' + nb(a.n) + "</span>" : "") + "</a></li>";
           }).join("");
       }).join("") + "</ul></section>";
     }).join("") + "</div>";
@@ -1207,7 +1222,7 @@
 
   /* ── Déblocages (comme le wiki) : compétences par classe, paliers des supports ── */
   function enTete(titre, intro, n) {
-    return '<nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="#/">' + T("wiki") + '</a><span class="sep">›</span><span aria-current="page">' + esc(titre) + "</span></nav>" +
+    return '<nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="' + chemin("") + '">' + T("wiki") + '</a><span class="sep">›</span><span aria-current="page">' + esc(titre) + "</span></nav>" +
       '<header class="wl-tete"><h1>' + esc(titre) + (n != null ? ' <span class="compte">' + nb(n) + "</span>" : "") + "</h1>" + (intro ? '<p class="desc">' + intro + "</p>" : "") + "</header>";
   }
   R.pageDeblocages = function (q) {
@@ -1222,8 +1237,8 @@
     };
     var h = '<article class="wl-page wl-deblocages">' + enTete(T("deblocagesTitre"), T("deblocagesIntro"), comp.length);
     h += '<div class="facettes"><div class="facette"><span class="f-nom">' + esc(T("classe")) + "</span>" +
-      '<a class="chip' + (choix ? "" : " on") + '" href="#/deblocages">' + esc(T("toutesClasses")) + "</a>" +
-      classes.map(function (c) { return '<a class="chip' + (choix === c.id ? " on" : "") + '" href="#/deblocages?classe=' + encodeURIComponent(c.id) + '">' + esc(c.nom) + "</a>"; }).join("") + "</div></div>";
+      '<a class="chip' + (choix ? "" : " on") + '" href="' + chemin("deblocages") + '">' + esc(T("toutesClasses")) + "</a>" +
+      classes.map(function (c) { return '<a class="chip' + (choix === c.id ? " on" : "") + '" href="' + R.url("deblocages", { classe: c.id }) + '">' + esc(c.nom) + "</a>"; }).join("") + "</div></div>";
     h += '<p class="wl-stat"><span class="deb-excl">' + esc(T("debExclusif")) + "</span> · " + esc(T("debIndispo")) + "</p>";
     h += '<div class="tdefil"><table class="wt wt-deblocages"><thead><tr><th class="c-ico"></th><th>' + esc(T("competence")) + "</th>" + (choix ? "" : '<th class="num">' + esc(T("debStandard")) + "</th>") +
       cols.map(function (c) { return '<th class="num">' + (choix ? lien(c, { ico: true, ref: false }) : '<a class="deb-cl" href="' + href(c) + '" title="' + esc(c.nom) + '" aria-label="' + esc(c.nom) + '">' + ico(c, "s") + "</a>") + "</th>"; }).join("") + "</tr></thead><tbody>" +
@@ -1362,16 +1377,16 @@
   /* ── Résultats de recherche (page) ───────────────────────────────────── */
   R.pageRecherche = function (q) {
     var res = WK.chercher(DB, q || "", 300);
-    return '<article class="wl-page"><nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="#/">' + T("wiki") + '</a><span class="sep">›</span><span>' + T("recherche") + '</span></nav><header class="wl-tete"><h1>' + T("recherche") + ' <span class="compte">' + res.length + "</span></h1>" +
+    return '<article class="wl-page"><nav class="fil" aria-label="' + esc(T("filAriane")) + '"><a href="' + chemin("") + '">' + T("wiki") + '</a><span class="sep">›</span><span>' + T("recherche") + '</span></nav><header class="wl-tete"><h1>' + T("recherche") + ' <span class="compte">' + res.length + "</span></h1>" +
       '<p class="desc">' + T("resultatsPour", { q: esc(q || "") }) + "</p></header>" +
       (res.length ? '<ul class="res-liste">' + res.map(function (e) { return "<li>" + lien(e, { ico: true, ref: false }) + ' <span class="chip-s">' + esc(DB.sec[e.k].sing) + '</span> <span class="note">' + esc(court(resume(e), 120)) + "</span></li>"; }).join("") + "</ul>" : vide(T("aucunResultat"))) + "</article>";
   };
   /* Page introuvable, avec suggestions tirées du dernier segment de l'adresse */
   R.introuvable = function (chemin, mot) {
     var sug = WK.chercher(DB, String(mot || "").replace(/-/g, " "), 8);
-    return '<article class="wl-page"><h1>' + T("introuvable") + '</h1><p class="desc">' + T("aucunePage", { chemin: "<code>#/" + esc(chemin) + "</code>" }) + "</p>" +
+    return '<article class="wl-page"><h1>' + T("introuvable") + '</h1><p class="desc">' + T("aucunePage", { chemin: "<code>" + esc(R.chemin(chemin)) + "</code>" }) + "</p>" +
       (sug.length ? "<h2>" + T("vouliezVous") + '</h2><ul class="res-liste">' + sug.map(function (x) { return "<li>" + lien(x, { ico: true }) + ' <span class="chip-s">' + esc(DB.sec[x.k].sing) + "</span></li>"; }).join("") + "</ul>" : "") +
-      '<p><a href="#/">' + T("retourAccueil") + "</a></p></article>";
+      '<p><a href="' + R.chemin("") + '">' + T("retourAccueil") + "</a></p></article>";
   };
   R.ligneSuggestion = function (e, i) {
     return '<a class="sug" role="option" id="sug-' + i + '" href="' + href(e) + '" data-i="' + i + '">' + ico(e, "s") + '<span class="sug-n">' + esc(e.nom) + (e.parent ? ' <span class="note">' + esc(e.parent.nom) + "</span>" : "") + '</span><span class="chip-s">' + esc(DB.sec[e.k].sing) + "</span></a>";

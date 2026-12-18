@@ -31,7 +31,7 @@
 .post-nav > :nth-child(2) { justify-self: center; font-family: var(--display); text-transform: uppercase; letter-spacing: 0.1em; font-size: 13px; }
 /* liste des actualités */
 .news-liste { padding: 150px 0 80px; }
-.news-liste h2 { margin: 0 0 6px; font-family: var(--display); font-size: clamp(34px, 5vw, 56px); text-transform: uppercase; color: #fbf0de; text-align: center; }
+.news-liste h1 { margin: 0 0 6px; font-family: var(--display); font-size: clamp(34px, 5vw, 56px); text-transform: uppercase; color: #fbf0de; text-align: center; }
 .news-liste .sub { text-align: center; color: var(--dim); margin: 0 0 40px; }
 .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
 .news-card { display: flex; flex-direction: column; background: #0d0f13; border: 1px solid #2a2017; color: inherit; transition: border-color 0.2s, transform 0.2s; }

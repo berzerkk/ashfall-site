@@ -107,7 +107,8 @@
   function wikiHref(ref) {
     var i = ref.indexOf('|'), sec = ref.slice(0, i), key = ref.slice(i + 1);
     var slug = WIKI && (WIKI[ref] || (sec === 'affixes' && WIKI['affixes|*:' + key.split(':').pop()]));
-    return 'wiki.html#/' + (WSEC[sec] || '') + (slug ? '/' + slug : '');
+    // pages du wiki : wiki/<rubrique>/<permalien> (relatif au dossier de la langue)
+    return WSEC[sec] ? 'wiki/' + WSEC[sec] + (slug ? '/' + slug : '') : 'wiki';
   }
   function wikiRef(sec, key) {
     // entrées à identifiant numérique dans le catalogue : on passe par le nom

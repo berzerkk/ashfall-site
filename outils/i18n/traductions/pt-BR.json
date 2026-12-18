@@ -46,7 +46,6 @@
     "0.10.0 · 29 novembre 2026": "0.10.0 · 29 de novembro de 2026",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "O Bureau e suas dez anomalias, o Relicário das Cinzas, os Presságios, as conquistas e os quadrinhos de introdução.",
     "Voir tout <span class=\"arr\">↗</span>": "Ver tudo <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "Histórico de alterações <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "O que espera por você",
     "Des hordes à balayer": "Hordas para varrer",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "Dez classes, 90 habilidades e 102 suportes que transformam cada feitiço. Leve seu herói até o nível 100 e faça chover meteoros sobre marés de inimigos.",
@@ -131,7 +130,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Planeje seu personagem de Ashfall: equipamento, habilidades e suportes, árvore de classe, talentos dos deuses, Árvore das Terras e sistema solar.",
     "Chargement des données du jeu…": "Carregando dados do jogo…",
     "Le créateur de build a besoin de JavaScript.": "O planejador de builds precisa de JavaScript.",
-    "Règles et données tirées du jeu": "Regras e dados extraídos do jogo"
+    "Ashfall · Créateur de build": "Ashfall · Planejador de builds"
   },
   "wiki.html": {
     "Wiki — Ashfall": "Wiki — Ashfall",
@@ -145,5 +144,12 @@
     "Chargement des données du jeu…": "Carregando os dados do jogo…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "A wiki precisa de JavaScript para exibir os dados do jogo.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Dados do jogo 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "Página não encontrada — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "Esta página não existe ou mudou de endereço.",
+    "Erreur 404": "Erro 404",
+    "Page introuvable": "Página não encontrada",
+    "Retour à l'accueil": "Voltar ao início"
   }
 }

@@ -50,7 +50,6 @@
     "0.10.0 · 29 novembre 2026": "0.10.0 · 29 ноября 2026",
     "Le Bureau et ses dix anomalies, le Reliquaire des Cendres, les Présages, les hauts faits et la BD d'introduction.": "Бюро и его десять аномалий, Реликварий пепла, Предзнаменования, достижения и вступительный комикс.",
     "Voir tout <span class=\"arr\">↗</span>": "Все новости <span class=\"arr\">↗</span>",
-    "Journal des changements <span class=\"arr\">↗</span>": "Список изменений <span class=\"arr\">↗</span>",
     "Ce qui vous attend": "Что вас ждёт",
     "Des hordes à balayer": "Орды для зачистки",
     "Dix classes, 90 compétences et 102 supports qui transforment chaque sort. Montez votre héros jusqu'au niveau 100 et faites pleuvoir les météores sur des marées d'ennemis.": "Десять классов, 90 умений и 102 модификатора поддержки, меняющие каждое заклинание. Прокачайте героя до 100-го уровня и обрушьте дождь метеоров на полчища врагов.",
@@ -135,7 +134,7 @@
     "Planifiez votre personnage d'Ashfall : équipement, compétences et supports, arbre de classe, talents des dieux, Arbre des Terres et système solaire.": "Спланируйте персонажа Ashfall: снаряжение, умения и поддержка, древо класса, таланты богов, Древо земель и солнечная система.",
     "Chargement des données du jeu…": "Загрузка данных игры…",
     "Le créateur de build a besoin de JavaScript.": "Для планировщика билдов нужен JavaScript.",
-    "Règles et données tirées du jeu": "Правила и данные взяты из игры"
+    "Ashfall · Créateur de build": "Ashfall · Планировщик билдов"
   },
   "wiki.html": {
     "Wiki — Ashfall": "Вики — Ashfall",
@@ -149,5 +148,12 @@
     "Chargement des données du jeu…": "Загрузка данных игры…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "Для отображения данных игры вики нужен JavaScript.",
     "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Вики · Данные игры 0.14.1"
+  },
+  "404.html": {
+    "Page introuvable — Ashfall": "Страница не найдена — Ashfall",
+    "Cette page n'existe pas, ou elle a changé d'adresse.": "Этой страницы не существует, или её адрес изменился.",
+    "Erreur 404": "Ошибка 404",
+    "Page introuvable": "Страница не найдена",
+    "Retour à l'accueil": "На главную"
   }
 }
