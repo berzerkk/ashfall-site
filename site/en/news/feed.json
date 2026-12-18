@@ -89,7 +89,7 @@
   "sections": [
    {
     "title": "A remade world",
-    "text": "No more scenery borrowed from free asset packs. **Brumevase Marsh**, the **Path of Bones**, the **Morteval Catacombs**, the **Blood Castle** and its **Grounds** are fully remade, and all other scenery gets **painted textures**: forests, coast and sea floor, volcano, snow, desert, the Ashen Spire, the refuge, the Bureau, space…",
+    "text": "No more scenery borrowed from third-party asset packs. **Brumevase Marsh**, the **Path of Bones**, the **Morteval Catacombs**, the **Blood Castle** and its **Grounds** are fully remade, and all other scenery gets **painted textures**: forests, coast and sea floor, volcano, snow, desert, the Ashen Spire, the refuge, the Bureau, space…",
     "image": "https://play-ashfall.com/media/shots/marais_12b_1280.webp",
     "caption": "The walkways of Brumevase Marsh"
    },
@@ -353,7 +353,7 @@
    },
    {
     "title": "The Ink league",
-    "text": "The world loses its colour: **blank pages** of graph paper eat into some maps and release ink monsters. Bringing the colour back fills vials; the origami **Crane** settles at the refuge and uses them to open the **Great Notebook**, a map made entirely of paper whose origami you free with a splash of ink.",
+    "text": "The world loses its colour: **blank pages** of graph paper eat into some maps and release ink monsters. Bringing the colour back fills vials; the origami **Crane** settles at the refuge and uses them to open the **Great Notebook**, a map made entirely of paper whose origami you release with a splash of ink.",
     "image": "https://play-ashfall.com/media/shots/encre_1280.webp",
     "caption": "A blank page on the Forest Edge"
    },
