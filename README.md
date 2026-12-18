@@ -47,12 +47,14 @@ Repris de l'ancien site pour ne rien casser :
 - Lien de téléchargement (`data-dl="exe"`) relu dans `latest.json` par `js/main.js` ; le lien écrit reste en repli.
 - `confidentialite.html` (français + anglais).
 
-## Icônes (favicon, Discord)
+## Icônes (favicon, Discord, réseaux, exécutable)
 
-`node outils/icones.mjs` : tire du A du logo (`media/logo/ashfall-logo-dore.svg`) le favicon (`media/favicon.svg`,
-`favicon.ico`, `media/favicon-32.png`, `media/apple-touch-icon.png`, `media/icone-512.png`) et l'icône du serveur
-Discord (`../ashfall-discord/assets/icon.png`). Rendu des PNG par Playwright (`PLAYWRIGHT_DIR`, sinon
-`../market-panic/node_modules`).
+`node outils/icones.mjs` : un seul dessin tiré du A du logo (`media/logo/ashfall-logo-dore.svg`), décliné en
+favicon (`media/favicon.svg`, `favicon.ico`, `media/favicon-32.png`, `media/apple-touch-icon.png`, `media/icone-512.png`),
+icône du serveur Discord et avatar des comptes sociaux (`../ashfall-discord/assets/icon.png`, `avatar.png` 1080 px,
+ronds) et icône du jeu (`../ashfall-godot/assets/app/icon.ico` 16-256 px et `icon.png`). `--planche <fichier.png>` :
+planche d'essai seule. Rendu par Playwright (`PLAYWRIGHT_DIR`, sinon `../market-panic/node_modules`).
+Envoyer l'icône sur Discord : `bash apply.sh --icon` dans ashfall-discord.
 
 ## Mettre le wiki à jour avec le jeu (sans nouvelle version)
 
