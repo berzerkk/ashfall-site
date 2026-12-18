@@ -1,6 +1,6 @@
 # Ashfall : site play-ashfall.com
 
-Site de [play-ashfall.com](https://play-ashfall.com), à jour de la **version 0.14.1** du jeu.
+Site de [play-ashfall.com](https://play-ashfall.com), à jour de la **version 0.15.0** du jeu.
 
 Site statique : le dossier `site/` est publié par le Worker Cloudflare `ashfall-site` (`wrangler.jsonc`, dossier `./site`)
 à chaque push sur `main`. `outils/` et le reste du dépôt ne sont pas en ligne. Juste avant chaque déploiement, Wrangler lance

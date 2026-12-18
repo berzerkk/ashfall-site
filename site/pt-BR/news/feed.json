@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/pt-BR/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Terras Errantes e arena do cume",
+  "tag": "0.15.0",
+  "summary": "As Terras Errantes viram uma rede de terras a conquistar e a Árvore das Terras se divide em nove pequenas árvores. A arena infinita sobe ao cume de um vulcão extinto, com 25 chefes, ondas com afixos, duas músicas originais e seu próprio Presságio. O Tece-Geada é repensado, as habilidades se desbloqueiam conforme a sua classe, e o herói fala inglês ou francês à escolha.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15_pt-BR.jpg",
+  "intro": "As **Terras Errantes** viram uma rede de terras a conquistar, a **Árvore das Terras** é refeita em nove pequenas árvores e a **arena infinita** sobe ao cume de um vulcão extinto, com seus chefes, suas músicas e seu próprio Presságio. O **Tece-Geada** é repensado, as habilidades se desbloqueiam conforme a sua classe, e o herói fala inglês ou francês à escolha.",
+  "sections": [
+   {
+    "title": "Terras Errantes",
+    "text": "Duas regiões, **A Marca Escarlate** e **O Firmamento Partido**, cada uma uma **rede de terras sem fim**. Conquistar uma terra abre as vizinhas; cada uma anuncia sua **recompensa** (saque, horda, elites, experiência, baú ou mecânica garantidos), mais forte quanto mais longe da entrada. Cada conquista dá uma **ficha do Guardião**: dez fichas, um combate, descontadas somente em caso de vitória.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "A rede da Marca Escarlate"
+   },
+   {
+    "title": "Árvore das Terras",
+    "text": "Refeita em tela cheia: **uma pequena árvore por mecânica** (Saque, Horda, Elites, Experiência, Baús, Exploração espacial, Glitch, Tinta, Classificado), cada uma com seu fundo animado. Completa, uma árvore de mecânica a faz aparecer **com certeza**. Três **páginas de árvore** nomeadas para mudar de estratégia com um clique.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "A recepção da Árvore das Terras"
+   },
+   {
+    "title": "A arena do cume",
+    "text": "A arena infinita agora é disputada num **platô no cume de um vulcão extinto**. Cada onda sorteia até **8 afixos**, as ondas crescem até 20 monstros, um chefe espera você na onda 5 e **dois ao mesmo tempo** na onda 10, entre **25 chefes**. Duas **músicas originais**, uma sala de armas sobre palafitas no Refúgio, e um Presságio exclusivo, **O Campeão do Cume**, que dá um lendário Raríssimo ou Potente.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Inscrição na arena do cume"
+   },
+   {
+    "title": "Tece-Geada e habilidades",
+    "text": "O **Tece-Geada** tece um cristal a cada golpe de frio: troque de alvo para fazê-los explodir, ou insista para congelar. Lança de Gelo, Feixe de Gelo e Nova de Gelo refeitos. As habilidades agora se desbloqueiam **conforme a sua classe**: cedo para a sua especialidade, mais tarde para o resto.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "E também",
+    "text": "**Heroína** remodelada com um novo andar e quatro penteados, falas do herói reescritas e **voz em inglês** (opção Idioma das vozes), lendários repartidos por tier, monstros ajustados ao nível da zona, novos ícones de classe e de itens.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/pt-BR/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Catacumbas, arena e amigos",

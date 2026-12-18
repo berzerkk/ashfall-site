@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/en/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Wandering Lands and the summit arena",
+  "tag": "0.15.0",
+  "summary": "The Wandering Lands become a web of lands to conquer and the Tree of the Lands splits into nine small trees. The endless arena climbs to the top of an extinct volcano, with 25 bosses, waves with affixes, two original music tracks and its own Omen. The Frostweaver is reworked, skills unlock according to your class, and the hero speaks English or French, your choice.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15_en.jpg",
+  "intro": "The **Wandering Lands** become a web of lands to conquer, the **Tree of the Lands** is rebuilt as nine small trees, and the **endless arena** climbs to the top of an extinct volcano, with its bosses, its music and its own Omen. The **Frostweaver** is reworked, skills unlock according to your class, and the hero speaks English or French, your choice.",
+  "sections": [
+   {
+    "title": "Wandering Lands",
+    "text": "Two regions, **the Scarlet March** and **the Shattered Firmament**, each an **endless web of lands**. Conquering a land opens its neighbours; each one announces its **reward** (guaranteed loot, horde, elites, experience, chest or mechanic), stronger the further you get from the entrance. Each conquest grants a **Guardian token**: ten tokens, one fight, deducted only on victory.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "The web of the Scarlet March"
+   },
+   {
+    "title": "Tree of the Lands",
+    "text": "Rebuilt in full screen: **one small tree per mechanic** (Loot, Horde, Elites, Experience, Chests, Space Exploration, Glitch, Ink, Classified), each with its own animated backdrop. Once complete, a mechanic tree makes it appear **every time**. Three named **tree pages** to change strategy in one click.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "The Tree of the Lands welcome page"
+   },
+   {
+    "title": "The summit arena",
+    "text": "The endless arena is now fought on a **platform at the top of an extinct volcano**. Each wave draws up to **8 affixes**, waves grow to 20 monsters, one boss awaits on wave 5 and **two at once** on wave 10, out of **25 bosses**. Two **original music tracks**, an armoury on stilts at the Refuge, and an exclusive Omen, **The Summit Champion**, which gives an Extremely rare or Powerful legendary.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Signing up for the summit arena"
+   },
+   {
+    "title": "Frostweaver and skills",
+    "text": "The **Frostweaver** weaves a crystal with every cold hit: switch targets to make them explode, or keep hitting to freeze. Frost Lance, Frost Beam and Frost Nova remade. Skills now unlock **according to your class**: early for your specialty, later for the rest.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "And also",
+    "text": "**Heroine** remodelled with a new walk and four hairstyles, hero lines rewritten and **English voice** (Voice language option), legendaries split by tier, monsters tied to zone level, new class and item icons.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/en/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Catacombs, arena and friends",

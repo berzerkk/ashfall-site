@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/it/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Terre Erranti e arena della vetta",
+  "tag": "0.15.0",
+  "summary": "Le Terre Erranti diventano una tela di terre da conquistare e l'Albero delle Terre si divide in nove piccoli alberi. L'arena infinita sale in cima a un vulcano spento, con 25 boss, ondate con affissi, due musiche originali e un suo Presagio. Tessigelo è ripensato, le abilità si sbloccano in base alla tua classe e l'eroe parla inglese o francese a scelta.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15_it.jpg",
+  "intro": "Le **Terre Erranti** diventano una tela di terre da conquistare, l'**Albero delle Terre** è rifatto in nove piccoli alberi e l'**arena infinita** sale in cima a un vulcano spento, con i suoi boss, le sue musiche e il suo Presagio. **Tessigelo** è ripensato, le abilità si sbloccano in base alla tua classe e l'eroe parla inglese o francese a scelta.",
+  "sections": [
+   {
+    "title": "Terre Erranti",
+    "text": "Due regioni, **la Marca Scarlatta** e **il Firmamento Infranto**, ciascuna una **tela di terre senza fine**. Conquistare una terra apre quelle vicine; ognuna annuncia la sua **ricompensa** (bottino, orda, élite, esperienza, forziere o meccanica garantiti), più forte man mano che ci si allontana dall'ingresso. Ogni conquista dà un **gettone del Guardiano**: dieci gettoni, un combattimento, prelevati solo in caso di vittoria.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "La tela della Marca Scarlatta"
+   },
+   {
+    "title": "Albero delle Terre",
+    "text": "Rifatto a schermo intero: **un piccolo albero per meccanica** (Bottino, Orda, Élite, Esperienza, Forzieri, Esplorazione spaziale, Glitch, Inchiostro, Classificato), ciascuno con il suo sfondo animato. Una volta completo, un albero di meccanica la fa comparire **a colpo sicuro**. Tre **pagine di albero** con nome per cambiare strategia con un clic.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "La schermata iniziale dell'Albero delle Terre"
+   },
+   {
+    "title": "L'arena della vetta",
+    "text": "L'arena infinita si svolge ora su un **altopiano in cima a un vulcano spento**. Ogni ondata estrae fino a **8 affissi**, le ondate crescono fino a 20 mostri, un boss ti aspetta all'ondata 5 e **due insieme** all'ondata 10, tra **25 boss**. Due **musiche originali**, una sala d'armi su palafitte al Rifugio e un Presagio esclusivo, **Il Campione della Vetta**, che dà un leggendario Rarissimo o Possente.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Iscrizione all'arena della vetta"
+   },
+   {
+    "title": "Tessigelo e abilità",
+    "text": "**Tessigelo** tesse un cristallo a ogni colpo di freddo: cambia bersaglio per farli esplodere, oppure insisti per congelare. Lancia di Gelo, Raggio di Gelo e Nova di Gelo rifatti. Le abilità si sbloccano ora **in base alla tua classe**: presto per la tua specialità, più avanti per il resto.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "E inoltre",
+    "text": "**Eroina** rimodellata con una nuova andatura e quattro acconciature, battute dell'eroe riscritte e **voce inglese** (opzione Lingua delle voci), leggendari ripartiti per grado, mostri allineati al livello della zona, nuove icone di classe e di oggetti.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/it/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Catacombe, arena e amici",

@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/es/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Tierras Errantes y coliseo de la cumbre",
+  "tag": "0.15.0",
+  "summary": "Las Tierras Errantes se convierten en un tapiz de tierras por conquistar y el Árbol de las Tierras se divide en nueve pequeños árboles. El coliseo infinito sube a la cumbre de un volcán extinto, con 25 jefes, oleadas con afijos, dos músicas originales y su propio Presagio. El Tejehielo se repiensa, las habilidades se desbloquean según tu clase y el héroe habla inglés o francés a tu elección.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15_es.jpg",
+  "intro": "Las **Tierras Errantes** se convierten en un tapiz de tierras por conquistar, el **Árbol de las Tierras** se rehace en nueve pequeños árboles y el **coliseo infinito** sube a la cumbre de un volcán extinto, con sus jefes, sus músicas y su propio Presagio. El **Tejehielo** se repiensa, las habilidades se desbloquean según tu clase y el héroe habla inglés o francés a tu elección.",
+  "sections": [
+   {
+    "title": "Tierras Errantes",
+    "text": "Dos regiones, **la Marca Escarlata** y **el Firmamento Roto**, cada una un **tapiz de tierras sin fin**. Conquistar una tierra abre las vecinas; cada una anuncia su **recompensa** (botín, horda, élites, experiencia, cofre o mecánica garantizados), más fuerte a medida que te alejas de la entrada. Cada conquista da una **ficha del Guardián**: diez fichas, un combate, descontadas solo si ganas.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "El tapiz de la Marca Escarlata"
+   },
+   {
+    "title": "Árbol de las Tierras",
+    "text": "Rehecho a pantalla completa: **un pequeño árbol por mecánica** (Botín, Horda, Élites, Experiencia, Cofres, Exploración espacial, Glitch, Tinta, Clasificado), cada uno con su fondo animado. Una vez completo, un árbol de mecánica la hace aparecer **sin falta**. Tres **páginas de árbol** con nombre para cambiar de estrategia con un clic.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "La portada del Árbol de las Tierras"
+   },
+   {
+    "title": "El coliseo de la cumbre",
+    "text": "El coliseo infinito se disputa ahora en una **meseta en la cumbre de un volcán extinto**. Cada oleada sortea hasta **8 afijos**, las oleadas crecen hasta 20 monstruos, te espera un jefe en la oleada 5 y **dos a la vez** en la oleada 10, entre **25 jefes**. Dos **músicas originales**, una sala de armas sobre pilotes en el Refugio y un Presagio exclusivo, **El Campeón de la Cumbre**, que da un legendario Extremadamente raro o Poderoso.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Inscripción en el coliseo de la cumbre"
+   },
+   {
+    "title": "Tejehielo y habilidades",
+    "text": "El **Tejehielo** teje un cristal con cada golpe de frío: cambia de objetivo para hacerlos estallar o insiste para congelar. Lanza de Escarcha, Rayo de Escarcha y Nova rehechos. Las habilidades se desbloquean ahora **según tu clase**: pronto las de tu especialidad, más tarde el resto.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Y además",
+    "text": "**Heroína** remodelada con un nuevo andar y cuatro peinados, réplicas del héroe reescritas y **voz en inglés** (opción Idioma de las voces), legendarios repartidos por nivel, monstruos ajustados al nivel de zona, nuevos iconos de clase y de objetos.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/es/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Catacumbas, coliseo y amigos",

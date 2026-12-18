@@ -22,7 +22,7 @@
     "Ashfall — Hack'n'slash fantasy pour Windows": "Ashfall — Fantasy-Hack'n'Slash für Windows",
     "Ashfall : hack'n'slash fantasy pour Windows. Dix classes, des sorts modifiés par des supports, des ligues et une campagne qui se rejoue en Cauchemar.": "Ashfall: ein Fantasy-Hack'n'Slash für Windows. Zehn Klassen, durch Unterstützungen veränderte Zauber, Ligen und eine Kampagne, die du im Albtraum erneut spielst.",
     "Catacombes, arène et amis": "Katakomben, Arena und Freunde",
-    "Nouveautés de la 0.14 <span class=\"arr\">↗</span>": "Neu in 0.14 <span class=\"arr\">↗</span>",
+    "Nouveautés de la 0.15 <span class=\"arr\">↗</span>": "Neu in 0.15 <span class=\"arr\">↗</span>",
     "Vous découvrez Ashfall ? <span>↓</span>": "Neu bei Ashfall? <span>↓</span>",
     "Trône du Volcan": "Vulkanthron",
     "Bienvenue dans<br>les Cendres": "Willkommen in<br>der Asche",
@@ -37,9 +37,6 @@
     "Version 0.14.0 · 13 décembre 2026": "Version 0.14.0 · 13. Dezember 2026",
     "Les Catacombes de Morteval entièrement refaites avec un nouveau Seigneur des Ossuaires, le Marais et le Domaine repris, une arène infinie au Refuge, et Ashfall devient social : amis, chat et messages privés. Les compétences se débloquent désormais au fil des niveaux, propres à chaque héros.": "Die Katakomben von Morteval komplett neu gestaltet mit einem neuen Herrn der Beinhäuser, Sumpf und Domäne überarbeitet, eine endlose Arena in der Zuflucht, und Ashfall wird sozial: Freunde, Chat und Privatnachrichten. Fähigkeiten werden nun beim Levelaufstieg freigeschaltet, individuell für jeden Helden.",
     "Lire les notes": "Patchnotes lesen",
-    "Version 0.13.0 · 9 décembre 2026": "Version 0.13.0 · 9. Dezember 2026",
-    "Le Refuge en ligne": "Die Zuflucht geht online",
-    "Gobelins et loups de La Lisière refaits, un nouveau Chevaucheur gobelin et un décor qui se brise sous vos coups. Ashfall se connecte (compte Steam ou Discord, hôtel des ventes entre joueurs), parle six nouvelles langues, et le refuge entame sa refonte.": "Goblins und Wölfe des Waldrands neu gestaltet, ein neuer Goblin-Wolfsreiter und eine Kulisse, die unter deinen Schlägen zerbricht. Ashfall geht online (Steam- oder Discord-Konto, Auktionshaus zwischen Spielern), spricht sechs neue Sprachen, und die Zuflucht beginnt ihre Umgestaltung.",
     "0.12.0 · 6 décembre 2026": "0.12.0 · 6. Dezember 2026",
     "La Grande Refonte": "Die große Überarbeitung",
     "Décors des cinq actes et monstres refaits, 27 armes légendaires avec leur propre allure, un bouton pour signaler un bug.": "Kulissen aller fünf Akte und Monster neu gestaltet, 27 legendäre Waffen mit eigenem Aussehen, ein Knopf, um Fehler zu melden.",
@@ -60,7 +57,6 @@
     "<b>0.14 Catacombes, arène et amis</b> Catacombes de Morteval refaites, arène infinie au Refuge, amis, chat et messages privés, compétences au fil des niveaux.": "<b>0.14 Katakomben, Arena und Freunde</b> Katakomben von Morteval neu gestaltet, endlose Arena in der Zuflucht, Freunde, Chat und Privatnachrichten, Fähigkeiten nach Level.",
     "<b>0.13 Le Refuge en ligne</b> Gobelins et loups refaits, décor cassable, compte en ligne et hôtel des ventes entre joueurs, six nouvelles langues.": "<b>0.13 Die Zuflucht geht online</b> Neue Goblins und Wölfe, zerbrechliche Kulisse, Online-Konto und Auktionshaus zwischen Spielern, sechs neue Sprachen.",
     "<b>0.12 La Grande Refonte</b> Décors et monstres refaits, 27 armes légendaires avec leur propre modèle.": "<b>0.12 Die große Überarbeitung</b> Neu gestaltete Umgebungen und Monster, 27 legendäre Waffen mit eigenem Modell.",
-    "<b>0.11 Le Briseur</b> Dixième classe, La Lisière refaite avec sa rivière.": "<b>0.11 Der Brecher</b> Eine zehnte Klasse, der neu gestaltete Waldrand mit seinem Fluss.",
     "<b>Campagne rééquilibrée</b> rythme, difficulté et butin revus du niveau 1 au Trône du Volcan.": "<b>Neu abgestimmte Kampagne</b> Tempo, Schwierigkeit und Beute von Stufe 1 bis zum Vulkanthron überarbeitet.",
     "<b>L'acte IV refait</b> fonds marins, décors et gardiens.": "<b>Akt IV neu gestaltet</b> Meeresböden, Umgebungen und Wächter.",
     "<b>Tutoriel complet</b>": "<b>Vollständiges Tutorial</b>",
@@ -71,11 +67,10 @@
     "<b>Deux nouvelles ligues</b> et boss pinacles.": "<b>Zwei neue Ligen</b> und Endgame-Spitzenbosse.",
     "<b>Démo au festival Steam</b> puis bêta ouverte sur le Discord.": "<b>Demo bei einem Steam-Festival</b> danach eine offene Beta auf dem Discord.",
     "<b>Saisons</b> comptes et classements.": "<b>Saisons</b> Konten und Ranglisten.",
-    "Version 0.14.1, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.14.1, Windows 10/11 64-Bit. Die Spielinhalte (etwa 5 GB) werden beim ersten Start heruntergeladen, danach aktualisiert sich das Spiel von selbst.",
+    "Version 0.15.0, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.15.0, Windows 10/11 64-Bit. Die Spielinhalte (etwa 5 GB) werden beim ersten Start heruntergeladen, danach aktualisiert sich das Spiel von selbst.",
     "Rejoindre le Discord <span class=\"arr\">↗</span>": "Dem Discord beitreten <span class=\"arr\">↗</span>",
-    "Ashfall · Version 0.14.1": "Ashfall · Version 0.14.1",
+    "Ashfall · Version 0.15.0": "Ashfall · Version 0.15.0",
     "Version 0.14.0 — Catacombes, arène et amis": "Version 0.14.0 — Katakomben, Arena und Freunde",
-    "Version 0.13.0 — Le Refuge en ligne": "Version 0.13.0 — Die Zuflucht geht online",
     "Télécharger pour Windows": "Für Windows herunterladen",
     "Classifié": "Geheimsache",
     "Exploration spatiale": "Weltraumerkundung",
@@ -125,7 +120,12 @@
     "Fermer": "Schließen",
     "Jouez hors ligne, sans compte, ou connectez-vous avec Steam ou Discord pour l'hôtel des ventes entre joueurs, les amis et le chat.": "Spiele offline ohne Konto oder melde dich mit Steam oder Discord an – für das Auktionshaus zwischen Spielern, Freunde und Chat.",
     "Hors ligne ou en ligne. À vous de choisir.": "Offline oder online. Du entscheidest.",
-    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo-Charaktere, kein Konto, Spielstände auf deinem PC. Online: Anmeldung mit Steam oder Discord für Handel zwischen Spielern, Freunde und Chat."
+    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo-Charaktere, kein Konto, Spielstände auf deinem PC. Online: Anmeldung mit Steam oder Discord für Handel zwischen Spielern, Freunde und Chat.",
+    "Terres errantes et arène du sommet": "Wandernde Lande und Gipfelarena",
+    "Version 0.15.0 · 18 décembre 2026": "Version 0.15.0 · 18. Dezember 2026",
+    "Les Terres errantes deviennent une toile de terres à conquérir et l'Arbre des Terres se découpe en neuf petits arbres. L'arène infinie monte au sommet d'un volcan éteint, avec 25 boss, des vagues à affixes, deux musiques originales et son propre Présage. Le Tisse-Givre est repensé, les compétences se débloquent selon votre classe, et le héros parle anglais ou français au choix.": "Die Wandernden Lande werden zu einem Netz aus Landen, die es zu erobern gilt, und der Baum der Lande teilt sich in neun kleine Bäume. Die endlose Arena steigt auf den Gipfel eines erloschenen Vulkans, mit 25 Bossen, Wellen mit Affixen, zwei Originalmusiken und einem eigenen Omen. Der Frostweber wird neu gedacht, Fähigkeiten werden je nach Klasse freigeschaltet, und der Held spricht wahlweise Englisch oder Französisch.",
+    "Version 0.15.0 — Terres errantes et arène du sommet": "Version 0.15.0 — Wandernde Lande und Gipfelarena",
+    "<b>0.15 Terres errantes et arène du sommet</b> Terres errantes en toile de terres, Arbre des Terres en neuf arbres, arène au sommet d'un volcan, Tisse-Givre repensé, voix anglaise du héros.": "<b>0.15 Wandernde Lande und Gipfelarena</b> Wandernde Lande als Netz, Baum der Lande in neun Bäumen, Arena auf dem Vulkangipfel, Frostweber neu gedacht, englische Heldenstimme."
   },
   "createur.html": {
     "Créateur de build — Ashfall": "Build-Planer — Ashfall",
@@ -145,7 +145,7 @@
     "Sections du wiki": "Wiki-Rubriken",
     "Chargement des données du jeu…": "Spieldaten werden geladen…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "Das Wiki benötigt JavaScript, um die Spieldaten anzuzeigen.",
-    "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Spieldaten 0.14.1"
+    "Ashfall · Wiki · Données du jeu 0.15.0": "Ashfall · Wiki · Spieldaten 0.15.0"
   },
   "404.html": {
     "Page introuvable — Ashfall": "Seite nicht gefunden — Ashfall",

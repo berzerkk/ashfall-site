@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Terres errantes et arène du sommet",
+  "tag": "0.15.0",
+  "summary": "Les Terres errantes deviennent une toile de terres à conquérir et l'Arbre des Terres se découpe en neuf petits arbres. L'arène infinie monte au sommet d'un volcan éteint, avec 25 boss, des vagues à affixes, deux musiques originales et son propre Présage. Le Tisse-Givre est repensé, les compétences se débloquent selon votre classe, et le héros parle anglais ou français au choix.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15.jpg",
+  "intro": "Les **Terres errantes** deviennent une toile de terres à conquérir, l'**Arbre des Terres** est refait en neuf petits arbres et l'**arène infinie** monte au sommet d'un volcan éteint, avec ses boss, ses musiques et son propre Présage. Le **Tisse-Givre** est repensé, les compétences se débloquent selon votre classe, et le héros parle anglais ou français au choix.",
+  "sections": [
+   {
+    "title": "Terres errantes",
+    "text": "Deux régions, **la Marche Écarlate** et **le Firmament Brisé**, chacune une **toile de terres sans fin**. Conquérir une terre ouvre ses voisines ; chacune annonce sa **récompense** (butin, horde, élites, expérience, coffre ou mécanique garantis), plus forte à mesure qu'on s'éloigne de l'entrée. Chaque conquête donne un **jeton du Gardien** : dix jetons, un combat, prélevés seulement en cas de victoire.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "La toile de la Marche Écarlate"
+   },
+   {
+    "title": "Arbre des Terres",
+    "text": "Refait en plein écran : **un petit arbre par mécanique** (Butin, Horde, Élites, Expérience, Coffres, Exploration spatiale, Glitch, Encre, Classifié), chacun avec son fond animé. Complet, un arbre de mécanique la fait apparaître **à coup sûr**. Trois **pages d'arbre** nommées pour changer de stratégie en un clic.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "L'accueil de l'Arbre des Terres"
+   },
+   {
+    "title": "L'arène du sommet",
+    "text": "L'arène infinie se dispute désormais sur un **plateau au sommet d'un volcan éteint**. Chaque vague tire jusqu'à **8 affixes**, les vagues grossissent jusqu'à 20 monstres, un boss vous attend à la vague 5 et **deux à la fois** à la vague 10, parmi **25 boss**. Deux **musiques originales**, une salle d'armes sur pilotis au Refuge, et un Présage exclusif, **Le Champion du sommet**, qui donne un légendaire Rarissime ou Puissant.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Inscription à l'arène du sommet"
+   },
+   {
+    "title": "Tisse-Givre et compétences",
+    "text": "Le **Tisse-Givre** tisse un cristal à chaque coup de froid : changez de cible pour les faire exploser, ou insistez pour geler. Lance de Givre, Rayon de Givre et Nova refaits. Les compétences se débloquent maintenant **selon votre classe** : tôt pour votre spécialité, plus tard pour le reste.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Et aussi",
+    "text": "**Héroïne** remodelée avec une nouvelle démarche et quatre coiffures, répliques du héros réécrites et **voix anglaise** (option Langue des voix), légendaires répartis par tier, monstres calés sur le niveau de zone, nouvelles icônes de classe et d'objets.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Catacombes, arène et amis",

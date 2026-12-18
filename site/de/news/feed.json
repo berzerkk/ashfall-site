@@ -1,5 +1,47 @@
 [
  {
+  "id": "0-15-0",
+  "url": "https://play-ashfall.com/de/news/0-15-0.html",
+  "title": "Ashfall 0.15.0 — Wandernde Lande und Gipfelarena",
+  "tag": "0.15.0",
+  "summary": "Die Wandernden Lande werden zu einem Netz aus Landen, die es zu erobern gilt, und der Baum der Lande teilt sich in neun kleine Bäume. Die endlose Arena steigt auf den Gipfel eines erloschenen Vulkans, mit 25 Bossen, Wellen mit Affixen, zwei Originalmusiken und einem eigenen Omen. Der Frostweber wird neu gedacht, Fähigkeiten werden je nach Klasse freigeschaltet, und der Held spricht wahlweise Englisch oder Französisch.",
+  "date": "2026-12-18",
+  "image": "https://play-ashfall.com/media/shots/cover_0_15_de.jpg",
+  "intro": "Die **Wandernden Lande** werden zu einem Netz aus Landen, die es zu erobern gilt, der **Baum der Lande** wird in neun kleine Bäume umgebaut, und die **endlose Arena** steigt auf den Gipfel eines erloschenen Vulkans, mit eigenen Bossen, Musikstücken und einem eigenen Omen. Der **Frostweber** wird neu gedacht, Fähigkeiten werden je nach Klasse freigeschaltet, und der Held spricht wahlweise Englisch oder Französisch.",
+  "sections": [
+   {
+    "title": "Wandernde Lande",
+    "text": "Zwei Regionen, **die Scharlachmark** und **das Zerbrochene Firmament**, jede ein **endloses Netz aus Landen**. Wer ein Land erobert, öffnet seine Nachbarn; jedes kündigt seine **Belohnung** an (garantierte Beute, Horde, Elite, Erfahrung, Truhe oder Mechanik), die mit der Entfernung vom Eingang wächst. Jede Eroberung gibt ein **Zeichen des Wächters**: zehn Zeichen, ein Kampf, abgezogen nur bei einem Sieg.",
+    "image": "https://play-ashfall.com/media/shots/terres_15_1280.webp",
+    "caption": "Das Netz der Scharlachmark"
+   },
+   {
+    "title": "Baum der Lande",
+    "text": "Im Vollbild neu gestaltet: **ein kleiner Baum pro Mechanik** (Beute, Horde, Elite, Erfahrung, Truhen, Weltraumerkundung, Glitch, Tinte, Geheim), jeder mit eigenem animiertem Hintergrund. Ein vollständiger Mechanikbaum lässt sie **garantiert** erscheinen. Drei benannte **Baumseiten**, um die Strategie mit einem Klick zu wechseln.",
+    "image": "https://play-ashfall.com/media/shots/atlas_15_1280.webp",
+    "caption": "Der Empfang des Baums der Lande"
+   },
+   {
+    "title": "Die Gipfelarena",
+    "text": "Die endlose Arena findet jetzt auf einem **Plateau auf dem Gipfel eines erloschenen Vulkans** statt. Jede Welle zieht bis zu **8 Affixe**, die Wellen wachsen auf bis zu 20 Monster, in Welle 5 wartet ein Boss und in Welle 10 **zwei gleichzeitig**, aus **25 Bossen**. Zwei **Originalmusiken**, eine Waffenhalle auf Pfählen in der Zuflucht und ein exklusives Omen, **Der Gipfelchampion**, das einen legendären Gegenstand der Stufe Sehr selten oder Mächtig gibt.",
+    "image": "https://play-ashfall.com/media/shots/arene_15_1280.webp",
+    "caption": "Anmeldung zur Gipfelarena"
+   },
+   {
+    "title": "Frostweber und Fähigkeiten",
+    "text": "Der **Frostweber** webt bei jedem Kältetreffer einen Kristall: Wechsle das Ziel, um sie explodieren zu lassen, oder bleibe dran, um einzufrieren. Frostlanze, Froststrahl und Frostnova neu gestaltet. Fähigkeiten werden jetzt **je nach Klasse** freigeschaltet: früh für deine Spezialität, später für den Rest.",
+    "image": "",
+    "caption": ""
+   },
+   {
+    "title": "Und außerdem",
+    "text": "**Heldin** neu modelliert mit neuem Gang und vier Frisuren, Sprüche des Helden neu geschrieben und **englische Stimme** (Option Sprache der Stimmen), Legendäre nach Stufe verteilt, Monster an die Zonenstufe angepasst, neue Symbole für Klassen und Gegenstände.",
+    "image": "",
+    "caption": ""
+   }
+  ]
+ },
+ {
   "id": "0-14-0",
   "url": "https://play-ashfall.com/de/news/0-14-0.html",
   "title": "Ashfall 0.14.0 — Katakomben, Arena und Freunde",

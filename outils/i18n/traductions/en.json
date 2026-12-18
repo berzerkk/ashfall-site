@@ -20,7 +20,7 @@
     "Ashfall — Hack'n'slash fantasy pour Windows": "Ashfall — Fantasy hack'n'slash for Windows",
     "Ashfall : hack'n'slash fantasy pour Windows. Dix classes, des sorts modifiés par des supports, des ligues et une campagne qui se rejoue en Cauchemar.": "Ashfall: a fantasy hack'n'slash for Windows. Ten classes, spells reshaped by supports, leagues and a campaign you replay in Nightmare.",
     "Catacombes, arène et amis": "Catacombs, arena and friends",
-    "Nouveautés de la 0.14 <span class=\"arr\">↗</span>": "What's new in 0.14 <span class=\"arr\">↗</span>",
+    "Nouveautés de la 0.15 <span class=\"arr\">↗</span>": "What's new in 0.15 <span class=\"arr\">↗</span>",
     "Vous découvrez Ashfall ? <span>↓</span>": "New to Ashfall? <span>↓</span>",
     "Trône du Volcan": "Volcano Throne",
     "Bienvenue dans<br>les Cendres": "Welcome to<br>the Ashes",
@@ -33,9 +33,6 @@
     "Version 0.14.0 · 13 décembre 2026": "Version 0.14.0 · December 13, 2026",
     "Les Catacombes de Morteval entièrement refaites avec un nouveau Seigneur des Ossuaires, le Marais et le Domaine repris, une arène infinie au Refuge, et Ashfall devient social : amis, chat et messages privés. Les compétences se débloquent désormais au fil des niveaux, propres à chaque héros.": "The Morteval Catacombs completely remade with a new Lord of the Ossuaries, the Marsh and the Domain overhauled, an endless arena at the Refuge, and Ashfall goes social: friends, chat and private messages. Skills now unlock as your hero levels up, unique to each hero.",
     "Lire les notes": "Read the patch notes",
-    "Version 0.13.0 · 9 décembre 2026": "Version 0.13.0 · December 9, 2026",
-    "Le Refuge en ligne": "The Online Refuge",
-    "Gobelins et loups de La Lisière refaits, un nouveau Chevaucheur gobelin et un décor qui se brise sous vos coups. Ashfall se connecte (compte Steam ou Discord, hôtel des ventes entre joueurs), parle six nouvelles langues, et le refuge entame sa refonte.": "The Forest Edge's goblins and wolves remade, a new Goblin Wolf Rider and scenery that breaks under your blows. Ashfall goes online (Steam or Discord account, player-to-player auction house), speaks six new languages, and the refuge starts its overhaul.",
     "0.12.0 · 6 décembre 2026": "0.12.0 · December 6, 2026",
     "La Grande Refonte": "The Great Overhaul",
     "Décors des cinq actes et monstres refaits, 27 armes légendaires avec leur propre allure, un bouton pour signaler un bug.": "The scenery of all five acts and the monsters remade, 27 legendary weapons with their own look, a button to report a bug.",
@@ -56,7 +53,6 @@
     "<b>0.14 Catacombes, arène et amis</b> Catacombes de Morteval refaites, arène infinie au Refuge, amis, chat et messages privés, compétences au fil des niveaux.": "<b>0.14 Catacombs, arena and friends</b> Morteval Catacombs remade, endless arena at the Refuge, friends, chat and private messages, skills unlocked as you level up.",
     "<b>0.13 Le Refuge en ligne</b> Gobelins et loups refaits, décor cassable, compte en ligne et hôtel des ventes entre joueurs, six nouvelles langues.": "<b>0.13 The Online Refuge</b> Remade goblins and wolves, breakable scenery, online account and player-to-player auction house, six new languages.",
     "<b>0.12 La Grande Refonte</b> Décors et monstres refaits, 27 armes légendaires avec leur propre modèle.": "<b>0.12 The Great Overhaul</b> Remade scenery and monsters, 27 legendary weapons with their own model.",
-    "<b>0.11 Le Briseur</b> Dixième classe, La Lisière refaite avec sa rivière.": "<b>0.11 The Breaker</b> A tenth class, the Forest Edge remade with its river.",
     "<b>Campagne rééquilibrée</b> rythme, difficulté et butin revus du niveau 1 au Trône du Volcan.": "<b>Rebalanced campaign</b> pacing, difficulty and loot reworked from level 1 to the Volcano Throne.",
     "<b>L'acte IV refait</b> fonds marins, décors et gardiens.": "<b>Act IV remade</b> seabeds, scenery and guardians.",
     "<b>Tutoriel complet</b>": "<b>A complete tutorial</b>",
@@ -67,11 +63,10 @@
     "<b>Deux nouvelles ligues</b> et boss pinacles.": "<b>Two new leagues</b> and pinnacle bosses.",
     "<b>Démo au festival Steam</b> puis bêta ouverte sur le Discord.": "<b>Demo at a Steam festival</b> then an open beta on the Discord.",
     "<b>Saisons</b> comptes et classements.": "<b>Seasons</b> accounts and leaderboards.",
-    "Version 0.14.1, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.14.1, Windows 10/11 64-bit. The game content (about 5 GB) downloads on first launch, then the game updates itself.",
+    "Version 0.15.0, Windows 10/11 64 bits. Le contenu du jeu (environ 5 Go) se télécharge au premier lancement, puis le jeu se met à jour tout seul.": "Version 0.15.0, Windows 10/11 64-bit. The game content (about 5 GB) downloads on first launch, then the game updates itself.",
     "Rejoindre le Discord <span class=\"arr\">↗</span>": "Join the Discord <span class=\"arr\">↗</span>",
-    "Ashfall · Version 0.14.1": "Ashfall · Version 0.14.1",
+    "Ashfall · Version 0.15.0": "Ashfall · Version 0.15.0",
     "Version 0.14.0 — Catacombes, arène et amis": "Version 0.14.0 — Catacombs, arena and friends",
-    "Version 0.13.0 — Le Refuge en ligne": "Version 0.13.0 — The Online Refuge",
     "Télécharger pour Windows": "Download for Windows",
     "Classifié": "Classified",
     "Exploration spatiale": "Space exploration",
@@ -121,7 +116,12 @@
     "Fermer": "Close",
     "Jouez hors ligne, sans compte, ou connectez-vous avec Steam ou Discord pour l'hôtel des ventes entre joueurs, les amis et le chat.": "Play offline without an account, or sign in with Steam or Discord for the player auction house, friends and chat.",
     "Hors ligne ou en ligne. À vous de choisir.": "Offline or online. Your choice.",
-    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo characters, no account, saves on your PC. Online: sign in with Steam or Discord for player trading, friends and chat."
+    "Hors ligne : personnages Solo, sans compte, sauvegardes sur votre PC. En ligne : connexion Steam ou Discord, échanges entre joueurs, amis et chat.": "Offline: Solo characters, no account, saves on your PC. Online: sign in with Steam or Discord for player trading, friends and chat.",
+    "Terres errantes et arène du sommet": "Wandering Lands and the summit arena",
+    "Version 0.15.0 · 18 décembre 2026": "Version 0.15.0 · December 18, 2026",
+    "Les Terres errantes deviennent une toile de terres à conquérir et l'Arbre des Terres se découpe en neuf petits arbres. L'arène infinie monte au sommet d'un volcan éteint, avec 25 boss, des vagues à affixes, deux musiques originales et son propre Présage. Le Tisse-Givre est repensé, les compétences se débloquent selon votre classe, et le héros parle anglais ou français au choix.": "The Wandering Lands become a web of lands to conquer and the Tree of the Lands splits into nine small trees. The endless arena climbs to the top of an extinct volcano, with 25 bosses, waves with affixes, two original music tracks and its own Omen. The Frostweaver is reworked, skills unlock according to your class, and the hero speaks English or French, your choice.",
+    "Version 0.15.0 — Terres errantes et arène du sommet": "Version 0.15.0 — Wandering Lands and the summit arena",
+    "<b>0.15 Terres errantes et arène du sommet</b> Terres errantes en toile de terres, Arbre des Terres en neuf arbres, arène au sommet d'un volcan, Tisse-Givre repensé, voix anglaise du héros.": "<b>0.15 Wandering Lands and the summit arena</b> Wandering Lands as a web of lands, Tree of the Lands in nine trees, arena atop a volcano, Frostweaver reworked, English hero voice."
   },
   "createur.html": {
     "Créateur de build — Ashfall": "Build planner — Ashfall",
@@ -141,7 +141,7 @@
     "Sections du wiki": "Wiki sections",
     "Chargement des données du jeu…": "Loading game data…",
     "Le wiki a besoin de JavaScript pour afficher les données du jeu.": "The wiki needs JavaScript to display the game data.",
-    "Ashfall · Wiki · Données du jeu 0.14.1": "Ashfall · Wiki · Game data 0.14.1"
+    "Ashfall · Wiki · Données du jeu 0.15.0": "Ashfall · Wiki · Game data 0.15.0"
   },
   "404.html": {
     "Page introuvable — Ashfall": "Page not found — Ashfall",
