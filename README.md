@@ -101,7 +101,7 @@ les caractères sont les mêmes.
 |---|---|
 | `npm run donnees` | Données du wiki et du créateur, icônes. Signale les statistiques sans nom, à ajouter dans `site/js/i18n/wiki.<langue>.js` |
 | `npm run pages` | Pages traduites (dont la page d'erreur `404.html`). S'arrête si un texte français n'a plus sa traduction. Puis `npm run images` |
-| `npm run actualites` | Pages d'actualités. Les correctifs (0.14.1…) sont ajoutés au bas de la page de leur version. Puis `npm run images` |
+| `npm run actualites` | Pages d'actualités. Les correctifs (0.14.1…) sont ajoutés au bas de la page de leur version. Fiches « avant / après » : dans les notes de version, chaque nom en gras d'un élément modifié, ajouté ou retiré (`data/changes/<version>.json` du jeu, écrit par son `tools/patch_notes.mjs --site`, règles dans son `docs/changelog.md`) s'ouvre au survol, au clavier ou au toucher (`js/news.js`, styles `.chg*` de `css/news.css`). Puis `npm run images` |
 | `npm run coreen` | Police coréenne, limitée aux syllabes utilisées. Si elle change, augmenter le `?v=` de `Ashfall-coreen.otf` dans `site/css/entete-pied.css` |
 | `npm run jeu` | `latest.json` + `.sig`, flux des actualités, `media/og.jpg`, `media/shots/` repris du jeu |
 | `npm run construire` | Pages fixes du wiki et plans du site (voir plus haut), comme au déploiement |
